@@ -1,9 +1,9 @@
 {
-  "last_attempt_at": "2026-11-27T14:06:09Z",
+  "last_attempt_at": "2026-11-28T13:23:43Z",
   "published": true,
   "reason": null,
   "exit_code": 0,
-  "advisory_date": "2026-11-27",
+  "advisory_date": "2026-11-28",
   "consecutive_failures": 0,
   "sectors": [
     {
@@ -11,21 +11,21 @@
       "sector_name": "SOUTH TAMILNADU",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 31
+      "zone_count": 63
     },
     {
       "sector_id": "SEC005",
       "sector_name": "KERALA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 51
+      "zone_count": 56
     },
     {
       "sector_id": "SEC004",
       "sector_name": "KARNATAKA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 26
+      "zone_count": 24
     },
     {
       "sector_id": "SEC003",
@@ -39,8 +39,8 @@
       "sector_name": "MAHARASHTRA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 116
+      "zone_count": 104
     }
   ],
-  "last_success_at": "2026-11-27T14:06:09Z"
+  "last_success_at": "2026-11-28T13:23:43Z"
 }
