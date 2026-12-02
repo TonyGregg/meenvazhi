@@ -1,9 +1,9 @@
 {
-  "last_attempt_at": "2026-12-01T22:56:24Z",
+  "last_attempt_at": "2026-12-02T11:02:22Z",
   "published": true,
   "reason": null,
   "exit_code": 0,
-  "advisory_date": "2026-12-01",
+  "advisory_date": "2026-12-02",
   "consecutive_failures": 0,
   "sectors": [
     {
@@ -25,7 +25,7 @@
       "sector_name": "KARNATAKA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 20
+      "zone_count": 16
     },
     {
       "sector_id": "SEC003",
@@ -39,8 +39,8 @@
       "sector_name": "MAHARASHTRA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 63
+      "zone_count": 77
     }
   ],
-  "last_success_at": "2026-12-01T22:56:24Z"
+  "last_success_at": "2026-12-02T11:02:22Z"
 }
