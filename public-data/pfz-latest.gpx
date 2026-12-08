@@ -4,2775 +4,1335 @@
      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
      xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
-    <name>Meenvazhi PFZ 2026-12-07</name>
-    <desc>INCOIS Potential Fishing Zone advisory. valid until 2026-12-08. Advisory only. Not for navigation or safety of life at sea. Source: INCOIS, Ministry of Earth Sciences, Govt. of India</desc>
-    <time>2026-12-07T15:55:04Z</time>
+    <name>Meenvazhi PFZ 2026-12-08</name>
+    <desc>INCOIS Potential Fishing Zone advisory. valid until 2026-12-09. Advisory only. Not for navigation or safety of life at sea. Source: INCOIS, Ministry of Earth Sciences, Govt. of India</desc>
+    <time>2026-12-08T15:45:42Z</time>
   </metadata>
-  <wpt lat="9.883889" lon="76.046667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL77</name>
-    <cmt>Vadanappally 13nmi 256T d31-36m</cmt>
-    <desc>KERALA / Vadanappally. 13.1 nmi at 256 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.069167" lon="74.292222">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA29</name>
+    <cmt>Mulki 220nmi 328T d53-58m</cmt>
+    <desc>KARNATAKA / Mulki. 220.1 nmi at 328 deg true from home port. Depth 53-58 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="9.812500" lon="76.079444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL80</name>
-    <cmt>Blangad 13nmi 235T d32-37m</cmt>
-    <desc>KERALA / Blangad. 13.1 nmi at 235 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.111944" lon="74.286389">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA28</name>
+    <cmt>Udiyavara 222nmi 329T d46-51m</cmt>
+    <desc>KARNATAKA / Udiyavara. 222.5 nmi at 329 deg true from home port. Depth 46-51 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="9.910556" lon="76.040000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL76</name>
-    <cmt>Thalikulam 13nmi 263T d31-36m</cmt>
-    <desc>KERALA / Thalikulam. 13.2 nmi at 263 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.143056" lon="74.255833">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA27</name>
+    <cmt>Kapu 225nmi 328T d42-47m</cmt>
+    <desc>KARNATAKA / Kapu. 225.0 nmi at 328 deg true from home port. Depth 42-47 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="9.856111" lon="76.048056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL78</name>
-    <cmt>Mullassheri 14nmi 249T d32-37m</cmt>
-    <desc>KERALA / Mullassheri. 13.5 nmi at 249 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.173611" lon="74.224722">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA26</name>
+    <cmt>Malpe 228nmi 328T d41-46m</cmt>
+    <desc>KARNATAKA / Malpe. 227.5 nmi at 328 deg true from home port. Depth 41-46 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="9.831389" lon="76.059444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL79</name>
-    <cmt>Chavakkad 14nmi 242T d32-37m</cmt>
-    <desc>KERALA / Chavakkad. 13.5 nmi at 242 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.371944" lon="74.543056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA22</name>
+    <cmt>Hosabettu-Udaivar 229nmi 334T d24-29m</cmt>
+    <desc>KARNATAKA / Hosabettu-Udaivar. 228.7 nmi at 334 deg true from home port. Depth 24-29 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="9.933333" lon="76.025000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL75</name>
-    <cmt>Nattika 14nmi 269T d27-32m</cmt>
-    <desc>KERALA / Nattika. 14.0 nmi at 269 deg true from home port. Depth 27-32 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.426389" lon="74.513056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA21</name>
+    <cmt>Baindur 232nmi 334T d30-35m</cmt>
+    <desc>KARNATAKA / Baindur. 232.4 nmi at 334 deg true from home port. Depth 30-35 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="9.949444" lon="76.002222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL74</name>
-    <cmt>Kazhimbram 15nmi 273T d29-34m</cmt>
-    <desc>KERALA / Kazhimbram. 15.3 nmi at 273 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.153611" lon="76.103889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL70</name>
-    <cmt>Cherai 16nmi 324T d12-17m</cmt>
-    <desc>KERALA / Cherai. 15.9 nmi at 324 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.968889" lon="75.983056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL73</name>
-    <cmt>Edamuttam 17nmi 277T d32-37m</cmt>
-    <desc>KERALA / Edamuttam. 16.6 nmi at 277 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.170556" lon="76.105833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL69</name>
-    <cmt>Kuzhuppilly 17nmi 327T d14-19m</cmt>
-    <desc>KERALA / Kuzhuppilly. 16.7 nmi at 327 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.995556" lon="75.976667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL72</name>
-    <cmt>Palapetty 17nmi 282T d35-40m</cmt>
-    <desc>KERALA / Palapetty. 17.2 nmi at 282 deg true from home port. Depth 35-40 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.023056" lon="75.978611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL71</name>
-    <cmt>Manakodam 18nmi 287T d31-36m</cmt>
-    <desc>KERALA / Manakodam. 17.5 nmi at 287 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.188056" lon="76.106667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL68</name>
-    <cmt>MunambamFH 18nmi 329T d12-17m</cmt>
-    <desc>KERALA / MunambamFH. 17.6 nmi at 329 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.204444" lon="76.112222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL67</name>
-    <cmt>Kodungallur 18nmi 331T d10-15m</cmt>
-    <desc>KERALA / Kodungallur. 18.2 nmi at 331 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.676389" lon="76.094444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL81</name>
-    <cmt>Kalamukku 18nmi 212T d31-36m</cmt>
-    <desc>KERALA / Kalamukku. 18.4 nmi at 212 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.222222" lon="76.111389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL66</name>
-    <cmt>Eriyad(Chelarappa) 19nmi 332T d8-13m</cmt>
-    <desc>KERALA / Eriyad(Chelarappa). 19.2 nmi at 332 deg true from home port. Depth 8-13 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.654167" lon="76.089444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL82</name>
-    <cmt>Murikumpadam 20nmi 211T d32-37m</cmt>
-    <desc>KERALA / Murikumpadam. 19.7 nmi at 211 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.238056" lon="76.104167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL65</name>
-    <cmt>Pullut 20nmi 333T d10-15m</cmt>
-    <desc>KERALA / Pullut. 20.2 nmi at 333 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.632500" lon="76.095278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL83</name>
-    <cmt>Valarpadam 21nmi 208T d34-39m</cmt>
-    <desc>KERALA / Valarpadam. 20.7 nmi at 208 deg true from home port. Depth 34-39 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.619444" lon="76.113333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL84</name>
-    <cmt>Ernakulam 21nmi 205T d35-40m</cmt>
-    <desc>KERALA / Ernakulam. 20.9 nmi at 205 deg true from home port. Depth 35-40 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.248889" lon="76.090000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL64</name>
-    <cmt>Kara 21nmi 332T d12-17m</cmt>
-    <desc>KERALA / Kara. 21.2 nmi at 332 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.602222" lon="76.128333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL85</name>
-    <cmt>Malipuram 22nmi 202T d23-28m</cmt>
-    <desc>KERALA / Malipuram. 21.5 nmi at 202 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.264444" lon="76.081944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL63</name>
-    <cmt>PerinjanamAraattukadavu 22nmi 332T d12-1</cmt>
-    <desc>KERALA / PerinjanamAraattukadavu. 22.2 nmi at 332 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.580000" lon="76.131944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL86</name>
-    <cmt>Nayarambalam 23nmi 200T d24-29m</cmt>
-    <desc>KERALA / Nayarambalam. 22.7 nmi at 200 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.282500" lon="76.082222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL62</name>
-    <cmt>Kulimuttam 23nmi 333T d10-15m</cmt>
-    <desc>KERALA / Kulimuttam. 23.2 nmi at 333 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.556944" lon="76.130278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL87</name>
-    <cmt>Narakkal 24nmi 199T d25-30m</cmt>
-    <desc>KERALA / Narakkal. 24.0 nmi at 199 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.300000" lon="76.083611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL61</name>
-    <cmt>KaipamangalamVanchipura 24nmi 334T d8-13</cmt>
-    <desc>KERALA / KaipamangalamVanchipura. 24.1 nmi at 334 deg true from home port. Depth 8-13 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.536389" lon="76.139167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL88</name>
-    <cmt>Puthenkadappuram 25nmi 197T d26-31m</cmt>
-    <desc>KERALA / Puthenkadappuram. 25.0 nmi at 197 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.522500" lon="76.157500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL89</name>
-    <cmt>Vadakkal 26nmi 194T d24-29m</cmt>
-    <desc>KERALA / Vadakkal. 25.5 nmi at 194 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.507500" lon="76.174444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL90</name>
-    <cmt>Edavanakad 26nmi 191T d23-28m</cmt>
-    <desc>KERALA / Edavanakad. 26.2 nmi at 191 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.387778" lon="76.318333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL91</name>
-    <cmt>Manakkodam 33nmi 174T d7-12m</cmt>
-    <desc>KERALA / Manakkodam. 33.0 nmi at 174 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.382222" lon="76.317778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL92</name>
-    <cmt>Pallithodu 33nmi 174T d7-12m</cmt>
-    <desc>KERALA / Pallithodu. 33.3 nmi at 174 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.379444" lon="76.321667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL93</name>
-    <cmt>Chellanum 34nmi 174T d7-12m</cmt>
-    <desc>KERALA / Chellanum. 33.5 nmi at 174 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.375278" lon="76.325278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL94</name>
-    <cmt>Maruvakad 34nmi 174T d5-10m</cmt>
-    <desc>KERALA / Maruvakad. 33.8 nmi at 174 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.370000" lon="76.326389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL95</name>
-    <cmt>Puthenthodu(Kannamali) 34nmi 174T d6-11m</cmt>
-    <desc>KERALA / Puthenthodu(Kannamali). 34.1 nmi at 174 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.364444" lon="76.326944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL96</name>
-    <cmt>Wadi 34nmi 174T d6-11m</cmt>
-    <desc>KERALA / Wadi. 34.4 nmi at 174 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.360556" lon="76.330833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL97</name>
-    <cmt>Moothakara 35nmi 173T d6-11m</cmt>
-    <desc>KERALA / Moothakara. 34.7 nmi at 173 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.355833" lon="76.333056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL98</name>
-    <cmt>Pallithottam 35nmi 173T d6-11m</cmt>
-    <desc>KERALA / Pallithottam. 35.0 nmi at 173 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.351667" lon="76.336944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL99</name>
-    <cmt>Eravipuram 35nmi 173T d6-11m</cmt>
-    <desc>KERALA / Eravipuram. 35.2 nmi at 173 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.346389" lon="76.338056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL100</name>
-    <cmt>Chillickal 36nmi 173T d6-11m</cmt>
-    <desc>KERALA / Chillickal. 35.6 nmi at 173 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.328333" lon="76.350833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL101</name>
-    <cmt>Pollethai 37nmi 172T d5-10m</cmt>
-    <desc>KERALA / Pollethai. 36.7 nmi at 172 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.325000" lon="76.355833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL102</name>
-    <cmt>Kottamkulangara 37nmi 171T d5-10m</cmt>
-    <desc>KERALA / Kottamkulangara. 37.0 nmi at 171 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.319722" lon="76.358611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL103</name>
-    <cmt>Chethy 37nmi 171T d4-9m</cmt>
-    <desc>KERALA / Chethy. 37.3 nmi at 171 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.313889" lon="76.359167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL104</name>
-    <cmt>Aratungal 38nmi 171T d5-10m</cmt>
-    <desc>KERALA / Aratungal. 37.7 nmi at 171 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.307778" lon="76.358333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL105</name>
-    <cmt>Arthunkal/Chennavely 38nmi 171T d6-11m</cmt>
-    <desc>KERALA / Arthunkal/Chennavely. 38.0 nmi at 171 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.301944" lon="76.359167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL106</name>
-    <cmt>Thykal 38nmi 171T d6-11m</cmt>
-    <desc>KERALA / Thykal. 38.4 nmi at 171 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.296944" lon="76.362222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL107</name>
-    <cmt>Sakthikulangara 39nmi 171T d6-11m</cmt>
-    <desc>KERALA / Sakthikulangara. 38.7 nmi at 171 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.292500" lon="76.366389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL108</name>
-    <cmt>Thankassery F.H. 39nmi 171T d6-11m</cmt>
-    <desc>KERALA / Thankassery F.H.. 39.0 nmi at 171 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.286667" lon="76.368056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL109</name>
-    <cmt>QuilonPort 39nmi 171T d6-11m</cmt>
-    <desc>KERALA / QuilonPort. 39.4 nmi at 171 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.283056" lon="76.372222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL110</name>
-    <cmt>Quilon 40nmi 170T d6-11m</cmt>
-    <desc>KERALA / Quilon. 39.6 nmi at 170 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.262500" lon="76.379444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL111</name>
-    <cmt>Valanjavazhy 41nmi 170T d7-12m</cmt>
-    <desc>KERALA / Valanjavazhy. 40.9 nmi at 170 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.258333" lon="76.380000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL112</name>
-    <cmt>Punnappra 41nmi 170T d7-12m</cmt>
-    <desc>KERALA / Punnappra. 41.1 nmi at 170 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.254444" lon="76.381944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL113</name>
-    <cmt>Kalarkod 41nmi 170T d7-12m</cmt>
-    <desc>KERALA / Kalarkod. 41.4 nmi at 170 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.251944" lon="76.385278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL114</name>
-    <cmt>AlleppeyBeach 42nmi 170T d6-11m</cmt>
-    <desc>KERALA / AlleppeyBeach. 41.6 nmi at 170 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.250556" lon="76.389167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL115</name>
-    <cmt>Thazhampally 42nmi 170T d6-11m</cmt>
-    <desc>KERALA / Thazhampally. 41.7 nmi at 170 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.247222" lon="76.391111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL116</name>
-    <cmt>Thumpolly 42nmi 169T d5-10m</cmt>
-    <desc>KERALA / Thumpolly. 41.9 nmi at 169 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.243056" lon="76.392222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL117</name>
-    <cmt>Chavara 42nmi 169T d3-8m</cmt>
-    <desc>KERALA / Chavara. 42.2 nmi at 169 deg true from home port. Depth 3-8 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.240556" lon="76.395556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL118</name>
-    <cmt>Puthenthura 42nmi 169T d4-9m</cmt>
-    <desc>KERALA / Puthenthura. 42.4 nmi at 169 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.237778" lon="76.398611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL119</name>
-    <cmt>Vettuthura 42nmi 169T d4-9m</cmt>
-    <desc>KERALA / Vettuthura. 42.5 nmi at 169 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.233889" lon="76.399444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL120</name>
-    <cmt>Neendakara 43nmi 169T d4-9m</cmt>
-    <desc>KERALA / Neendakara. 42.8 nmi at 169 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.519444" lon="75.817500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL60</name>
-    <cmt>Panchavadi 44nmi 323T d37-42m</cmt>
-    <desc>KERALA / Panchavadi. 43.6 nmi at 323 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.209722" lon="76.412778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL121</name>
-    <cmt>Padiyamkara Tekku 44nmi 168T d3-8m</cmt>
-    <desc>KERALA / Padiyamkara Tekku. 44.4 nmi at 168 deg true from home port. Depth 3-8 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.205556" lon="76.411111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL122</name>
-    <cmt>Ramancheri Tura 45nmi 168T d4-9m</cmt>
-    <desc>KERALA / Ramancheri Tura. 44.6 nmi at 168 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.201944" lon="76.408056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL123</name>
-    <cmt>Thrikunnapuzha 45nmi 169T d5-10m</cmt>
-    <desc>KERALA / Thrikunnapuzha. 44.8 nmi at 169 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.197778" lon="76.406944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL124</name>
-    <cmt>AzheekalJetty 45nmi 169T d7-12m</cmt>
-    <desc>KERALA / AzheekalJetty. 45.0 nmi at 169 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.193333" lon="76.407222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL125</name>
-    <cmt>Thottappally 45nmi 169T d7-12m</cmt>
-    <desc>KERALA / Thottappally. 45.3 nmi at 169 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.190000" lon="76.410278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL126</name>
-    <cmt>Alappattu 46nmi 169T d7-12m</cmt>
-    <desc>KERALA / Alappattu. 45.5 nmi at 169 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.186389" lon="76.413056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL127</name>
-    <cmt>Cheriazheekal 46nmi 169T d7-12m</cmt>
-    <desc>KERALA / Cheriazheekal. 45.7 nmi at 169 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.550833" lon="75.794167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL59</name>
-    <cmt>Edakazhiyur 46nmi 323T d36-41m</cmt>
-    <desc>KERALA / Edakazhiyur. 45.9 nmi at 323 deg true from home port. Depth 36-41 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.181944" lon="76.413333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL128</name>
-    <cmt>Purakkad 46nmi 169T d8-13m</cmt>
-    <desc>KERALA / Purakkad. 46.0 nmi at 169 deg true from home port. Depth 8-13 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.177778" lon="76.411944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL129</name>
-    <cmt>Ambalapuzha 46nmi 169T d8-13m</cmt>
-    <desc>KERALA / Ambalapuzha. 46.2 nmi at 169 deg true from home port. Depth 8-13 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.174722" lon="76.408611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL130</name>
-    <cmt>Kovilthottam 46nmi 169T d9-14m</cmt>
-    <desc>KERALA / Kovilthottam. 46.4 nmi at 169 deg true from home port. Depth 9-14 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.577500" lon="75.765833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL58</name>
-    <cmt>Vayilattur 48nmi 323T d37-42m</cmt>
-    <desc>KERALA / Vayilattur. 48.2 nmi at 323 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.611389" lon="75.750000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL57</name>
-    <cmt>Attupuram 50nmi 323T d35-40m</cmt>
-    <desc>KERALA / Attupuram. 50.4 nmi at 323 deg true from home port. Depth 35-40 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.083333" lon="76.313889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL131</name>
-    <cmt>Kochi 51nmi 176T d37-42m</cmt>
-    <desc>KERALA / Kochi. 51.1 nmi at 176 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.071111" lon="76.300833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL132</name>
-    <cmt>FortKochi 52nmi 177T d38-43m</cmt>
-    <desc>KERALA / FortKochi. 51.8 nmi at 177 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.650000" lon="75.755556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL56</name>
-    <cmt>Mannalamkunnu 52nmi 325T d33-38m</cmt>
-    <desc>KERALA / Mannalamkunnu. 52.0 nmi at 325 deg true from home port. Depth 33-38 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.055000" lon="76.293333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL133</name>
-    <cmt>Tiruvallam 53nmi 178T d38-43m</cmt>
-    <desc>KERALA / Tiruvallam. 52.7 nmi at 178 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.047778" lon="76.275833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL134</name>
-    <cmt>Vypeen 53nmi 179T d42-47m</cmt>
-    <desc>KERALA / Vypeen. 53.1 nmi at 179 deg true from home port. Depth 42-47 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.687778" lon="75.751944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL55</name>
-    <cmt>Palappetty 54nmi 326T d31-36m</cmt>
-    <desc>KERALA / Palappetty. 54.0 nmi at 326 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.031667" lon="76.266111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL135</name>
-    <cmt>PanathuraSouth 54nmi 180T d45-50m</cmt>
-    <desc>KERALA / PanathuraSouth. 54.1 nmi at 180 deg true from home port. Depth 45-50 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.027778" lon="76.296389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL137</name>
-    <cmt>Vizhinjam&amp;Kottapuram 54nmi 178T d38-43m</cmt>
-    <desc>KERALA / Vizhinjam&amp;Kottapuram. 54.3 nmi at 178 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.027778" lon="76.316111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL136</name>
-    <cmt>Vilinjam 54nmi 177T d34-39m</cmt>
-    <desc>KERALA / Vilinjam. 54.4 nmi at 177 deg true from home port. Depth 34-39 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.018333" lon="76.279167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL138</name>
-    <cmt>Kovalad 55nmi 179T d44-49m</cmt>
-    <desc>KERALA / Kovalad. 54.9 nmi at 179 deg true from home port. Depth 44-49 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="9.016667" lon="76.332222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL139</name>
-    <cmt>VizhinjamNorth 55nmi 176T d37-42m</cmt>
-    <desc>KERALA / VizhinjamNorth. 55.1 nmi at 176 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.713889" lon="75.723056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL54</name>
-    <cmt>Veliyangod 56nmi 326T d34-39m</cmt>
-    <desc>KERALA / Veliyangod. 56.3 nmi at 326 deg true from home port. Depth 34-39 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.998056" lon="76.335833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL140</name>
-    <cmt>Mariyanadu 56nmi 176T d43-48m</cmt>
-    <desc>KERALA / Mariyanadu. 56.3 nmi at 176 deg true from home port. Depth 43-48 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.742500" lon="75.696944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL53</name>
-    <cmt>Purattur 58nmi 325T d37-42m</cmt>
-    <desc>KERALA / Purattur. 58.5 nmi at 325 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.779444" lon="75.685278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL52</name>
-    <cmt>Ponnani 61nmi 326T d36-41m</cmt>
-    <desc>KERALA / Ponnani. 60.8 nmi at 326 deg true from home port. Depth 36-41 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="10.818333" lon="75.684167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL51</name>
-    <cmt>Vakkad 63nmi 327T d32-37m</cmt>
-    <desc>KERALA / Vakkad. 62.7 nmi at 327 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.631667" lon="76.556944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL141</name>
-    <cmt>Edaval 80nmi 167T d46-51m</cmt>
-    <desc>KERALA / Edaval. 79.9 nmi at 167 deg true from home port. Depth 46-51 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.630556" lon="76.573056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL142</name>
-    <cmt>Vettoor 80nmi 167T d45-50m</cmt>
-    <desc>KERALA / Vettoor. 80.2 nmi at 167 deg true from home port. Depth 45-50 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.623889" lon="76.585833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL143</name>
-    <cmt>Chilakkoor 81nmi 166T d47-52m</cmt>
-    <desc>KERALA / Chilakkoor. 80.8 nmi at 166 deg true from home port. Depth 47-52 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.620000" lon="76.600833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL145</name>
-    <cmt>Arivalam&amp;Rathikkal 81nmi 166T d47-52m</cmt>
-    <desc>KERALA / Arivalam&amp;Rathikkal. 81.2 nmi at 166 deg true from home port. Depth 47-52 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.622778" lon="76.616667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL144</name>
-    <cmt>Mampally 81nmi 165T d48-53m</cmt>
-    <desc>KERALA / Mampally. 81.3 nmi at 165 deg true from home port. Depth 48-53 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.613056" lon="76.626111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL146</name>
-    <cmt>Kappil 82nmi 165T d50-55m</cmt>
-    <desc>KERALA / Kappil. 82.0 nmi at 165 deg true from home port. Depth 50-55 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.601111" lon="76.617222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL147</name>
-    <cmt>Edava 82nmi 165T d48-53m</cmt>
-    <desc>KERALA / Edava. 82.5 nmi at 165 deg true from home port. Depth 48-53 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.588333" lon="76.610833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL148</name>
-    <cmt>Paravoor 83nmi 166T d47-52m</cmt>
-    <desc>KERALA / Paravoor. 83.2 nmi at 166 deg true from home port. Depth 47-52 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.576667" lon="76.620833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL149</name>
-    <cmt>Pozhikkara 84nmi 165T d48-53m</cmt>
-    <desc>KERALA / Pozhikkara. 84.0 nmi at 165 deg true from home port. Depth 48-53 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.571389" lon="76.635833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL150</name>
-    <cmt>Tanni 84nmi 165T d48-53m</cmt>
-    <desc>KERALA / Tanni. 84.5 nmi at 165 deg true from home port. Depth 48-53 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.533889" lon="76.735000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL151</name>
-    <cmt>Puthukurichi 88nmi 161T d39-44m</cmt>
-    <desc>KERALA / Puthukurichi. 88.4 nmi at 161 deg true from home port. Depth 39-44 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.527778" lon="76.732500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL152</name>
-    <cmt>Puthenthoppu 89nmi 162T d40-45m</cmt>
-    <desc>KERALA / Puthenthoppu. 88.7 nmi at 162 deg true from home port. Depth 40-45 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.521111" lon="76.733333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL153</name>
-    <cmt>St.Andrews 89nmi 162T d43-48m</cmt>
-    <desc>KERALA / St.Andrews. 89.1 nmi at 162 deg true from home port. Depth 43-48 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.516111" lon="76.737778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL154</name>
-    <cmt>Pallithura 89nmi 162T d46-51m</cmt>
-    <desc>KERALA / Pallithura. 89.4 nmi at 162 deg true from home port. Depth 46-51 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.513056" lon="76.743889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL155</name>
-    <cmt>Perumathura 90nmi 161T d47-52m</cmt>
-    <desc>KERALA / Perumathura. 89.7 nmi at 161 deg true from home port. Depth 47-52 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.508333" lon="76.748333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL156</name>
-    <cmt>Thumba 90nmi 161T d47-52m</cmt>
-    <desc>KERALA / Thumba. 90.1 nmi at 161 deg true from home port. Depth 47-52 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.501667" lon="76.750000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL157</name>
-    <cmt>Kochuveli 90nmi 161T d51-56m</cmt>
-    <desc>KERALA / Kochuveli. 90.5 nmi at 161 deg true from home port. Depth 51-56 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.175000" lon="75.369167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL50</name>
-    <cmt>PuthiyappaFH 91nmi 325T d45-50m</cmt>
-    <desc>KERALA / PuthiyappaFH. 90.8 nmi at 325 deg true from home port. Depth 45-50 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.496944" lon="76.754722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL158</name>
-    <cmt>Poothura 91nmi 161T d55-60m</cmt>
-    <desc>KERALA / Poothura. 90.9 nmi at 161 deg true from home port. Depth 55-60 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.494722" lon="76.761111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL159</name>
-    <cmt>AnjengoSouth 91nmi 161T d49-54m</cmt>
-    <desc>KERALA / AnjengoSouth. 91.1 nmi at 161 deg true from home port. Depth 49-54 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.488889" lon="76.764167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL160</name>
-    <cmt>AnjengoNorth 92nmi 161T d51-56m</cmt>
-    <desc>KERALA / AnjengoNorth. 91.5 nmi at 161 deg true from home port. Depth 51-56 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.196667" lon="75.353056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL49</name>
-    <cmt>Chemancheri 92nmi 325T d44-49m</cmt>
-    <desc>KERALA / Chemancheri. 92.4 nmi at 325 deg true from home port. Depth 44-49 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.206389" lon="75.326667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL48</name>
-    <cmt>Poilkavu 94nmi 324T d70-75m</cmt>
-    <desc>KERALA / Poilkavu. 93.8 nmi at 324 deg true from home port. Depth 70-75 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.440000" lon="76.806389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL161</name>
-    <cmt>Valiaveli 95nmi 160T d43-48m</cmt>
-    <desc>KERALA / Valiaveli. 95.1 nmi at 160 deg true from home port. Depth 43-48 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.221944" lon="75.303333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL47</name>
-    <cmt>Kollam 95nmi 324T d70-75m</cmt>
-    <desc>KERALA / Kollam. 95.4 nmi at 324 deg true from home port. Depth 70-75 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.429167" lon="76.810000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL162</name>
-    <cmt>Vell 96nmi 160T d38-43m</cmt>
-    <desc>KERALA / Vell. 95.8 nmi at 160 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.418056" lon="76.810000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL163</name>
-    <cmt>Vettucaud 96nmi 160T d36-41m</cmt>
-    <desc>KERALA / Vettucaud. 96.4 nmi at 160 deg true from home port. Depth 36-41 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.407222" lon="76.806111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL164</name>
-    <cmt>Kannanthura 97nmi 160T d41-46m</cmt>
-    <desc>KERALA / Kannanthura. 96.9 nmi at 160 deg true from home port. Depth 41-46 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.243056" lon="75.285000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL46</name>
-    <cmt>Quilandy/Koloth(Defunct) 97nmi 324T d56-</cmt>
-    <desc>KERALA / Quilandy/Koloth(Defunct). 97.0 nmi at 324 deg true from home port. Depth 56-61 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.396111" lon="76.806667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL165</name>
-    <cmt>Kochuthoppu 98nmi 161T d44-49m</cmt>
-    <desc>KERALA / Kochuthoppu. 97.6 nmi at 161 deg true from home port. Depth 44-49 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.387222" lon="76.813056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL166</name>
-    <cmt>Trivandrum 98nmi 160T d44-49m</cmt>
-    <desc>KERALA / Trivandrum. 98.2 nmi at 160 deg true from home port. Depth 44-49 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.268611" lon="75.273611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL45</name>
-    <cmt>Kadalur Pt 99nmi 324T d29-34m</cmt>
-    <desc>KERALA / Kadalur Pt. 98.6 nmi at 324 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.380278" lon="76.821389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL167</name>
-    <cmt>Valiathura/ValiathuraPier 99nmi 160T d45</cmt>
-    <desc>KERALA / Valiathura/ValiathuraPier. 98.7 nmi at 160 deg true from home port. Depth 45-50 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.374444" lon="76.830833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL168</name>
-    <cmt>Cheriathura 99nmi 160T d45-50m</cmt>
-    <desc>KERALA / Cheriathura. 99.3 nmi at 160 deg true from home port. Depth 45-50 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.363333" lon="76.833333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL169</name>
-    <cmt>Bheemapally 100nmi 160T d46-51m</cmt>
-    <desc>KERALA / Bheemapally. 99.9 nmi at 160 deg true from home port. Depth 46-51 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.296389" lon="75.268889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL44</name>
-    <cmt>Kizhur 100nmi 324T d35-40m</cmt>
-    <desc>KERALA / Kizhur. 100.1 nmi at 324 deg true from home port. Depth 35-40 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="8.354722" lon="76.840278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL170</name>
-    <cmt>Poonthura 101nmi 160T d47-52m</cmt>
-    <desc>KERALA / Poonthura. 100.6 nmi at 160 deg true from home port. Depth 47-52 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.318889" lon="75.252500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL43</name>
-    <cmt>Tikkoti 102nmi 324T d43-48m</cmt>
-    <desc>KERALA / Tikkoti. 101.8 nmi at 324 deg true from home port. Depth 43-48 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.341389" lon="75.235833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL42</name>
-    <cmt>Thikkodi(Kodikkal) 104nmi 324T d52-57m</cmt>
-    <desc>KERALA / Thikkodi(Kodikkal). 103.5 nmi at 324 deg true from home port. Depth 52-57 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.367778" lon="75.226944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL41</name>
-    <cmt>Moodady 105nmi 324T d50-55m</cmt>
-    <desc>KERALA / Moodady. 105.0 nmi at 324 deg true from home port. Depth 50-55 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.909444" lon="75.150000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL40</name>
-    <cmt>Badagara 135nmi 331T d23-28m</cmt>
-    <desc>KERALA / Badagara. 134.8 nmi at 331 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.921944" lon="75.137778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL39</name>
-    <cmt>Nalliyankara 136nmi 331T d24-29m</cmt>
-    <desc>KERALA / Nalliyankara. 135.8 nmi at 331 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.928056" lon="75.121667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL38</name>
-    <cmt>Uralungal 137nmi 331T d25-30m</cmt>
-    <desc>KERALA / Uralungal. 136.6 nmi at 331 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.935278" lon="75.105556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL37</name>
-    <cmt>ChombalaFH 138nmi 330T d26-31m</cmt>
-    <desc>KERALA / ChombalaFH. 137.5 nmi at 330 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.950000" lon="75.096944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL36</name>
-    <cmt>NewMahe 138nmi 330T d30-35m</cmt>
-    <desc>KERALA / NewMahe. 138.5 nmi at 330 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.967500" lon="75.096111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL35</name>
-    <cmt>Tellicherry 139nmi 331T d26-31m</cmt>
-    <desc>KERALA / Tellicherry. 139.4 nmi at 331 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="11.984722" lon="75.095833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL34</name>
-    <cmt>Muzhuppilangad 140nmi 331T d24-29m</cmt>
-    <desc>KERALA / Muzhuppilangad. 140.3 nmi at 331 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.001111" lon="75.089167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL33</name>
-    <cmt>Edakkad 141nmi 331T d24-29m</cmt>
-    <desc>KERALA / Edakkad. 141.4 nmi at 331 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.013889" lon="75.076944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL32</name>
-    <cmt>AyikkaraFH 142nmi 331T d26-31m</cmt>
-    <desc>KERALA / AyikkaraFH. 142.4 nmi at 331 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.022500" lon="75.061944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL31</name>
-    <cmt>Kannur 143nmi 330T d28-33m</cmt>
-    <desc>KERALA / Kannur. 143.3 nmi at 330 deg true from home port. Depth 28-33 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.140000" lon="74.993611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL30</name>
-    <cmt>Valapattanam 151nmi 330T d30-35m</cmt>
-    <desc>KERALA / Valapattanam. 151.3 nmi at 330 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.156389" lon="74.988333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL29</name>
-    <cmt>AzheecodeSouth 152nmi 331T d29-34m</cmt>
-    <desc>KERALA / AzheecodeSouth. 152.3 nmi at 331 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.168056" lon="74.975833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL28</name>
-    <cmt>Azheecode 153nmi 330T d29-34m</cmt>
-    <desc>KERALA / Azheecode. 153.3 nmi at 330 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.178333" lon="74.962500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL27</name>
-    <cmt>Koloth 154nmi 330T d31-36m</cmt>
-    <desc>KERALA / Koloth. 154.2 nmi at 330 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.193889" lon="74.955833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL26</name>
-    <cmt>Azhikal 155nmi 330T d32-37m</cmt>
-    <desc>KERALA / Azhikal. 155.2 nmi at 330 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.211111" lon="74.957778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL25</name>
-    <cmt>Ettikulam 156nmi 331T d30-35m</cmt>
-    <desc>KERALA / Ettikulam. 156.1 nmi at 331 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.228056" lon="74.959167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL24</name>
-    <cmt>Kotte Kunnu 157nmi 331T d28-33m</cmt>
-    <desc>KERALA / Kotte Kunnu. 156.9 nmi at 331 deg true from home port. Depth 28-33 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.244167" lon="74.953333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL23</name>
-    <cmt>Kunnariyam 158nmi 331T d29-34m</cmt>
-    <desc>KERALA / Kunnariyam. 157.9 nmi at 331 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.256111" lon="74.941389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL22</name>
-    <cmt>Kavvayi 159nmi 331T d31-36m</cmt>
-    <desc>KERALA / Kavvayi. 158.9 nmi at 331 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.267778" lon="74.929167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL21</name>
-    <cmt>Maniyat 160nmi 331T d31-36m</cmt>
-    <desc>KERALA / Maniyat. 159.8 nmi at 331 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.433056" lon="74.920278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL20</name>
-    <cmt>CheruvathurFH 169nmi 332T d16-21m</cmt>
-    <desc>KERALA / CheruvathurFH. 168.8 nmi at 332 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.438889" lon="74.903889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL19</name>
-    <cmt>BadagaraAzhithala 170nmi 332T d19-24m</cmt>
-    <desc>KERALA / BadagaraAzhithala. 169.5 nmi at 332 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.453056" lon="74.894722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL18</name>
-    <cmt>Thaikadappuram 170nmi 332T d17-22m</cmt>
-    <desc>KERALA / Thaikadappuram. 170.5 nmi at 332 deg true from home port. Depth 17-22 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.470278" lon="74.891944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL17</name>
-    <cmt>Nileswaram 172nmi 332T d15-20m</cmt>
-    <desc>KERALA / Nileswaram. 171.5 nmi at 332 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.487778" lon="74.892222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL16</name>
-    <cmt>Hosdrug 172nmi 332T d15-20m</cmt>
-    <desc>KERALA / Hosdrug. 172.4 nmi at 332 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.503889" lon="74.886111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL15</name>
-    <cmt>Ajanoor-N-Bella 173nmi 332T d16-21m</cmt>
-    <desc>KERALA / Ajanoor-N-Bella. 173.4 nmi at 332 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.515833" lon="74.873889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL14</name>
-    <cmt>Chittari 174nmi 332T d19-24m</cmt>
-    <desc>KERALA / Chittari. 174.4 nmi at 332 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.520000" lon="74.856944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL13</name>
-    <cmt>Pallikere 175nmi 332T d23-28m</cmt>
-    <desc>KERALA / Pallikere. 175.1 nmi at 332 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.525833" lon="74.840556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL12</name>
-    <cmt>Bekal 176nmi 332T d23-28m</cmt>
-    <desc>KERALA / Bekal. 175.8 nmi at 332 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.542222" lon="74.837222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL11</name>
-    <cmt>Kotikulam 177nmi 332T d18-23m</cmt>
-    <desc>KERALA / Kotikulam. 176.8 nmi at 332 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.629722" lon="74.851944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL10</name>
-    <cmt>ThalangarJetty 181nmi 333T d14-19m</cmt>
-    <desc>KERALA / ThalangarJetty. 181.0 nmi at 333 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.638611" lon="74.839722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL09</name>
-    <cmt>Kasaragod 182nmi 333T d16-21m</cmt>
-    <desc>KERALA / Kasaragod. 181.8 nmi at 333 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.648889" lon="74.828333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL08</name>
-    <cmt>Adakathbail 183nmi 333T d16-21m</cmt>
-    <desc>KERALA / Adakathbail. 182.7 nmi at 333 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.662778" lon="74.822778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL07</name>
-    <cmt>Mogral 184nmi 333T d15-20m</cmt>
-    <desc>KERALA / Mogral. 183.6 nmi at 333 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.678056" lon="74.821111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL06</name>
-    <cmt>Koipadi 184nmi 333T d15-20m</cmt>
-    <desc>KERALA / Koipadi. 184.4 nmi at 333 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.693333" lon="74.822222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL05</name>
-    <cmt>Kumbla 185nmi 333T d15-20m</cmt>
-    <desc>KERALA / Kumbla. 185.2 nmi at 333 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.707778" lon="74.818333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL04</name>
-    <cmt>Arikkadi 186nmi 333T d14-19m</cmt>
-    <desc>KERALA / Arikkadi. 186.1 nmi at 333 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.718889" lon="74.808056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL03</name>
-    <cmt>Uppala 187nmi 333T d15-20m</cmt>
-    <desc>KERALA / Uppala. 186.9 nmi at 333 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.733889" lon="74.806667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL02</name>
-    <cmt>Manjeshwara 188nmi 333T d14-19m</cmt>
-    <desc>KERALA / Manjeshwara. 187.8 nmi at 333 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.748889" lon="74.810278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KL01</name>
-    <cmt>Kunzhathur 188nmi 333T d13-18m</cmt>
-    <desc>KERALA / Kunzhathur. 188.5 nmi at 333 deg true from home port. Depth 13-18 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="12.978889" lon="74.560556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="13.472778" lon="74.472222">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA20</name>
-    <cmt>Suratakal Pt 208nmi 331T d37-42m</cmt>
-    <desc>KARNATAKA / Suratakal Pt. 207.5 nmi at 331 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
+    <cmt>Navunda 236nmi 334T d30-35m</cmt>
+    <desc>KARNATAKA / Navunda. 236.0 nmi at 334 deg true from home port. Depth 30-35 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="13.029444" lon="74.547778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA19</name>
-    <cmt>Hosabettu-Udaivar 210nmi 332T d36-41m</cmt>
-    <desc>KARNATAKA / Hosabettu-Udaivar. 210.5 nmi at 332 deg true from home port. Depth 36-41 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="13.068611" lon="74.518056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="13.534444" lon="74.475278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA18</name>
-    <cmt>Mulki 213nmi 331T d37-42m</cmt>
-    <desc>KARNATAKA / Mulki. 213.4 nmi at 331 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
+    <cmt>Gangoli 239nmi 334T d31-36m</cmt>
+    <desc>KARNATAKA / Gangoli. 239.2 nmi at 334 deg true from home port. Depth 31-36 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="13.114167" lon="74.498056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="13.275833" lon="73.875000">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA24</name>
+    <cmt>Coondapoor (gangoli) 244nmi 325T d67-72m</cmt>
+    <desc>KARNATAKA / Coondapoor (gangoli). 243.9 nmi at 325 deg true from home port. Depth 67-72 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="13.265556" lon="73.733889">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA25</name>
+    <cmt>Hangarkatta 248nmi 323T d81-86m</cmt>
+    <desc>KARNATAKA / Hangarkatta. 248.3 nmi at 323 deg true from home port. Depth 81-86 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="13.365278" lon="73.646667">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA23</name>
+    <cmt>Kota 256nmi 323T d92-97m</cmt>
+    <desc>KARNATAKA / Kota. 256.2 nmi at 323 deg true from home port. Depth 92-97 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="13.488056" lon="73.571667">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA19</name>
+    <cmt>Bhatkal 265nmi 324T d113-118m</cmt>
+    <desc>KARNATAKA / Bhatkal. 264.7 nmi at 324 deg true from home port. Depth 113-118 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="13.832500" lon="74.068611">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA17</name>
-    <cmt>Kapu 216nmi 332T d39-44m</cmt>
-    <desc>KARNATAKA / Kapu. 216.3 nmi at 332 deg true from home port. Depth 39-44 m. Valid until 2026-12-08.</desc>
+    <cmt>Mangalore 266nmi 331T d52-57m</cmt>
+    <desc>KARNATAKA / Mangalore. 266.0 nmi at 331 deg true from home port. Depth 52-57 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="13.621944" lon="74.371667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA16</name>
-    <cmt>Coondapoor (gangoli) 247nmi 333T d36-41m</cmt>
-    <desc>KARNATAKA / Coondapoor (gangoli). 246.6 nmi at 333 deg true from home port. Depth 36-41 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="13.678056" lon="74.373889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA15</name>
-    <cmt>Gangoli 250nmi 334T d35-40m</cmt>
-    <desc>KARNATAKA / Gangoli. 249.5 nmi at 334 deg true from home port. Depth 35-40 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="13.725000" lon="74.403611">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.101944" lon="74.213889">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA14</name>
-    <cmt>Navunda 251nmi 334T d33-38m</cmt>
-    <desc>KARNATAKA / Navunda. 251.3 nmi at 334 deg true from home port. Depth 33-38 m. Valid until 2026-12-08.</desc>
+    <cmt>Navayatkere 276nmi 334T d36-41m</cmt>
+    <desc>KARNATAKA / Navayatkere. 276.4 nmi at 334 deg true from home port. Depth 36-41 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="13.779722" lon="74.393889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA13</name>
-    <cmt>Baindur 254nmi 335T d29-34m</cmt>
-    <desc>KARNATAKA / Baindur. 254.5 nmi at 335 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="13.993333" lon="74.250000">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.159167" lon="74.150556">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA12</name>
-    <cmt>Shirali 270nmi 334T d38-43m</cmt>
-    <desc>KARNATAKA / Shirali. 269.6 nmi at 334 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
+    <cmt>Honavar 281nmi 334T d52-57m</cmt>
+    <desc>KARNATAKA / Honavar. 281.1 nmi at 334 deg true from home port. Depth 52-57 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.053611" lon="74.201667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA11</name>
-    <cmt>Navayatkere 274nmi 334T d37-42m</cmt>
-    <desc>KARNATAKA / Navayatkere. 274.1 nmi at 334 deg true from home port. Depth 37-42 m. Valid until 2026-12-08.</desc>
+  <wpt lat="13.939722" lon="73.716389">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA16</name>
+    <cmt>New Mangalore 282nmi 328T d92-97m</cmt>
+    <desc>KARNATAKA / New Mangalore. 282.0 nmi at 328 deg true from home port. Depth 92-97 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.057778" lon="74.127222">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.022778" lon="73.746667">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA15</name>
+    <cmt>Suratakal Pt 285nmi 329T d67-72m</cmt>
+    <desc>KARNATAKA / Suratakal Pt. 285.3 nmi at 329 deg true from home port. Depth 67-72 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="14.232778" lon="74.106944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA10</name>
-    <cmt>Mavalli 276nmi 333T d41-46m</cmt>
-    <desc>KARNATAKA / Mavalli. 276.3 nmi at 333 deg true from home port. Depth 41-46 m. Valid until 2026-12-08.</desc>
+    <cmt>Kasarkod 286nmi 334T d38-43m</cmt>
+    <desc>KARNATAKA / Kasarkod. 286.1 nmi at 334 deg true from home port. Depth 38-43 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.081944" lon="74.056389">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.110556" lon="73.756389">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA13</name>
+    <cmt>Shirali 290nmi 330T d48-53m</cmt>
+    <desc>KARNATAKA / Shirali. 289.5 nmi at 330 deg true from home port. Depth 48-53 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="14.316944" lon="74.090556">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA09</name>
-    <cmt>Kasarkod 280nmi 333T d52-57m</cmt>
-    <desc>KARNATAKA / Kasarkod. 279.5 nmi at 333 deg true from home port. Depth 52-57 m. Valid until 2026-12-08.</desc>
+    <cmt>Karki 291nmi 334T d43-48m</cmt>
+    <desc>KARNATAKA / Karki. 291.1 nmi at 334 deg true from home port. Depth 43-48 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.387778" lon="74.057500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA08</name>
-    <cmt>Dhareshvar 296nmi 334T d52-57m</cmt>
-    <desc>KARNATAKA / Dhareshvar. 295.7 nmi at 334 deg true from home port. Depth 52-57 m. Valid until 2026-12-08.</desc>
+  <wpt lat="14.198056" lon="73.743056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA11</name>
+    <cmt>Mavalli 294nmi 330T d88-93m</cmt>
+    <desc>KARNATAKA / Mavalli. 294.4 nmi at 330 deg true from home port. Depth 88-93 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.445833" lon="74.061667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA07</name>
-    <cmt>Kumta Pt 299nmi 335T d44-49m</cmt>
-    <desc>KARNATAKA / Kumta Pt. 298.7 nmi at 335 deg true from home port. Depth 44-49 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="14.508056" lon="74.053333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA06</name>
-    <cmt>Tadri 302nmi 335T d46-51m</cmt>
-    <desc>KARNATAKA / Tadri. 302.3 nmi at 335 deg true from home port. Depth 46-51 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="14.560556" lon="74.018333">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.604444" lon="74.039722">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA05</name>
-    <cmt>Gangavali 306nmi 335T d41-46m</cmt>
-    <desc>KARNATAKA / Gangavali. 306.0 nmi at 335 deg true from home port. Depth 41-46 m. Valid until 2026-12-08.</desc>
+    <cmt>Belekeri 308nmi 335T d35-40m</cmt>
+    <desc>KARNATAKA / Belekeri. 307.8 nmi at 335 deg true from home port. Depth 35-40 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.717778" lon="73.813056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.646944" lon="73.972778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA04</name>
-    <cmt>Belekeri 320nmi 334T d51-56m</cmt>
-    <desc>KARNATAKA / Belekeri. 319.7 nmi at 334 deg true from home port. Depth 51-56 m. Valid until 2026-12-08.</desc>
+    <cmt>Majali 312nmi 335T d36-41m</cmt>
+    <desc>KARNATAKA / Majali. 311.8 nmi at 335 deg true from home port. Depth 36-41 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.763056" lon="73.802500">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.471667" lon="73.552778">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA08</name>
+    <cmt>Dhareshvar 314nmi 330T d56-61m</cmt>
+    <desc>KARNATAKA / Dhareshvar. 314.1 nmi at 330 deg true from home port. Depth 56-61 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="14.653333" lon="73.891944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA03</name>
-    <cmt>Sadasguvgarg 322nmi 334T d54-59m</cmt>
-    <desc>KARNATAKA / Sadasguvgarg. 322.4 nmi at 334 deg true from home port. Depth 54-59 m. Valid until 2026-12-08.</desc>
+    <cmt>Sadasguvgarg 314nmi 334T d45-50m</cmt>
+    <desc>KARNATAKA / Sadasguvgarg. 314.2 nmi at 334 deg true from home port. Depth 45-50 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="14.806389" lon="73.781944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>KA02</name>
-    <cmt>Majali 325nmi 334T d48-53m</cmt>
-    <desc>KARNATAKA / Majali. 325.2 nmi at 334 deg true from home port. Depth 48-53 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="14.834444" lon="73.742778">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.692222" lon="73.821667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>KA01</name>
-    <cmt>Karwar 328nmi 333T d50-55m</cmt>
-    <desc>KARNATAKA / Karwar. 327.8 nmi at 333 deg true from home port. Depth 50-55 m. Valid until 2026-12-08.</desc>
+    <cmt>Karwar 318nmi 334T d52-57m</cmt>
+    <desc>KARNATAKA / Karwar. 318.1 nmi at 334 deg true from home port. Depth 52-57 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.320278" lon="73.670556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="14.537778" lon="73.494167">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA07</name>
+    <cmt>Kumta Pt 319nmi 330T d89-94m</cmt>
+    <desc>KARNATAKA / Kumta Pt. 319.3 nmi at 330 deg true from home port. Depth 89-94 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="14.579722" lon="73.416667">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA06</name>
+    <cmt>Tadri 324nmi 329T d107-112m</cmt>
+    <desc>KARNATAKA / Tadri. 323.7 nmi at 329 deg true from home port. Depth 107-112 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="14.655833" lon="73.371111">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>KA02</name>
+    <cmt>Gangavali 329nmi 329T d99-104m</cmt>
+    <desc>KARNATAKA / Gangavali. 329.0 nmi at 329 deg true from home port. Depth 99-104 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="15.141111" lon="73.781389">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA07</name>
-    <cmt>Betul 356nmi 335T d29-34m</cmt>
-    <desc>GOA / Betul. 355.6 nmi at 335 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
+    <cmt>Cutbona 343nmi 335T d26-31m</cmt>
+    <desc>GOA / Cutbona. 343.2 nmi at 335 deg true from home port. Depth 26-31 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.363333" lon="73.631944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.195556" lon="73.766111">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA06</name>
-    <cmt>Fatarde 359nmi 335T d36-41m</cmt>
-    <desc>GOA / Fatarde. 358.9 nmi at 335 deg true from home port. Depth 36-41 m. Valid until 2026-12-08.</desc>
+    <cmt>Fatarde 346nmi 335T d27-32m</cmt>
+    <desc>GOA / Fatarde. 346.5 nmi at 335 deg true from home port. Depth 27-32 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.416667" lon="73.601389">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.235556" lon="73.723333">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA05</name>
-    <cmt>Majorde 363nmi 335T d33-38m</cmt>
-    <desc>GOA / Majorde. 362.6 nmi at 335 deg true from home port. Depth 33-38 m. Valid until 2026-12-08.</desc>
+    <cmt>Majorde 350nmi 335T d28-33m</cmt>
+    <desc>GOA / Majorde. 349.8 nmi at 335 deg true from home port. Depth 28-33 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.578056" lon="73.546111">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.558056" lon="73.370556">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA04</name>
-    <cmt>Santerem Pt (Vasco) 373nmi 335T d33-38m</cmt>
-    <desc>GOA / Santerem Pt (Vasco). 372.6 nmi at 335 deg true from home port. Depth 33-38 m. Valid until 2026-12-08.</desc>
+    <cmt>Panaji (Malim) 376nmi 334T d57-62m</cmt>
+    <desc>GOA / Panaji (Malim). 376.1 nmi at 334 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.603056" lon="73.541389">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.578611" lon="73.340000">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA03</name>
-    <cmt>Panaji (Malim) 374nmi 335T d32-37m</cmt>
-    <desc>GOA / Panaji (Malim). 374.1 nmi at 335 deg true from home port. Depth 32-37 m. Valid until 2026-12-08.</desc>
+    <cmt>Santerem Pt (Vasco) 378nmi 333T d57-62m</cmt>
+    <desc>GOA / Santerem Pt (Vasco). 378.0 nmi at 333 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.627778" lon="73.533889">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.612500" lon="73.333056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA02</name>
-    <cmt>Aguada 376nmi 335T d29-34m</cmt>
-    <desc>GOA / Aguada. 375.6 nmi at 335 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
+    <cmt>Aguada 380nmi 334T d57-62m</cmt>
+    <desc>GOA / Aguada. 380.0 nmi at 334 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="15.654167" lon="73.536389">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.635000" lon="73.361944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>GA01</name>
-    <cmt>Chapora 377nmi 335T d28-33m</cmt>
-    <desc>GOA / Chapora. 377.0 nmi at 335 deg true from home port. Depth 28-33 m. Valid until 2026-12-08.</desc>
+    <cmt>Chapora 380nmi 334T d52-57m</cmt>
+    <desc>GOA / Chapora. 380.4 nmi at 334 deg true from home port. Depth 52-57 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.122500" lon="73.163333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH149</name>
-    <cmt>Dhurivada 412nmi 334T d50-55m</cmt>
-    <desc>MAHARASHTRA / Dhurivada. 411.6 nmi at 334 deg true from home port. Depth 50-55 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.134167" lon="73.170278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH148</name>
-    <cmt>Talashil 412nmi 334T d48-53m</cmt>
-    <desc>MAHARASHTRA / Talashil. 412.0 nmi at 334 deg true from home port. Depth 48-53 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.147778" lon="73.170556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH147</name>
-    <cmt>Sarjekot-MiryaBandh 413nmi 334T d46-51m</cmt>
-    <desc>MAHARASHTRA / Sarjekot-MiryaBandh. 412.8 nmi at 334 deg true from home port. Depth 46-51 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.168056" lon="73.201944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH144</name>
-    <cmt>Tondavli 413nmi 335T d42-47m</cmt>
-    <desc>MAHARASHTRA / Tondavli. 413.0 nmi at 335 deg true from home port. Depth 42-47 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.165278" lon="73.188889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH145</name>
-    <cmt>Kunkeshwar 413nmi 334T d44-49m</cmt>
-    <desc>MAHARASHTRA / Kunkeshwar. 413.2 nmi at 334 deg true from home port. Depth 44-49 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.159722" lon="73.176667">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH146</name>
-    <cmt>Kunkeshwar/Katvan 413nmi 334T d42-47m</cmt>
-    <desc>MAHARASHTRA / Kunkeshwar/Katvan. 413.2 nmi at 334 deg true from home port. Depth 42-47 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.180556" lon="73.205556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH143</name>
-    <cmt>Achara 414nmi 335T d41-46m</cmt>
-    <desc>MAHARASHTRA / Achara. 413.6 nmi at 335 deg true from home port. Depth 41-46 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.194444" lon="73.225833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH141</name>
-    <cmt>Achra Pt 414nmi 335T d38-43m</cmt>
-    <desc>MAHARASHTRA / Achra Pt. 413.9 nmi at 335 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.190278" lon="73.213056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH142</name>
-    <cmt>Mithbao 414nmi 335T d41-46m</cmt>
-    <desc>MAHARASHTRA / Mithbao. 414.0 nmi at 335 deg true from home port. Depth 41-46 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.204722" lon="73.234167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH140</name>
-    <cmt>Munge 414nmi 335T d38-43m</cmt>
-    <desc>MAHARASHTRA / Munge. 414.2 nmi at 335 deg true from home port. Depth 38-43 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.476111" lon="73.267500">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH139</name>
-    <cmt>Anandwadi(Devgad) 428nmi 336T d20-25m</cmt>
-    <desc>MAHARASHTRA / Anandwadi(Devgad). 428.1 nmi at 336 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.493611" lon="73.246111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH138</name>
-    <cmt>Devgarh 430nmi 336T d24-29m</cmt>
-    <desc>MAHARASHTRA / Devgarh. 429.5 nmi at 336 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.512500" lon="73.228889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH137</name>
-    <cmt>Kalamaiwadi 431nmi 336T d26-31m</cmt>
-    <desc>MAHARASHTRA / Kalamaiwadi. 431.0 nmi at 336 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.538333" lon="73.230000">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH136</name>
-    <cmt>Jambhari 432nmi 336T d25-30m</cmt>
-    <desc>MAHARASHTRA / Jambhari. 432.4 nmi at 336 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.564167" lon="73.237778">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH135</name>
-    <cmt>Vijayadurg Hr 434nmi 336T d24-29m</cmt>
-    <desc>MAHARASHTRA / Vijayadurg Hr. 433.6 nmi at 336 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.591389" lon="73.234167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH134</name>
-    <cmt>Vijaydurg 435nmi 336T d23-28m</cmt>
-    <desc>MAHARASHTRA / Vijaydurg. 435.1 nmi at 336 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.618333" lon="73.228056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH133</name>
-    <cmt>Sakharinate 437nmi 336T d24-29m</cmt>
-    <desc>MAHARASHTRA / Sakharinate. 436.8 nmi at 336 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.641944" lon="73.214444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH132</name>
-    <cmt>Wagapur Pt 438nmi 336T d27-32m</cmt>
-    <desc>MAHARASHTRA / Wagapur Pt. 438.4 nmi at 336 deg true from home port. Depth 27-32 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.660833" lon="73.194444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH131</name>
-    <cmt>Ambolgad 440nmi 336T d29-34m</cmt>
-    <desc>MAHARASHTRA / Ambolgad. 439.9 nmi at 336 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="16.687778" lon="73.189444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="15.980000" lon="73.264444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH130</name>
-    <cmt>Bokarwadi 442nmi 336T d30-35m</cmt>
-    <desc>MAHARASHTRA / Bokarwadi. 441.5 nmi at 336 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
+    <cmt>Tarkarli/Kalethar 401nmi 334T d42-47m</cmt>
+    <desc>MAHARASHTRA / Tarkarli/Kalethar. 401.4 nmi at 334 deg true from home port. Depth 42-47 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.882500" lon="73.155556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.007500" lon="73.269444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH129</name>
-    <cmt>Someshvar 453nmi 337T d30-35m</cmt>
-    <desc>MAHARASHTRA / Someshvar. 452.9 nmi at 337 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
+    <cmt>Wayri 403nmi 334T d39-44m</cmt>
+    <desc>MAHARASHTRA / Wayri. 402.7 nmi at 334 deg true from home port. Depth 39-44 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.898333" lon="73.137222">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.035278" lon="73.269444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH128</name>
-    <cmt>Purangad 454nmi 337T d31-36m</cmt>
-    <desc>MAHARASHTRA / Purangad. 454.2 nmi at 337 deg true from home port. Depth 31-36 m. Valid until 2026-12-08.</desc>
+    <cmt>Sarjekot 404nmi 335T d37-42m</cmt>
+    <desc>MAHARASHTRA / Sarjekot. 404.2 nmi at 335 deg true from home port. Depth 37-42 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.922500" lon="73.138056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.062222" lon="73.262500">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH127</name>
-    <cmt>Golap-Pawas 456nmi 337T d30-35m</cmt>
-    <desc>MAHARASHTRA / Golap-Pawas. 455.5 nmi at 337 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
+    <cmt>Sindhudurg (Malvan) 406nmi 335T d38-43m</cmt>
+    <desc>MAHARASHTRA / Sindhudurg (Malvan). 405.8 nmi at 335 deg true from home port. Depth 38-43 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.945833" lon="73.145833">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.084444" lon="73.245833">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH126</name>
-    <cmt>Purnagad 456nmi 337T d28-33m</cmt>
-    <desc>MAHARASHTRA / Purnagad. 456.5 nmi at 337 deg true from home port. Depth 28-33 m. Valid until 2026-12-08.</desc>
+    <cmt>Dhurivada 407nmi 335T d38-43m</cmt>
+    <desc>MAHARASHTRA / Dhurivada. 407.4 nmi at 335 deg true from home port. Depth 38-43 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.969722" lon="73.151944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.095278" lon="73.220278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH125</name>
-    <cmt>Phansop 458nmi 337T d27-32m</cmt>
-    <desc>MAHARASHTRA / Phansop. 457.7 nmi at 337 deg true from home port. Depth 27-32 m. Valid until 2026-12-08.</desc>
+    <cmt>Sarjekot-MiryaBandh 409nmi 334T d42-47m</cmt>
+    <desc>MAHARASHTRA / Sarjekot-MiryaBandh. 408.7 nmi at 334 deg true from home port. Depth 42-47 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="16.993889" lon="73.148056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.109167" lon="73.196667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH124</name>
-    <cmt>Rajiwada-Kerla 459nmi 337T d30-35m</cmt>
-    <desc>MAHARASHTRA / Rajiwada-Kerla. 459.1 nmi at 337 deg true from home port. Depth 30-35 m. Valid until 2026-12-08.</desc>
+    <cmt>Tondavli 410nmi 334T d45-50m</cmt>
+    <desc>MAHARASHTRA / Tondavli. 410.0 nmi at 334 deg true from home port. Depth 45-50 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.015833" lon="73.137222">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.132500" lon="73.181667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH123</name>
-    <cmt>Rajiwada 461nmi 337T d29-34m</cmt>
-    <desc>MAHARASHTRA / Rajiwada. 460.6 nmi at 337 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
+    <cmt>Achara 412nmi 334T d47-52m</cmt>
+    <desc>MAHARASHTRA / Achara. 411.7 nmi at 334 deg true from home port. Depth 47-52 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.039167" lon="73.129167">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.160000" lon="73.178056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH122</name>
-    <cmt>Ratnagiri 462nmi 337T d29-34m</cmt>
-    <desc>MAHARASHTRA / Ratnagiri. 462.0 nmi at 337 deg true from home port. Depth 29-34 m. Valid until 2026-12-08.</desc>
+    <cmt>Achra Pt 413nmi 334T d42-47m</cmt>
+    <desc>MAHARASHTRA / Achra Pt. 413.2 nmi at 334 deg true from home port. Depth 42-47 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.063333" lon="73.130556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.186944" lon="73.184722">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH121</name>
-    <cmt>Mirkarwada 463nmi 337T d28-33m</cmt>
-    <desc>MAHARASHTRA / Mirkarwada. 463.3 nmi at 337 deg true from home port. Depth 28-33 m. Valid until 2026-12-08.</desc>
+    <cmt>Munge 414nmi 335T d39-44m</cmt>
+    <desc>MAHARASHTRA / Munge. 414.5 nmi at 335 deg true from home port. Depth 39-44 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.083333" lon="73.144722">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.382500" lon="72.962778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH120</name>
-    <cmt>JakiMirya 464nmi 337T d26-31m</cmt>
-    <desc>MAHARASHTRA / JakiMirya. 464.1 nmi at 337 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
+    <cmt>Mithmumbri/Taramumbari 431nmi 334T d59-6</cmt>
+    <desc>MAHARASHTRA / Mithmumbri/Taramumbari. 430.7 nmi at 334 deg true from home port. Depth 59-64 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.214167" lon="73.180833">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.406111" lon="72.953333">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH119</name>
-    <cmt>Budhal 470nmi 338T d16-21m</cmt>
-    <desc>MAHARASHTRA / Budhal. 470.5 nmi at 338 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
+    <cmt>Anandwadi(Devgad) 432nmi 334T d61-66m</cmt>
+    <desc>MAHARASHTRA / Anandwadi(Devgad). 432.2 nmi at 334 deg true from home port. Depth 61-66 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.221111" lon="73.180000">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.431389" lon="72.950833">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH118</name>
-    <cmt>Kondkarul 471nmi 338T d16-21m</cmt>
-    <desc>MAHARASHTRA / Kondkarul. 470.9 nmi at 338 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
+    <cmt>Devgarh 434nmi 334T d61-66m</cmt>
+    <desc>MAHARASHTRA / Devgarh. 433.6 nmi at 334 deg true from home port. Depth 61-66 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.226944" lon="73.176944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.456667" lon="72.951111">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH117</name>
-    <cmt>Welneshwar 471nmi 338T d15-20m</cmt>
-    <desc>MAHARASHTRA / Welneshwar. 471.3 nmi at 338 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
+    <cmt>Jambhari 435nmi 334T d61-66m</cmt>
+    <desc>MAHARASHTRA / Jambhari. 434.9 nmi at 334 deg true from home port. Depth 61-66 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.233611" lon="73.179167">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.482222" lon="72.949444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH116</name>
-    <cmt>MTDC 472nmi 338T d14-19m</cmt>
-    <desc>MAHARASHTRA / MTDC. 471.6 nmi at 338 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
+    <cmt>Kalamaiwadi 436nmi 334T d61-66m</cmt>
+    <desc>MAHARASHTRA / Kalamaiwadi. 436.3 nmi at 334 deg true from home port. Depth 61-66 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.240556" lon="73.179444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.506667" lon="72.943056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH115</name>
-    <cmt>Hedvi 472nmi 338T d14-19m</cmt>
-    <desc>MAHARASHTRA / Hedvi. 472.0 nmi at 338 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
+    <cmt>Sakharinate 438nmi 334T d58-63m</cmt>
+    <desc>MAHARASHTRA / Sakharinate. 437.8 nmi at 334 deg true from home port. Depth 58-63 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.246667" lon="73.175556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.530000" lon="72.933056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH114</name>
-    <cmt>Kharviwada 472nmi 338T d13-18m</cmt>
-    <desc>MAHARASHTRA / Kharviwada. 472.4 nmi at 338 deg true from home port. Depth 13-18 m. Valid until 2026-12-08.</desc>
+    <cmt>Vijayadurg Hr 439nmi 334T d60-65m</cmt>
+    <desc>MAHARASHTRA / Vijayadurg Hr. 439.3 nmi at 334 deg true from home port. Depth 60-65 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.250278" lon="73.169722">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.553889" lon="72.923611">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH113</name>
-    <cmt>Varawade 473nmi 338T d14-19m</cmt>
-    <desc>MAHARASHTRA / Varawade. 472.7 nmi at 338 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
+    <cmt>Ambolgad 441nmi 334T d60-65m</cmt>
+    <desc>MAHARASHTRA / Ambolgad. 440.8 nmi at 334 deg true from home port. Depth 60-65 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.253333" lon="73.163611">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.578611" lon="72.918056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH112</name>
-    <cmt>SakharJaigad 473nmi 338T d15-20m</cmt>
-    <desc>MAHARASHTRA / SakharJaigad. 473.0 nmi at 338 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
+    <cmt>Vijaydurg 442nmi 334T d60-65m</cmt>
+    <desc>MAHARASHTRA / Vijaydurg. 442.3 nmi at 334 deg true from home port. Depth 60-65 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.259722" lon="73.160278">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.603889" lon="72.915278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH111</name>
-    <cmt>Jaigad 473nmi 338T d15-20m</cmt>
-    <desc>MAHARASHTRA / Jaigad. 473.4 nmi at 338 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
+    <cmt>Wagapur Pt 444nmi 334T d61-66m</cmt>
+    <desc>MAHARASHTRA / Wagapur Pt. 443.7 nmi at 334 deg true from home port. Depth 61-66 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.266667" lon="73.158611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH110</name>
-    <cmt>Jaigarh Head 474nmi 338T d15-20m</cmt>
-    <desc>MAHARASHTRA / Jaigarh Head. 473.9 nmi at 338 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.329722" lon="73.121944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH109</name>
-    <cmt>Ambere 478nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Ambere. 478.1 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.340278" lon="73.116389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH108</name>
-    <cmt>Mavlanga 479nmi 338T d19-24m</cmt>
-    <desc>MAHARASHTRA / Mavlanga. 478.9 nmi at 338 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.349444" lon="73.108333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH107</name>
-    <cmt>AadeUttambar 480nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / AadeUttambar. 479.5 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.360833" lon="73.105278">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH106</name>
-    <cmt>Anjarle 480nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Anjarle. 480.2 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.373056" lon="73.105833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH105</name>
-    <cmt>Paj 481nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Paj. 480.9 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.385000" lon="73.105833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH104</name>
-    <cmt>HarnePort 482nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / HarnePort. 481.5 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.396944" lon="73.104167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH103</name>
-    <cmt>SakhartarKasarveli 482nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / SakhartarKasarveli. 482.2 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.406389" lon="73.096944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH102</name>
-    <cmt>Kalabadevi 483nmi 338T d19-24m</cmt>
-    <desc>MAHARASHTRA / Kalabadevi. 482.9 nmi at 338 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.411111" lon="73.086111">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH101</name>
-    <cmt>Harne 483nmi 338T d20-25m</cmt>
-    <desc>MAHARASHTRA / Harne. 483.4 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.418056" lon="73.076389">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.802778" lon="73.070556">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH100</name>
-    <cmt>Murud 484nmi 338T d20-25m</cmt>
-    <desc>MAHARASHTRA / Murud. 484.0 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
+    <cmt>Bokarwadi 450nmi 336T d44-49m</cmt>
+    <desc>MAHARASHTRA / Bokarwadi. 450.5 nmi at 336 deg true from home port. Depth 44-49 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.517222" lon="73.130833">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.836944" lon="73.070000">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH99</name>
-    <cmt>Burondi 488nmi 338T d10-15m</cmt>
-    <desc>MAHARASHTRA / Burondi. 488.3 nmi at 338 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
+    <cmt>Golap-Pawas 452nmi 336T d41-46m</cmt>
+    <desc>MAHARASHTRA / Golap-Pawas. 452.4 nmi at 336 deg true from home port. Depth 41-46 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.522778" lon="73.124444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.870556" lon="73.064722">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH98</name>
-    <cmt>Kolthare 489nmi 338T d10-15m</cmt>
-    <desc>MAHARASHTRA / Kolthare. 488.7 nmi at 338 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
+    <cmt>Purangad 454nmi 336T d43-48m</cmt>
+    <desc>MAHARASHTRA / Purangad. 454.4 nmi at 336 deg true from home port. Depth 43-48 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.530556" lon="73.120278">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.629167" lon="72.533889">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH110</name>
+    <cmt>Sakhar-Akshi 455nmi 332T d78-83m</cmt>
+    <desc>MAHARASHTRA / Sakhar-Akshi. 455.3 nmi at 332 deg true from home port. Depth 78-83 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.902222" lon="73.052778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH97</name>
-    <cmt>Palshet 489nmi 338T d10-15m</cmt>
-    <desc>MAHARASHTRA / Palshet. 489.3 nmi at 338 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
+    <cmt>Rajiwada 456nmi 336T d45-50m</cmt>
+    <desc>MAHARASHTRA / Rajiwada. 456.4 nmi at 336 deg true from home port. Depth 45-50 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.535556" lon="73.113333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH95</name>
-    <cmt>Sakhar-Hedvi 490nmi 338T d10-15m</cmt>
-    <desc>MAHARASHTRA / Sakhar-Hedvi. 489.7 nmi at 338 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
+  <wpt lat="16.630278" lon="72.494167">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH109</name>
+    <cmt>Padve 456nmi 332T d76-81m</cmt>
+    <desc>MAHARASHTRA / Padve. 456.5 nmi at 332 deg true from home port. Depth 76-81 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.535278" lon="73.104444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.633333" lon="72.454444">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH108</name>
+    <cmt>SakhartarKasarveli 458nmi 331T d68-73m</cmt>
+    <desc>MAHARASHTRA / SakhartarKasarveli. 457.8 nmi at 331 deg true from home port. Depth 68-73 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.926389" lon="73.028889">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH96</name>
-    <cmt>Asgoli 490nmi 338T d10-15m</cmt>
-    <desc>MAHARASHTRA / Asgoli. 489.9 nmi at 338 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
+    <cmt>Purnagad 458nmi 336T d46-51m</cmt>
+    <desc>MAHARASHTRA / Purnagad. 458.3 nmi at 336 deg true from home port. Depth 46-51 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.540000" lon="73.096944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.641111" lon="72.415278">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH107</name>
+    <cmt>Someshvar 459nmi 331T d57-62m</cmt>
+    <desc>MAHARASHTRA / Someshvar. 459.3 nmi at 331 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.953611" lon="73.009167">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH95</name>
+    <cmt>Phansop 460nmi 336T d46-51m</cmt>
+    <desc>MAHARASHTRA / Phansop. 460.2 nmi at 336 deg true from home port. Depth 46-51 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.656111" lon="72.378611">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH106</name>
+    <cmt>Mavlanga 461nmi 331T d52-57m</cmt>
+    <desc>MAHARASHTRA / Mavlanga. 461.1 nmi at 331 deg true from home port. Depth 52-57 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.985278" lon="72.996667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH94</name>
-    <cmt>Guhagar 490nmi 338T d11-16m</cmt>
-    <desc>MAHARASHTRA / Guhagar. 490.3 nmi at 338 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
+    <cmt>Mirkarwada 462nmi 336T d48-53m</cmt>
+    <desc>MAHARASHTRA / Mirkarwada. 462.2 nmi at 336 deg true from home port. Depth 48-53 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.548333" lon="73.094444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.681389" lon="72.348056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH105</name>
+    <cmt>PhansePadawane 463nmi 331T d35-40m</cmt>
+    <desc>MAHARASHTRA / PhansePadawane. 463.3 nmi at 331 deg true from home port. Depth 35-40 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="17.018889" lon="72.991944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH93</name>
-    <cmt>Veldur/Navanagar/Dhopave 491nmi 338T d12</cmt>
-    <desc>MAHARASHTRA / Veldur/Navanagar/Dhopave. 490.8 nmi at 338 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
+    <cmt>Ratnagiri 464nmi 336T d48-53m</cmt>
+    <desc>MAHARASHTRA / Ratnagiri. 464.2 nmi at 336 deg true from home port. Depth 48-53 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.555000" lon="73.090000">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.708611" lon="72.319167">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH104</name>
+    <cmt>Ambere 466nmi 331T d61-66m</cmt>
+    <desc>MAHARASHTRA / Ambere. 465.6 nmi at 331 deg true from home port. Depth 61-66 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="17.052778" lon="72.995000">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH92</name>
-    <cmt>Dabhol 491nmi 338T d13-18m</cmt>
-    <desc>MAHARASHTRA / Dabhol. 491.3 nmi at 338 deg true from home port. Depth 13-18 m. Valid until 2026-12-08.</desc>
+    <cmt>Kharviwada 466nmi 336T d48-53m</cmt>
+    <desc>MAHARASHTRA / Kharviwada. 465.9 nmi at 336 deg true from home port. Depth 48-53 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.559722" lon="73.083056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.084444" lon="73.006944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH91</name>
-    <cmt>Anjanvel 492nmi 338T d13-18m</cmt>
-    <desc>MAHARASHTRA / Anjanvel. 491.7 nmi at 338 deg true from home port. Depth 13-18 m. Valid until 2026-12-08.</desc>
+    <cmt>JakiMirya 467nmi 336T d45-50m</cmt>
+    <desc>MAHARASHTRA / JakiMirya. 467.4 nmi at 336 deg true from home port. Depth 45-50 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.568333" lon="73.081944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="16.725833" lon="72.284444">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH103</name>
+    <cmt>Wada Vetye 467nmi 331T d83-88m</cmt>
+    <desc>MAHARASHTRA / Wada Vetye. 467.4 nmi at 331 deg true from home port. Depth 83-88 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.741111" lon="72.248611">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH102</name>
+    <cmt>Sakhri-Natye 469nmi 330T d93-98m</cmt>
+    <desc>MAHARASHTRA / Sakhri-Natye. 469.3 nmi at 330 deg true from home port. Depth 93-98 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="16.769167" lon="72.220833">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH101</name>
+    <cmt>Rajiwada-Kerla 472nmi 330T d98-103m</cmt>
+    <desc>MAHARASHTRA / Rajiwada-Kerla. 471.5 nmi at 330 deg true from home port. Depth 98-103 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="17.296944" lon="73.070000">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH90</name>
-    <cmt>Tolkeshwar Pt 492nmi 338T d12-17m</cmt>
-    <desc>MAHARASHTRA / Tolkeshwar Pt. 492.2 nmi at 338 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
+    <cmt>SakharJaigad 478nmi 337T d27-32m</cmt>
+    <desc>MAHARASHTRA / SakharJaigad. 477.5 nmi at 337 deg true from home port. Depth 27-32 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.746111" lon="73.063611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH88</name>
-    <cmt>Shekhadi(Khalchi) 502nmi 339T d6-11m</cmt>
-    <desc>MAHARASHTRA / Shekhadi(Khalchi). 502.4 nmi at 339 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.742778" lon="73.056667">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.324444" lon="73.049722">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH89</name>
-    <cmt>Pabhare 502nmi 338T d7-12m</cmt>
-    <desc>MAHARASHTRA / Pabhare. 502.4 nmi at 338 deg true from home port. Depth 7-12 m. Valid until 2026-12-08.</desc>
+    <cmt>Welneshwar 480nmi 337T d29-34m</cmt>
+    <desc>MAHARASHTRA / Welneshwar. 479.5 nmi at 337 deg true from home port. Depth 29-34 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.746667" lon="73.049444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.354167" lon="73.032778">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH88</name>
+    <cmt>Jaigarh Head 482nmi 337T d26-31m</cmt>
+    <desc>MAHARASHTRA / Jaigarh Head. 481.5 nmi at 337 deg true from home port. Depth 26-31 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="17.385833" lon="73.020278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH87</name>
-    <cmt>Kharsai 503nmi 338T d8-13m</cmt>
-    <desc>MAHARASHTRA / Kharsai. 502.7 nmi at 338 deg true from home port. Depth 8-13 m. Valid until 2026-12-08.</desc>
+    <cmt>Palshet 484nmi 337T d26-31m</cmt>
+    <desc>MAHARASHTRA / Palshet. 483.5 nmi at 337 deg true from home port. Depth 26-31 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.754444" lon="73.063889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH85</name>
-    <cmt>Srivardhan 503nmi 339T d6-11m</cmt>
-    <desc>MAHARASHTRA / Srivardhan. 502.9 nmi at 339 deg true from home port. Depth 6-11 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.761944" lon="73.066389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH84</name>
-    <cmt>Bagmandla 503nmi 339T d5-10m</cmt>
-    <desc>MAHARASHTRA / Bagmandla. 503.2 nmi at 339 deg true from home port. Depth 5-10 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="17.751944" lon="73.043056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.419167" lon="73.012222">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH86</name>
-    <cmt>Diveagar 503nmi 338T d8-13m</cmt>
-    <desc>MAHARASHTRA / Diveagar. 503.2 nmi at 338 deg true from home port. Depth 8-13 m. Valid until 2026-12-08.</desc>
+    <cmt>Budhal 486nmi 337T d27-32m</cmt>
+    <desc>MAHARASHTRA / Budhal. 485.5 nmi at 337 deg true from home port. Depth 27-32 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.765833" lon="73.073611">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.453056" lon="73.008056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH85</name>
+    <cmt>Kondkarul 488nmi 337T d25-30m</cmt>
+    <desc>MAHARASHTRA / Kondkarul. 487.5 nmi at 337 deg true from home port. Depth 25-30 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="17.478333" lon="73.023611">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH84</name>
+    <cmt>Guhagar 488nmi 338T d22-27m</cmt>
+    <desc>MAHARASHTRA / Guhagar. 488.5 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="17.509444" lon="73.036389">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH83</name>
-    <cmt>Veshawi-Bankot 503nmi 339T d4-9m</cmt>
-    <desc>MAHARASHTRA / Veshawi-Bankot. 503.3 nmi at 339 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
+    <cmt>Dabhol 490nmi 338T d21-26m</cmt>
+    <desc>MAHARASHTRA / Dabhol. 489.9 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.773611" lon="73.073056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.542778" lon="73.031389">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH82</name>
-    <cmt>Bankot 504nmi 339T d3-8m</cmt>
-    <desc>MAHARASHTRA / Bankot. 503.7 nmi at 339 deg true from home port. Depth 3-8 m. Valid until 2026-12-08.</desc>
+    <cmt>Anjanvel 492nmi 338T d19-24m</cmt>
+    <desc>MAHARASHTRA / Anjanvel. 491.9 nmi at 338 deg true from home port. Depth 19-24 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.779167" lon="73.066944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.568056" lon="73.008889">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH81</name>
-    <cmt>Velas 504nmi 339T d2-7m</cmt>
-    <desc>MAHARASHTRA / Velas. 504.2 nmi at 339 deg true from home port. Depth 2-7 m. Valid until 2026-12-08.</desc>
+    <cmt>Tolkeshwar Pt 494nmi 338T d20-25m</cmt>
+    <desc>MAHARASHTRA / Tolkeshwar Pt. 493.8 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.787222" lon="73.065556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.688333" lon="72.981111">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH80</name>
-    <cmt>Kelshi 505nmi 339T d4-9m</cmt>
-    <desc>MAHARASHTRA / Kelshi. 504.6 nmi at 339 deg true from home port. Depth 4-9 m. Valid until 2026-12-08.</desc>
+    <cmt>Kolthare 501nmi 338T d18-23m</cmt>
+    <desc>MAHARASHTRA / Kolthare. 501.0 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.850000" lon="72.880000">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.711667" lon="72.963333">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH79</name>
-    <cmt>VarsoliChalmala 512nmi 338T d21-26m</cmt>
-    <desc>MAHARASHTRA / VarsoliChalmala. 512.2 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-08.</desc>
+    <cmt>Burondi 503nmi 338T d17-22m</cmt>
+    <desc>MAHARASHTRA / Burondi. 502.7 nmi at 338 deg true from home port. Depth 17-22 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.864722" lon="72.878056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.727500" lon="72.937500">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH78</name>
-    <cmt>Alibag 513nmi 338T d21-26m</cmt>
-    <desc>MAHARASHTRA / Alibag. 513.0 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-08.</desc>
+    <cmt>Murud 504nmi 338T d21-26m</cmt>
+    <desc>MAHARASHTRA / Murud. 504.2 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.875278" lon="72.868333">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.750556" lon="72.917500">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH77</name>
-    <cmt>Nagaon 514nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Nagaon. 513.8 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+    <cmt>Harne 506nmi 338T d21-26m</cmt>
+    <desc>MAHARASHTRA / Harne. 505.9 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.881111" lon="72.854722">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.778611" lon="72.906111">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH76</name>
-    <cmt>Theronda 514nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Theronda. 514.5 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+    <cmt>HarnePort 508nmi 338T d21-26m</cmt>
+    <desc>MAHARASHTRA / HarnePort. 507.7 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.891389" lon="72.843889">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.808889" lon="72.901944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH75</name>
-    <cmt>Rewdanda 515nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Rewdanda. 515.3 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+    <cmt>Anjarle 509nmi 338T d20-25m</cmt>
+    <desc>MAHARASHTRA / Anjarle. 509.4 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.905000" lon="72.837778">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.834722" lon="72.886667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH74</name>
-    <cmt>Boghar 516nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Boghar. 516.2 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+    <cmt>AadeUttambar 511nmi 338T d21-26m</cmt>
+    <desc>MAHARASHTRA / AadeUttambar. 511.2 nmi at 338 deg true from home port. Depth 21-26 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.919722" lon="72.836667">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.861389" lon="72.873333">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH73</name>
-    <cmt>Salav 517nmi 338T d23-28m</cmt>
-    <desc>MAHARASHTRA / Salav. 517.0 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
+    <cmt>Kelshi 513nmi 338T d22-27m</cmt>
+    <desc>MAHARASHTRA / Kelshi. 513.0 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.933611" lon="72.831667">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.888889" lon="72.861667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH72</name>
-    <cmt>Revadanda 518nmi 338T d23-28m</cmt>
-    <desc>MAHARASHTRA / Revadanda. 517.9 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
+    <cmt>Bankot 515nmi 338T d23-28m</cmt>
+    <desc>MAHARASHTRA / Bankot. 514.7 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.941111" lon="72.818889">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="17.907500" lon="72.837778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH71</name>
-    <cmt>Korlai 519nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Korlai. 518.6 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+    <cmt>Velas 516nmi 338T d24-29m</cmt>
+    <desc>MAHARASHTRA / Velas. 516.3 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="17.950833" lon="72.808056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.004722" lon="72.768333">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH70</name>
-    <cmt>Borli-Mandla 519nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Borli-Mandla. 519.3 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+    <cmt>Kharsai 523nmi 338T d28-33m</cmt>
+    <desc>MAHARASHTRA / Kharsai. 523.2 nmi at 338 deg true from home port. Depth 28-33 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.066389" lon="72.916944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.036667" lon="72.764444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH69</name>
-    <cmt>Mazgaon 523nmi 338T d10-15m</cmt>
-    <desc>MAHARASHTRA / Mazgaon. 523.3 nmi at 338 deg true from home port. Depth 10-15 m. Valid until 2026-12-08.</desc>
+    <cmt>Bagmandla 525nmi 338T d28-33m</cmt>
+    <desc>MAHARASHTRA / Bagmandla. 525.0 nmi at 338 deg true from home port. Depth 28-33 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.077500" lon="72.909444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.062222" lon="72.745556">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH68</name>
-    <cmt>Mandad 524nmi 338T d11-16m</cmt>
-    <desc>MAHARASHTRA / Mandad. 524.1 nmi at 338 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
+    <cmt>Veshawi-Bankot 527nmi 338T d29-34m</cmt>
+    <desc>MAHARASHTRA / Veshawi-Bankot. 526.9 nmi at 338 deg true from home port. Depth 29-34 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.091111" lon="72.909444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.093056" lon="72.739167">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH67</name>
-    <cmt>Ekdara 525nmi 338T d11-16m</cmt>
-    <desc>MAHARASHTRA / Ekdara. 524.8 nmi at 338 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
+    <cmt>Kudgaon 529nmi 338T d30-35m</cmt>
+    <desc>MAHARASHTRA / Kudgaon. 528.7 nmi at 338 deg true from home port. Depth 30-35 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.107500" lon="72.893889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH66</name>
-    <cmt>Rajpuri 526nmi 338T d11-16m</cmt>
-    <desc>MAHARASHTRA / Rajpuri. 526.1 nmi at 338 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.120278" lon="72.889444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.116111" lon="72.716667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH65</name>
-    <cmt>Agardanda 527nmi 338T d12-17m</cmt>
-    <desc>MAHARASHTRA / Agardanda. 526.9 nmi at 338 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
+    <cmt>Srivardhan 530nmi 338T d31-36m</cmt>
+    <desc>MAHARASHTRA / Srivardhan. 530.5 nmi at 338 deg true from home port. Depth 31-36 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.133889" lon="72.889722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH64</name>
-    <cmt>Dighi(Savari) 528nmi 338T d11-16m</cmt>
-    <desc>MAHARASHTRA / Dighi(Savari). 527.6 nmi at 338 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.143056" lon="72.880278">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.136944" lon="72.691944">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH63</name>
-    <cmt>Kudgaon 528nmi 338T d11-16m</cmt>
-    <desc>MAHARASHTRA / Kudgaon. 528.3 nmi at 338 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
+    <cmt>Diveagar 532nmi 337T d32-37m</cmt>
+    <desc>MAHARASHTRA / Diveagar. 532.2 nmi at 337 deg true from home port. Depth 32-37 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.145000" lon="72.866667">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.153611" lon="72.664444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH62</name>
-    <cmt>Nanwell Pt 529nmi 338T d12-17m</cmt>
-    <desc>MAHARASHTRA / Nanwell Pt. 528.7 nmi at 338 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
+    <cmt>Bhardkhol-Diveagar 534nmi 337T d34-39m</cmt>
+    <desc>MAHARASHTRA / Bhardkhol-Diveagar. 533.7 nmi at 337 deg true from home port. Depth 34-39 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.155278" lon="72.858056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH61</name>
-    <cmt>Bhardkhol-Diveagar 530nmi 338T d14-19m</cmt>
-    <desc>MAHARASHTRA / Bhardkhol-Diveagar. 529.5 nmi at 338 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.254722" lon="72.810833">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.174167" lon="72.639722">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH60</name>
-    <cmt>Waredi 536nmi 338T d17-22m</cmt>
-    <desc>MAHARASHTRA / Waredi. 536.0 nmi at 338 deg true from home port. Depth 17-22 m. Valid until 2026-12-08.</desc>
+    <cmt>Shekhadi(Khalchi) 535nmi 337T d37-42m</cmt>
+    <desc>MAHARASHTRA / Shekhadi(Khalchi). 535.4 nmi at 337 deg true from home port. Depth 37-42 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.266667" lon="72.829167">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.201944" lon="72.623611">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH58</name>
-    <cmt>Uran 536nmi 338T d14-19m</cmt>
-    <desc>MAHARASHTRA / Uran. 536.3 nmi at 338 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
+    <cmt>Dighi(Savari) 537nmi 337T d37-42m</cmt>
+    <desc>MAHARASHTRA / Dighi(Savari). 537.3 nmi at 337 deg true from home port. Depth 37-42 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.262500" lon="72.791389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH59</name>
-    <cmt>Karanja Uran 537nmi 338T d19-24m</cmt>
-    <desc>MAHARASHTRA / Karanja Uran. 536.9 nmi at 338 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.284167" lon="72.788611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH57</name>
-    <cmt>Bhalpada 538nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Bhalpada. 538.1 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.297500" lon="72.772500">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.233611" lon="72.617778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH56</name>
-    <cmt>Revas 539nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Revas. 539.2 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
+    <cmt>Murud 539nmi 337T d38-43m</cmt>
+    <desc>MAHARASHTRA / Murud. 539.2 nmi at 337 deg true from home port. Depth 38-43 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.310278" lon="72.755556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH55</name>
-    <cmt>Sasawane 540nmi 338T d19-24m</cmt>
-    <desc>MAHARASHTRA / Sasawane. 540.3 nmi at 338 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.329444" lon="72.764722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH54</name>
-    <cmt>Dharmtar Dhakka 541nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Dharmtar Dhakka. 541.1 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.360000" lon="72.788889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH52</name>
-    <cmt>Navgaon 542nmi 338T d16-21m</cmt>
-    <desc>MAHARASHTRA / Navgaon. 542.3 nmi at 338 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.351389" lon="72.768889">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH53</name>
-    <cmt>Avas 542nmi 338T d17-22m</cmt>
-    <desc>MAHARASHTRA / Avas. 542.3 nmi at 338 deg true from home port. Depth 17-22 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.376111" lon="72.803056">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH51</name>
-    <cmt>Thal 543nmi 339T d14-19m</cmt>
-    <desc>MAHARASHTRA / Thal. 542.9 nmi at 339 deg true from home port. Depth 14-19 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.473056" lon="72.795278">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.365556" lon="72.577222">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH50</name>
-    <cmt>NewFerryWharf 548nmi 339T d11-16m</cmt>
-    <desc>MAHARASHTRA / NewFerryWharf. 548.4 nmi at 339 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
+    <cmt>Pabhare 547nmi 337T d35-40m</cmt>
+    <desc>MAHARASHTRA / Pabhare. 547.3 nmi at 337 deg true from home port. Depth 35-40 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.488611" lon="72.784167">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.395833" lon="72.582778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH49</name>
-    <cmt>Dighode 550nmi 339T d11-16m</cmt>
-    <desc>MAHARASHTRA / Dighode. 549.5 nmi at 339 deg true from home port. Depth 11-16 m. Valid until 2026-12-08.</desc>
+    <cmt>Karanja Uran 549nmi 337T d33-38m</cmt>
+    <desc>MAHARASHTRA / Karanja Uran. 548.9 nmi at 337 deg true from home port. Depth 33-38 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.506944" lon="72.777222">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.426667" lon="72.582500">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH48</name>
-    <cmt>Chinchbunder 551nmi 339T d12-17m</cmt>
-    <desc>MAHARASHTRA / Chinchbunder. 550.7 nmi at 339 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
+    <cmt>Dharmtar Dhakka 551nmi 338T d32-37m</cmt>
+    <desc>MAHARASHTRA / Dharmtar Dhakka. 550.6 nmi at 338 deg true from home port. Depth 32-37 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.511944" lon="72.759722">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.456667" lon="72.576667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH47</name>
-    <cmt>Kalbadevi 551nmi 339T d12-17m</cmt>
-    <desc>MAHARASHTRA / Kalbadevi. 551.3 nmi at 339 deg true from home port. Depth 12-17 m. Valid until 2026-12-08.</desc>
+    <cmt>Mandad 552nmi 338T d31-36m</cmt>
+    <desc>MAHARASHTRA / Mandad. 552.3 nmi at 338 deg true from home port. Depth 31-36 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.517778" lon="72.741389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH46</name>
-    <cmt>Mora 552nmi 339T d15-20m</cmt>
-    <desc>MAHARASHTRA / Mora. 552.1 nmi at 339 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.533056" lon="72.729444">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.485000" lon="72.564444">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH45</name>
-    <cmt>HanumanKoliwada 553nmi 339T d16-21m</cmt>
-    <desc>MAHARASHTRA / HanumanKoliwada. 553.2 nmi at 339 deg true from home port. Depth 16-21 m. Valid until 2026-12-08.</desc>
+    <cmt>Agardanda 554nmi 338T d31-36m</cmt>
+    <desc>MAHARASHTRA / Agardanda. 554.2 nmi at 338 deg true from home port. Depth 31-36 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.551667" lon="72.723056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.509444" lon="72.546111">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH44</name>
-    <cmt>Malabar Port (Mumbai) 554nmi 339T d15-20</cmt>
-    <desc>MAHARASHTRA / Malabar Port (Mumbai). 554.3 nmi at 339 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
+    <cmt>Rajpuri 556nmi 338T d33-38m</cmt>
+    <desc>MAHARASHTRA / Rajpuri. 555.9 nmi at 338 deg true from home port. Depth 33-38 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.567500" lon="72.711944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH43</name>
-    <cmt>CuffPared 555nmi 339T d15-20m</cmt>
-    <desc>MAHARASHTRA / CuffPared. 555.4 nmi at 339 deg true from home port. Depth 15-20 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.569167" lon="72.693056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.522222" lon="72.518889">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH42</name>
-    <cmt>SasoonDock 556nmi 338T d17-22m</cmt>
-    <desc>MAHARASHTRA / SasoonDock. 556.0 nmi at 338 deg true from home port. Depth 17-22 m. Valid until 2026-12-08.</desc>
+    <cmt>Revas 557nmi 337T d36-41m</cmt>
+    <desc>MAHARASHTRA / Revas. 557.2 nmi at 337 deg true from home port. Depth 36-41 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.574444" lon="72.674722">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.522778" lon="72.488056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH41</name>
-    <cmt>Colaba Pt.(Mumbai) 557nmi 338T d18-23m</cmt>
-    <desc>MAHARASHTRA / Colaba Pt.(Mumbai). 556.6 nmi at 338 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
+    <cmt>Boghar 558nmi 337T d41-46m</cmt>
+    <desc>MAHARASHTRA / Boghar. 558.0 nmi at 337 deg true from home port. Depth 41-46 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.651667" lon="72.614167">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.530000" lon="72.458889">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH40</name>
-    <cmt>KharDanda 562nmi 338T d23-28m</cmt>
-    <desc>MAHARASHTRA / KharDanda. 562.2 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
+    <cmt>Salav 559nmi 337T d46-51m</cmt>
+    <desc>MAHARASHTRA / Salav. 559.0 nmi at 337 deg true from home port. Depth 46-51 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.668889" lon="72.608611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH39</name>
-    <cmt>Nhawa 563nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Nhawa. 563.3 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.686944" lon="72.610833">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.559167" lon="72.451389">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH38</name>
-    <cmt>Uarashi Rf 564nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Uarashi Rf. 564.2 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+    <cmt>Rewdanda 561nmi 337T d45-50m</cmt>
+    <desc>MAHARASHTRA / Rewdanda. 560.8 nmi at 337 deg true from home port. Depth 45-50 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.704167" lon="72.605833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH37</name>
-    <cmt>Trombay 565nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Trombay. 565.3 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.094444" lon="71.408056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH66</name>
+    <cmt>Ekdara 563nmi 330T d97-102m</cmt>
+    <desc>MAHARASHTRA / Ekdara. 563.4 nmi at 330 deg true from home port. Depth 97-102 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.719444" lon="72.595556">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH36</name>
-    <cmt>Mahul 566nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Mahul. 566.4 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.125833" lon="71.404722">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH64</name>
+    <cmt>Revadanda 565nmi 330T d89-94m</cmt>
+    <desc>MAHARASHTRA / Revadanda. 565.1 nmi at 330 deg true from home port. Depth 89-94 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.737500" lon="72.594722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH35</name>
-    <cmt>Chimbai 567nmi 338T d23-28m</cmt>
-    <desc>MAHARASHTRA / Chimbai. 567.4 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.153889" lon="71.390278">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH61</name>
+    <cmt>Korlai 567nmi 330T d72-77m</cmt>
+    <desc>MAHARASHTRA / Korlai. 567.0 nmi at 330 deg true from home port. Depth 72-77 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.758889" lon="72.623611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH33</name>
-    <cmt>Naigaon 568nmi 338T d20-25m</cmt>
-    <desc>MAHARASHTRA / Naigaon. 567.9 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.751389" lon="72.606944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH34</name>
-    <cmt>Mahim 568nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Mahim. 567.9 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.768889" lon="72.638889">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.665278" lon="72.413333">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH32</name>
-    <cmt>Worli 568nmi 339T d18-23m</cmt>
-    <desc>MAHARASHTRA / Worli. 568.2 nmi at 339 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
+    <cmt>WashiBridge,PWDJetty 568nmi 337T d46-51m</cmt>
+    <desc>MAHARASHTRA / WashiBridge,PWDJetty. 567.5 nmi at 337 deg true from home port. Depth 46-51 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.784444" lon="72.648611">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH31</name>
-    <cmt>Worli-Lotus 569nmi 339T d18-23m</cmt>
-    <desc>MAHARASHTRA / Worli-Lotus. 568.8 nmi at 339 deg true from home port. Depth 18-23 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.181944" lon="71.376111">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH59</name>
+    <cmt>Borli-Mandla 569nmi 330T d40-45m</cmt>
+    <desc>MAHARASHTRA / Borli-Mandla. 568.9 nmi at 330 deg true from home port. Depth 40-45 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.903889" lon="72.569167">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH30</name>
-    <cmt>UlwaMoha 577nmi 339T d25-30m</cmt>
-    <desc>MAHARASHTRA / UlwaMoha. 577.1 nmi at 339 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="18.921667" lon="72.569722">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.689444" lon="72.404167">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH29</name>
-    <cmt>Belapur 578nmi 339T d22-27m</cmt>
-    <desc>MAHARASHTRA / Belapur. 578.1 nmi at 339 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+    <cmt>Waredi 569nmi 337T d46-51m</cmt>
+    <desc>MAHARASHTRA / Waredi. 569.0 nmi at 337 deg true from home port. Depth 46-51 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.936111" lon="72.560000">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.710278" lon="72.389167">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH28</name>
-    <cmt>Morave-1 579nmi 339T d25-30m</cmt>
-    <desc>MAHARASHTRA / Morave-1. 579.1 nmi at 339 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
+    <cmt>Bhalpada 570nmi 337T d45-50m</cmt>
+    <desc>MAHARASHTRA / Bhalpada. 570.5 nmi at 337 deg true from home port. Depth 45-50 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.948333" lon="72.546944">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.213333" lon="71.373056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH57</name>
+    <cmt>Nanwell Pt 571nmi 331T d29-34m</cmt>
+    <desc>MAHARASHTRA / Nanwell Pt. 570.6 nmi at 331 deg true from home port. Depth 29-34 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.722778" lon="72.366667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH27</name>
-    <cmt>MulgaonDanda 580nmi 339T d26-31m</cmt>
-    <desc>MAHARASHTRA / MulgaonDanda. 580.1 nmi at 339 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
+    <cmt>Nhawa 572nmi 337T d49-54m</cmt>
+    <desc>MAHARASHTRA / Nhawa. 571.7 nmi at 337 deg true from home port. Depth 49-54 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.965000" lon="72.540833">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.243611" lon="71.381667">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH55</name>
+    <cmt>Mazgaon 572nmi 331T d48-53m</cmt>
+    <desc>MAHARASHTRA / Mazgaon. 571.9 nmi at 331 deg true from home port. Depth 48-53 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.723056" lon="72.340833">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH26</name>
-    <cmt>Vasai(Pachubandar) 581nmi 339T d25-30m</cmt>
-    <desc>MAHARASHTRA / Vasai(Pachubandar). 581.1 nmi at 339 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
+    <cmt>Dighode 572nmi 337T d54-59m</cmt>
+    <desc>MAHARASHTRA / Dighode. 572.3 nmi at 337 deg true from home port. Depth 54-59 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.982778" lon="72.540278">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.725556" lon="72.315278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH25</name>
-    <cmt>WashiBridge,PWDJetty 582nmi 339T d25-30m</cmt>
-    <desc>MAHARASHTRA / WashiBridge,PWDJetty. 582.1 nmi at 339 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
+    <cmt>HanumanKoliwada 573nmi 337T d56-61m</cmt>
+    <desc>MAHARASHTRA / HanumanKoliwada. 573.0 nmi at 337 deg true from home port. Depth 56-61 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="18.992778" lon="72.526111">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.273056" lon="71.392778">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH54</name>
+    <cmt>Navgaon 573nmi 331T d49-54m</cmt>
+    <desc>MAHARASHTRA / Navgaon. 573.1 nmi at 331 deg true from home port. Depth 49-54 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.731667" lon="72.290278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH24</name>
-    <cmt>Dongi Point 583nmi 338T d25-30m</cmt>
-    <desc>MAHARASHTRA / Dongi Point. 583.0 nmi at 338 deg true from home port. Depth 25-30 m. Valid until 2026-12-08.</desc>
+    <cmt>Mora 574nmi 337T d58-63m</cmt>
+    <desc>MAHARASHTRA / Mora. 574.0 nmi at 337 deg true from home port. Depth 58-63 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.000833" lon="72.510556">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.304722" lon="71.393333">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH53</name>
+    <cmt>Thal 575nmi 331T d53-58m</cmt>
+    <desc>MAHARASHTRA / Thal. 574.7 nmi at 331 deg true from home port. Depth 53-58 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.742500" lon="72.266667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH23</name>
-    <cmt>JuhuTara 584nmi 338T d26-31m</cmt>
-    <desc>MAHARASHTRA / JuhuTara. 583.8 nmi at 338 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
+    <cmt>Mahul 575nmi 337T d57-62m</cmt>
+    <desc>MAHARASHTRA / Mahul. 575.1 nmi at 337 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.017222" lon="72.503333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH22</name>
-    <cmt>JuhumoraGaon 585nmi 338T d26-31m</cmt>
-    <desc>MAHARASHTRA / JuhumoraGaon. 584.8 nmi at 338 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="19.031667" lon="72.493333">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.758889" lon="72.246667">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH21</name>
-    <cmt>Varsova 586nmi 338T d26-31m</cmt>
-    <desc>MAHARASHTRA / Varsova. 585.8 nmi at 338 deg true from home port. Depth 26-31 m. Valid until 2026-12-08.</desc>
+    <cmt>Uran 576nmi 336T d57-62m</cmt>
+    <desc>MAHARASHTRA / Uran. 576.5 nmi at 336 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.146111" lon="72.480833">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH20</name>
-    <cmt>Vesava 592nmi 339T d19-24m</cmt>
-    <desc>MAHARASHTRA / Vesava. 592.4 nmi at 339 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.333333" lon="71.381111">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH52</name>
+    <cmt>Alibag 576nmi 331T d71-76m</cmt>
+    <desc>MAHARASHTRA / Alibag. 576.5 nmi at 331 deg true from home port. Depth 71-76 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.168889" lon="72.481667">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.781389" lon="72.235278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH19</name>
-    <cmt>Marve/Malvani 594nmi 339T d19-24m</cmt>
-    <desc>MAHARASHTRA / Marve/Malvani. 593.7 nmi at 339 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
+    <cmt>Trombay 578nmi 336T d57-62m</cmt>
+    <desc>MAHARASHTRA / Trombay. 578.0 nmi at 336 deg true from home port. Depth 57-62 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.187500" lon="72.469444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH18</name>
-    <cmt>Patwadi 595nmi 339T d19-24m</cmt>
-    <desc>MAHARASHTRA / Patwadi. 595.0 nmi at 339 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.361667" lon="71.367500">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH51</name>
+    <cmt>VarsoliChalmala 578nmi 331T d78-83m</cmt>
+    <desc>MAHARASHTRA / VarsoliChalmala. 578.4 nmi at 331 deg true from home port. Depth 78-83 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.201111" lon="72.454722">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH17</name>
-    <cmt>YerangalBhati 596nmi 339T d20-25m</cmt>
-    <desc>MAHARASHTRA / YerangalBhati. 596.0 nmi at 339 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="19.218611" lon="72.441944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH16</name>
-    <cmt>Madh 597nmi 339T d20-25m</cmt>
-    <desc>MAHARASHTRA / Madh. 597.3 nmi at 339 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="19.237222" lon="72.429444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH15</name>
-    <cmt>Dongri 599nmi 339T d19-24m</cmt>
-    <desc>MAHARASHTRA / Dongri. 598.6 nmi at 339 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="19.250833" lon="72.411389">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH14</name>
-    <cmt>Manori 600nmi 338T d20-25m</cmt>
-    <desc>MAHARASHTRA / Manori. 599.7 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="19.272778" lon="72.404444">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH13</name>
-    <cmt>Gorai 601nmi 338T d20-25m</cmt>
-    <desc>MAHARASHTRA / Gorai. 601.1 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
-    <sym>Fish</sym>
-    <type>PFZ</type>
-  </wpt>
-  <wpt lat="19.291944" lon="72.393333">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.953889" lon="72.458611">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH12</name>
-    <cmt>Uttan(Bhatye) 602nmi 338T d19-24m</cmt>
-    <desc>MAHARASHTRA / Uttan(Bhatye). 602.4 nmi at 338 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
+    <cmt>Naigaon 582nmi 338T d33-38m</cmt>
+    <desc>MAHARASHTRA / Naigaon. 582.3 nmi at 338 deg true from home port. Depth 33-38 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.300000" lon="72.371944">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH11</name>
-    <cmt>Uttan 603nmi 338T d20-25m</cmt>
-    <desc>MAHARASHTRA / Uttan. 603.3 nmi at 338 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.482778" lon="71.399722">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH46</name>
+    <cmt>Theronda 584nmi 332T d85-90m</cmt>
+    <desc>MAHARASHTRA / Theronda. 583.7 nmi at 332 deg true from home port. Depth 85-90 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.413889" lon="72.416111">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.991389" lon="72.459722">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH10</name>
-    <cmt>Mahim Cr 609nmi 339T d20-25m</cmt>
-    <desc>MAHARASHTRA / Mahim Cr. 608.6 nmi at 339 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
+    <cmt>Uarashi Rf 584nmi 338T d32-37m</cmt>
+    <desc>MAHARASHTRA / Uarashi Rf. 584.4 nmi at 338 deg true from home port. Depth 32-37 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.439444" lon="72.413333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH09</name>
-    <cmt>Rangaon 610nmi 339T d19-24m</cmt>
-    <desc>MAHARASHTRA / Rangaon. 610.1 nmi at 339 deg true from home port. Depth 19-24 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.512778" lon="71.404167">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH43</name>
+    <cmt>Nagaon 585nmi 332T d81-86m</cmt>
+    <desc>MAHARASHTRA / Nagaon. 585.2 nmi at 332 deg true from home port. Depth 81-86 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.448333" lon="72.388333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH07</name>
-    <cmt>Kelwa/KelwaDadar 611nmi 339T d20-25m</cmt>
-    <desc>MAHARASHTRA / Kelwa/KelwaDadar. 611.1 nmi at 339 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.540833" lon="71.415000">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH39</name>
+    <cmt>Sasawane 586nmi 332T d80-85m</cmt>
+    <desc>MAHARASHTRA / Sasawane. 586.3 nmi at 332 deg true from home port. Depth 80-85 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.446111" lon="72.361111">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="19.028889" lon="72.458056">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH08</name>
-    <cmt>Kelwane 612nmi 339T d21-26m</cmt>
-    <desc>MAHARASHTRA / Kelwane. 611.6 nmi at 339 deg true from home port. Depth 21-26 m. Valid until 2026-12-08.</desc>
+    <cmt>Chimbai 586nmi 338T d27-32m</cmt>
+    <desc>MAHARASHTRA / Chimbai. 586.5 nmi at 338 deg true from home port. Depth 27-32 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.460833" lon="72.338611">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.566944" lon="71.430278">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH37</name>
+    <cmt>Avas 587nmi 332T d81-86m</cmt>
+    <desc>MAHARASHTRA / Avas. 587.3 nmi at 332 deg true from home port. Depth 81-86 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.591667" lon="71.447778">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH36</name>
+    <cmt>Worli 588nmi 332T d76-81m</cmt>
+    <desc>MAHARASHTRA / Worli. 588.1 nmi at 332 deg true from home port. Depth 76-81 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.066111" lon="72.451944">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH07</name>
+    <cmt>Vesava 589nmi 338T d26-31m</cmt>
+    <desc>MAHARASHTRA / Vesava. 588.6 nmi at 338 deg true from home port. Depth 26-31 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.615000" lon="71.466944">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH35</name>
+    <cmt>Worli-Lotus 589nmi 332T d71-76m</cmt>
+    <desc>MAHARASHTRA / Worli-Lotus. 588.8 nmi at 332 deg true from home port. Depth 71-76 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.765833" lon="71.750278">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH20</name>
+    <cmt>Mahim 589nmi 334T d76-81m</cmt>
+    <desc>MAHARASHTRA / Mahim. 589.1 nmi at 334 deg true from home port. Depth 76-81 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.636389" lon="71.488611">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH34</name>
+    <cmt>SasoonDock 589nmi 332T d73-78m</cmt>
+    <desc>MAHARASHTRA / SasoonDock. 589.3 nmi at 332 deg true from home port. Depth 73-78 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.655278" lon="71.512222">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH33</name>
+    <cmt>CuffPared 590nmi 333T d75-80m</cmt>
+    <desc>MAHARASHTRA / CuffPared. 589.6 nmi at 333 deg true from home port. Depth 75-80 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.758056" lon="71.711667">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH22</name>
+    <cmt>JuhuTara 590nmi 334T d80-85m</cmt>
+    <desc>MAHARASHTRA / JuhuTara. 589.7 nmi at 334 deg true from home port. Depth 80-85 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.672222" lon="71.537222">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH31</name>
+    <cmt>Colaba Pt.(Mumbai) 590nmi 333T d77-82m</cmt>
+    <desc>MAHARASHTRA / Colaba Pt.(Mumbai). 589.8 nmi at 333 deg true from home port. Depth 77-82 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.686944" lon="71.563889">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH30</name>
+    <cmt>Malabar Port (Mumbai) 590nmi 333T d89-94</cmt>
+    <desc>MAHARASHTRA / Malabar Port (Mumbai). 589.9 nmi at 333 deg true from home port. Depth 89-94 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.101667" lon="72.440000">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH06</name>
-    <cmt>Datiware 613nmi 339T d21-26m</cmt>
-    <desc>MAHARASHTRA / Datiware. 612.9 nmi at 339 deg true from home port. Depth 21-26 m. Valid until 2026-12-08.</desc>
+    <cmt>Marve/Malvani 591nmi 338T d24-29m</cmt>
+    <desc>MAHARASHTRA / Marve/Malvani. 590.9 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.477778" lon="72.317222">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH04</name>
-    <cmt>Arnalapada 614nmi 339T d20-25m</cmt>
-    <desc>MAHARASHTRA / Arnalapada. 614.3 nmi at 339 deg true from home port. Depth 20-25 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.802500" lon="71.745833">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH18</name>
+    <cmt>NewFerryWharf 591nmi 334T d82-87m</cmt>
+    <desc>MAHARASHTRA / NewFerryWharf. 591.2 nmi at 334 deg true from home port. Depth 82-87 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.476944" lon="72.290278">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="19.135000" lon="72.422778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH05</name>
-    <cmt>Tembhi 615nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Tembhi. 614.8 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+    <cmt>Patwadi 593nmi 338T d23-28m</cmt>
+    <desc>MAHARASHTRA / Patwadi. 593.1 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.490278" lon="72.268056">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.835556" lon="71.723333">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH17</name>
+    <cmt>Chinchbunder 594nmi 334T d86-91m</cmt>
+    <desc>MAHARASHTRA / Chinchbunder. 593.5 nmi at 334 deg true from home port. Depth 86-91 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.165833" lon="72.401389">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH04</name>
+    <cmt>YerangalBhati 595nmi 338T d23-28m</cmt>
+    <desc>MAHARASHTRA / YerangalBhati. 595.2 nmi at 338 deg true from home port. Depth 23-28 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.876389" lon="71.723889">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH16</name>
+    <cmt>Kalbadevi 596nmi 334T d84-89m</cmt>
+    <desc>MAHARASHTRA / Kalbadevi. 595.7 nmi at 334 deg true from home port. Depth 84-89 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.193056" lon="72.375278">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH03</name>
-    <cmt>Arnala 616nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Arnala. 616.1 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+    <cmt>Madh 597nmi 338T d24-29m</cmt>
+    <desc>MAHARASHTRA / Madh. 597.3 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.508056" lon="72.248333">
-    <time>2026-12-07T15:55:04Z</time>
-    <name>MH01</name>
-    <cmt>Edavan/Kore 618nmi 338T d22-27m</cmt>
-    <desc>MAHARASHTRA / Edavan/Kore. 617.5 nmi at 338 deg true from home port. Depth 22-27 m. Valid until 2026-12-08.</desc>
+  <wpt lat="18.915833" lon="71.735000">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH15</name>
+    <cmt>JuhumoraGaon 598nmi 334T d77-82m</cmt>
+    <desc>MAHARASHTRA / JuhumoraGaon. 597.5 nmi at 334 deg true from home port. Depth 77-82 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
-  <wpt lat="19.507778" lon="72.221111">
-    <time>2026-12-07T15:55:04Z</time>
+  <wpt lat="18.950000" lon="71.803333">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH13</name>
+    <cmt>Uttan(Bhatye) 598nmi 335T d58-63m</cmt>
+    <desc>MAHARASHTRA / Uttan(Bhatye). 597.6 nmi at 335 deg true from home port. Depth 58-63 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.942222" lon="71.763056">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH14</name>
+    <cmt>KharDanda 598nmi 335T d69-74m</cmt>
+    <desc>MAHARASHTRA / KharDanda. 598.2 nmi at 335 deg true from home port. Depth 69-74 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="18.983333" lon="71.823889">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH11</name>
+    <cmt>Varsova 599nmi 335T d60-65m</cmt>
+    <desc>MAHARASHTRA / Varsova. 598.9 nmi at 335 deg true from home port. Depth 60-65 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.210833" lon="72.342778">
+    <time>2026-12-08T15:45:42Z</time>
     <name>MH02</name>
-    <cmt>Danda 618nmi 338T d24-29m</cmt>
-    <desc>MAHARASHTRA / Danda. 618.1 nmi at 338 deg true from home port. Depth 24-29 m. Valid until 2026-12-08.</desc>
+    <cmt>Gorai 599nmi 338T d26-31m</cmt>
+    <desc>MAHARASHTRA / Gorai. 599.0 nmi at 338 deg true from home port. Depth 26-31 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.223056" lon="72.307222">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH01</name>
+    <cmt>Manori 600nmi 338T d27-32m</cmt>
+    <desc>MAHARASHTRA / Manori. 600.5 nmi at 338 deg true from home port. Depth 27-32 m. Valid until 2026-12-09.</desc>
+    <sym>Fish</sym>
+    <type>PFZ</type>
+  </wpt>
+  <wpt lat="19.023889" lon="71.819722">
+    <time>2026-12-08T15:45:42Z</time>
+    <name>MH09</name>
+    <cmt>Uttan 601nmi 335T d63-68m</cmt>
+    <desc>MAHARASHTRA / Uttan. 601.2 nmi at 335 deg true from home port. Depth 63-68 m. Valid until 2026-12-09.</desc>
     <sym>Fish</sym>
     <type>PFZ</type>
   </wpt>
