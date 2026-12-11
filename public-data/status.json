@@ -1,9 +1,9 @@
 {
-  "last_attempt_at": "2026-12-10T19:57:45Z",
+  "last_attempt_at": "2026-12-11T21:10:38Z",
   "published": true,
   "reason": null,
   "exit_code": 0,
-  "advisory_date": "2026-12-10",
+  "advisory_date": "2026-12-11",
   "consecutive_failures": 0,
   "sectors": [
     {
@@ -39,8 +39,8 @@
       "sector_name": "MAHARASHTRA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 196
+      "zone_count": 119
     }
   ],
-  "last_success_at": "2026-12-10T19:57:45Z"
+  "last_success_at": "2026-12-11T21:10:38Z"
 }
