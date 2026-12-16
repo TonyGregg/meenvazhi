@@ -1,0 +1,7449 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T15:31:07Z",
+  "generator": "Meenvazhi/1.0.0",
+  "advisory_date": "2026-12-16",
+  "valid_until": "2026-12-17",
+  "forecast_date": "2026-12-16",
+  "valid_upto": "2026-12-17",
+  "source": {
+    "name": "INCOIS Potential Fishing Zone advisory",
+    "url": "https://incois.gov.in/MarineFisheries/TextDataHome?mfid=1&request_locale=en",
+    "credit": "Source: INCOIS, Ministry of Earth Sciences, Govt. of India"
+  },
+  "disclaimer": "Advisory only. Not for navigation or safety of life at sea.",
+  "home_port": {
+    "id": "kochi",
+    "name": "Kochi (Cochin Fisheries Harbour)",
+    "lat": 9.937,
+    "lon": 76.261
+  },
+  "reachable_nmi": 120.0,
+  "sectors": [
+    {
+      "sector_id": "SEC006",
+      "sector_name": "SOUTH TAMILNADU",
+      "status": "HAS_ADVISORY",
+      "reason": null,
+      "incois_updated_at": "2026-12-16T14:47:49+05:30",
+      "valid_until": "2026-12-17",
+      "zone_count": 50,
+      "zones": [
+        {
+          "id": "SEC006-20",
+          "gpx_name": "TS20",
+          "landing_centre": "Periasamypuram",
+          "lat": 8.893333,
+          "lon": 78.396389,
+          "lat_dms": "8 53 36 N",
+          "lon_dms": "78 23 47 E",
+          "depth_m": {
+            "from": 15,
+            "to": 20
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 155,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 261.4,
+            "distance_nmi": 141.1,
+            "bearing_deg": 116.0,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-19",
+          "gpx_name": "TS19",
+          "landing_centre": "Vembar",
+          "lat": 8.913333,
+          "lon": 78.42,
+          "lat_dms": "8 54 48 N",
+          "lon_dms": "78 25 12 E",
+          "depth_m": {
+            "from": 11,
+            "to": 16
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 161,
+            "distance_km": {
+              "from": 17,
+              "to": 22
+            }
+          },
+          "from_home": {
+            "distance_km": 262.8,
+            "distance_nmi": 141.9,
+            "bearing_deg": 115.3,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-18",
+          "gpx_name": "TS18",
+          "landing_centre": "Rojma Nagar",
+          "lat": 8.936944,
+          "lon": 78.44,
+          "lat_dms": "8 56 13 N",
+          "lon_dms": "78 26 24 E",
+          "depth_m": {
+            "from": 12,
+            "to": 17
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 161,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 263.6,
+            "distance_nmi": 142.3,
+            "bearing_deg": 114.6,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-17",
+          "gpx_name": "TS17",
+          "landing_centre": "Terku Mookkaiyur",
+          "lat": 8.964722,
+          "lon": 78.454167,
+          "lat_dms": "8 57 53 N",
+          "lon_dms": "78 27 15 E",
+          "depth_m": {
+            "from": 14,
+            "to": 19
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 188,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 263.8,
+            "distance_nmi": 142.4,
+            "bearing_deg": 113.9,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-15",
+          "gpx_name": "TS15",
+          "landing_centre": "Keezhavaippar",
+          "lat": 8.9925,
+          "lon": 78.468056,
+          "lat_dms": "8 59 33 N",
+          "lon_dms": "78 28 5 E",
+          "depth_m": {
+            "from": 9,
+            "to": 14
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 91,
+            "distance_km": {
+              "from": 21,
+              "to": 26
+            }
+          },
+          "from_home": {
+            "distance_km": 263.9,
+            "distance_nmi": 142.5,
+            "bearing_deg": 113.1,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-12",
+          "gpx_name": "TS12",
+          "landing_centre": "Valinokkam",
+          "lat": 9.015556,
+          "lon": 78.488056,
+          "lat_dms": "9 0 56 N",
+          "lon_dms": "78 29 17 E",
+          "depth_m": {
+            "from": 10,
+            "to": 15
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 227,
+            "distance_km": {
+              "from": 22,
+              "to": 27
+            }
+          },
+          "from_home": {
+            "distance_km": 264.9,
+            "distance_nmi": 143.1,
+            "bearing_deg": 112.4,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-31",
+          "gpx_name": "TS31",
+          "landing_centre": "Keezhamanakudi",
+          "lat": 7.9175,
+          "lon": 77.579722,
+          "lat_dms": "7 55 3 N",
+          "lon_dms": "77 34 47 E",
+          "depth_m": {
+            "from": 35,
+            "to": 40
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 153,
+            "distance_km": {
+              "from": 19,
+              "to": 24
+            }
+          },
+          "from_home": {
+            "distance_km": 266.3,
+            "distance_nmi": 143.8,
+            "bearing_deg": 146.9,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-11",
+          "gpx_name": "TS11",
+          "landing_centre": "Chinna Ervadi",
+          "lat": 9.028333,
+          "lon": 78.516389,
+          "lat_dms": "9 1 42 N",
+          "lon_dms": "78 30 59 E",
+          "depth_m": {
+            "from": 8,
+            "to": 13
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 229,
+            "distance_km": {
+              "from": 27,
+              "to": 32
+            }
+          },
+          "from_home": {
+            "distance_km": 267.3,
+            "distance_nmi": 144.3,
+            "bearing_deg": 111.9,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-37",
+          "gpx_name": "TS37",
+          "landing_centre": "Periyakadu",
+          "lat": 7.785833,
+          "lon": 77.388889,
+          "lat_dms": "7 47 9 N",
+          "lon_dms": "77 23 20 E",
+          "depth_m": {
+            "from": 58,
+            "to": 63
+          },
+          "incois": {
+            "direction": "S",
+            "bearing_deg": 180,
+            "distance_km": {
+              "from": 33,
+              "to": 38
+            }
+          },
+          "from_home": {
+            "distance_km": 268.3,
+            "distance_nmi": 144.9,
+            "bearing_deg": 152.4,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-32",
+          "gpx_name": "TS32",
+          "landing_centre": "Arockiyapuram",
+          "lat": 7.881111,
+          "lon": 77.561111,
+          "lat_dms": "7 52 52 N",
+          "lon_dms": "77 33 40 E",
+          "depth_m": {
+            "from": 39,
+            "to": 44
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 179,
+            "distance_km": {
+              "from": 24,
+              "to": 29
+            }
+          },
+          "from_home": {
+            "distance_km": 268.6,
+            "distance_nmi": 145.0,
+            "bearing_deg": 147.7,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-36",
+          "gpx_name": "TS36",
+          "landing_centre": "Pozhikkarai",
+          "lat": 7.800833,
+          "lon": 77.426667,
+          "lat_dms": "7 48 3 N",
+          "lon_dms": "77 25 36 E",
+          "depth_m": {
+            "from": 47,
+            "to": 52
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 175,
+            "distance_km": {
+              "from": 31,
+              "to": 36
+            }
+          },
+          "from_home": {
+            "distance_km": 268.8,
+            "distance_nmi": 145.1,
+            "bearing_deg": 151.4,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-38",
+          "gpx_name": "TS38",
+          "landing_centre": "Rajakamangalam Thurai",
+          "lat": 7.762222,
+          "lon": 77.355556,
+          "lat_dms": "7 45 44 N",
+          "lon_dms": "77 21 20 E",
+          "depth_m": {
+            "from": 52,
+            "to": 57
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 184,
+            "distance_km": {
+              "from": 36,
+              "to": 41
+            }
+          },
+          "from_home": {
+            "distance_km": 269.0,
+            "distance_nmi": 145.2,
+            "bearing_deg": 153.3,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-07",
+          "gpx_name": "TS07",
+          "landing_centre": "Sippikulam",
+          "lat": 9.035278,
+          "lon": 78.546667,
+          "lat_dms": "9 2 7 N",
+          "lon_dms": "78 32 48 E",
+          "depth_m": {
+            "from": 10,
+            "to": 15
+          },
+          "incois": {
+            "direction": "NE",
+            "bearing_deg": 82,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 270.1,
+            "distance_nmi": 145.8,
+            "bearing_deg": 111.5,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-35",
+          "gpx_name": "TS35",
+          "landing_centre": "Kesavanputhenthurai",
+          "lat": 7.810556,
+          "lon": 77.466389,
+          "lat_dms": "7 48 38 N",
+          "lon_dms": "77 27 59 E",
+          "depth_m": {
+            "from": 48,
+            "to": 53
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 169,
+            "distance_km": {
+              "from": 31,
+              "to": 36
+            }
+          },
+          "from_home": {
+            "distance_km": 270.0,
+            "distance_nmi": 145.8,
+            "bearing_deg": 150.5,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-33",
+          "gpx_name": "TS33",
+          "landing_centre": "Pallam",
+          "lat": 7.848056,
+          "lon": 77.537222,
+          "lat_dms": "7 50 53 N",
+          "lon_dms": "77 32 14 E",
+          "depth_m": {
+            "from": 38,
+            "to": 43
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 157,
+            "distance_km": {
+              "from": 27,
+              "to": 32
+            }
+          },
+          "from_home": {
+            "distance_km": 270.3,
+            "distance_nmi": 146.0,
+            "bearing_deg": 148.6,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-34",
+          "gpx_name": "TS34",
+          "landing_centre": "Puthenthurai",
+          "lat": 7.823333,
+          "lon": 77.505,
+          "lat_dms": "7 49 24 N",
+          "lon_dms": "77 30 18 E",
+          "depth_m": {
+            "from": 44,
+            "to": 49
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 163,
+            "distance_km": {
+              "from": 29,
+              "to": 34
+            }
+          },
+          "from_home": {
+            "distance_km": 270.9,
+            "distance_nmi": 146.3,
+            "bearing_deg": 149.6,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-39",
+          "gpx_name": "TS39",
+          "landing_centre": "Rajakkamanglam",
+          "lat": 7.726667,
+          "lon": 77.336111,
+          "lat_dms": "7 43 36 N",
+          "lon_dms": "77 20 10 E",
+          "depth_m": {
+            "from": 50,
+            "to": 55
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 184,
+            "distance_km": {
+              "from": 40,
+              "to": 45
+            }
+          },
+          "from_home": {
+            "distance_km": 271.6,
+            "distance_nmi": 146.6,
+            "bearing_deg": 154.1,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-40",
+          "gpx_name": "TS40",
+          "landing_centre": "Melamuttom",
+          "lat": 7.698333,
+          "lon": 77.306944,
+          "lat_dms": "7 41 54 N",
+          "lon_dms": "77 18 25 E",
+          "depth_m": {
+            "from": 59,
+            "to": 64
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 181,
+            "distance_km": {
+              "from": 44,
+              "to": 49
+            }
+          },
+          "from_home": {
+            "distance_km": 273.0,
+            "distance_nmi": 147.4,
+            "bearing_deg": 155.0,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-05",
+          "gpx_name": "TS05",
+          "landing_centre": "Veppalodai",
+          "lat": 9.037222,
+          "lon": 78.5775,
+          "lat_dms": "9 2 14 N",
+          "lon_dms": "78 34 39 E",
+          "depth_m": {
+            "from": 12,
+            "to": 17
+          },
+          "incois": {
+            "direction": "NE",
+            "bearing_deg": 78,
+            "distance_km": {
+              "from": 39,
+              "to": 44
+            }
+          },
+          "from_home": {
+            "distance_km": 273.1,
+            "distance_nmi": 147.5,
+            "bearing_deg": 111.2,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-08",
+          "gpx_name": "TS08",
+          "landing_centre": "Pattanamarudur",
+          "lat": 9.034722,
+          "lon": 78.608333,
+          "lat_dms": "9 2 5 N",
+          "lon_dms": "78 36 30 E",
+          "depth_m": {
+            "from": 15,
+            "to": 20
+          },
+          "incois": {
+            "direction": "NE",
+            "bearing_deg": 74,
+            "distance_km": {
+              "from": 46,
+              "to": 51
+            }
+          },
+          "from_home": {
+            "distance_km": 276.4,
+            "distance_nmi": 149.2,
+            "bearing_deg": 111.0,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-27",
+          "gpx_name": "TS27",
+          "landing_centre": "Manappad Pt",
+          "lat": 7.985833,
+          "lon": 78.175556,
+          "lat_dms": "7 59 9 N",
+          "lon_dms": "78 10 32 E",
+          "depth_m": {
+            "from": 27,
+            "to": 32
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 163,
+            "distance_km": {
+              "from": 41,
+              "to": 46
+            }
+          },
+          "from_home": {
+            "distance_km": 301.5,
+            "distance_nmi": 162.8,
+            "bearing_deg": 135.6,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-25",
+          "gpx_name": "TS25",
+          "landing_centre": "Periyathalai",
+          "lat": 8.0125,
+          "lon": 78.211944,
+          "lat_dms": "8 0 45 N",
+          "lon_dms": "78 12 43 E",
+          "depth_m": {
+            "from": 41,
+            "to": 46
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 144,
+            "distance_km": {
+              "from": 41,
+              "to": 46
+            }
+          },
+          "from_home": {
+            "distance_km": 302.2,
+            "distance_nmi": 163.2,
+            "bearing_deg": 134.6,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-16",
+          "gpx_name": "TS16",
+          "landing_centre": "Kilakarai",
+          "lat": 8.984167,
+          "lon": 78.845278,
+          "lat_dms": "8 59 3 N",
+          "lon_dms": "78 50 43 E",
+          "depth_m": {
+            "from": 30,
+            "to": 35
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 166,
+            "distance_km": {
+              "from": 25,
+              "to": 30
+            }
+          },
+          "from_home": {
+            "distance_km": 302.7,
+            "distance_nmi": 163.5,
+            "bearing_deg": 110.2,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-29",
+          "gpx_name": "TS29",
+          "landing_centre": "Kooduthalai",
+          "lat": 7.946389,
+          "lon": 78.153056,
+          "lat_dms": "7 56 47 N",
+          "lon_dms": "78 9 11 E",
+          "depth_m": {
+            "from": 35,
+            "to": 40
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 148,
+            "distance_km": {
+              "from": 43,
+              "to": 48
+            }
+          },
+          "from_home": {
+            "distance_km": 302.9,
+            "distance_nmi": 163.6,
+            "bearing_deg": 136.5,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-22",
+          "gpx_name": "TS22",
+          "landing_centre": "Kulasekharapattinam",
+          "lat": 8.017222,
+          "lon": 78.257222,
+          "lat_dms": "8 1 2 N",
+          "lon_dms": "78 15 26 E",
+          "depth_m": {
+            "from": 29,
+            "to": 34
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 153,
+            "distance_km": {
+              "from": 44,
+              "to": 49
+            }
+          },
+          "from_home": {
+            "distance_km": 305.4,
+            "distance_nmi": 164.9,
+            "bearing_deg": 133.9,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-14",
+          "gpx_name": "TS14",
+          "landing_centre": "Kalimankundu",
+          "lat": 8.994167,
+          "lon": 78.884444,
+          "lat_dms": "8 59 39 N",
+          "lon_dms": "78 53 4 E",
+          "depth_m": {
+            "from": 24,
+            "to": 29
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 178,
+            "distance_km": {
+              "from": 26,
+              "to": 31
+            }
+          },
+          "from_home": {
+            "distance_km": 306.4,
+            "distance_nmi": 165.4,
+            "bearing_deg": 109.7,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-23",
+          "gpx_name": "TS23",
+          "landing_centre": "Koottappanai",
+          "lat": 8.015833,
+          "lon": 78.302778,
+          "lat_dms": "8 0 57 N",
+          "lon_dms": "78 18 10 E",
+          "depth_m": {
+            "from": 530,
+            "to": 535
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 125,
+            "distance_km": {
+              "from": 50,
+              "to": 55
+            }
+          },
+          "from_home": {
+            "distance_km": 309.1,
+            "distance_nmi": 166.9,
+            "bearing_deg": 133.3,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-13",
+          "gpx_name": "TS13",
+          "landing_centre": "Inthira Nagar",
+          "lat": 9.010833,
+          "lon": 78.921389,
+          "lat_dms": "9 0 39 N",
+          "lon_dms": "78 55 17 E",
+          "depth_m": {
+            "from": 23,
+            "to": 28
+          },
+          "incois": {
+            "direction": "S",
+            "bearing_deg": 180,
+            "distance_km": {
+              "from": 25,
+              "to": 30
+            }
+          },
+          "from_home": {
+            "distance_km": 309.6,
+            "distance_nmi": 167.2,
+            "bearing_deg": 109.1,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-09",
+          "gpx_name": "TS09",
+          "landing_centre": "Muttupettai",
+          "lat": 9.034444,
+          "lon": 78.954167,
+          "lat_dms": "9 2 4 N",
+          "lon_dms": "78 57 15 E",
+          "depth_m": {
+            "from": 9,
+            "to": 14
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 172,
+            "distance_km": {
+              "from": 23,
+              "to": 28
+            }
+          },
+          "from_home": {
+            "distance_km": 312.1,
+            "distance_nmi": 168.5,
+            "bearing_deg": 108.4,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-21",
+          "gpx_name": "TS21",
+          "landing_centre": "Kallamozhi",
+          "lat": 8.017222,
+          "lon": 78.348333,
+          "lat_dms": "8 1 2 N",
+          "lon_dms": "78 20 54 E",
+          "depth_m": {
+            "from": 837,
+            "to": 842
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 148,
+            "distance_km": {
+              "from": 52,
+              "to": 57
+            }
+          },
+          "from_home": {
+            "distance_km": 312.7,
+            "distance_nmi": 168.8,
+            "bearing_deg": 132.6,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-03",
+          "gpx_name": "TS03",
+          "landing_centre": "Valangapuri",
+          "lat": 9.052778,
+          "lon": 78.989444,
+          "lat_dms": "9 3 10 N",
+          "lon_dms": "78 59 22 E",
+          "depth_m": {
+            "from": 11,
+            "to": 16
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 176,
+            "distance_km": {
+              "from": 22,
+              "to": 27
+            }
+          },
+          "from_home": {
+            "distance_km": 315.2,
+            "distance_nmi": 170.2,
+            "bearing_deg": 107.9,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-24",
+          "gpx_name": "TS24",
+          "landing_centre": "Alanthalai",
+          "lat": 8.014722,
+          "lon": 78.393889,
+          "lat_dms": "8 0 53 N",
+          "lon_dms": "78 23 38 E",
+          "depth_m": {
+            "from": 1046,
+            "to": 1051
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 147,
+            "distance_km": {
+              "from": 56,
+              "to": 61
+            }
+          },
+          "from_home": {
+            "distance_km": 316.6,
+            "distance_nmi": 170.9,
+            "bearing_deg": 132.0,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-02",
+          "gpx_name": "TS02",
+          "landing_centre": "Seeniyappa Dharga",
+          "lat": 9.058056,
+          "lon": 79.029444,
+          "lat_dms": "9 3 29 N",
+          "lon_dms": "79 1 46 E",
+          "depth_m": {
+            "from": 12,
+            "to": 17
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 191,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 319.1,
+            "distance_nmi": 172.3,
+            "bearing_deg": 107.5,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-26",
+          "gpx_name": "TS26",
+          "landing_centre": "Amalinagar",
+          "lat": 7.998056,
+          "lon": 78.436111,
+          "lat_dms": "7 59 53 N",
+          "lon_dms": "78 26 10 E",
+          "depth_m": {
+            "from": 1135,
+            "to": 1140
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 148,
+            "distance_km": {
+              "from": 61,
+              "to": 66
+            }
+          },
+          "from_home": {
+            "distance_km": 321.2,
+            "distance_nmi": 173.5,
+            "bearing_deg": 131.7,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-41",
+          "gpx_name": "TS41",
+          "landing_centre": "Puthugramam (Vavuthurai",
+          "lat": 7.388611,
+          "lon": 77.673056,
+          "lat_dms": "7 23 19 N",
+          "lon_dms": "77 40 23 E",
+          "depth_m": {
+            "from": 157,
+            "to": 162
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 170,
+            "distance_km": {
+              "from": 74,
+              "to": 79
+            }
+          },
+          "from_home": {
+            "distance_km": 321.8,
+            "distance_nmi": 173.8,
+            "bearing_deg": 151.0,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-01",
+          "gpx_name": "TS01",
+          "landing_centre": "Vedhalai",
+          "lat": 9.058056,
+          "lon": 79.069722,
+          "lat_dms": "9 3 29 N",
+          "lon_dms": "79 4 11 E",
+          "depth_m": {
+            "from": 14,
+            "to": 19
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 189,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 323.4,
+            "distance_nmi": 174.6,
+            "bearing_deg": 107.3,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-28",
+          "gpx_name": "TS28",
+          "landing_centre": "Jeevanagar",
+          "lat": 7.964167,
+          "lon": 78.466111,
+          "lat_dms": "7 57 51 N",
+          "lon_dms": "78 27 58 E",
+          "depth_m": {
+            "from": 1177,
+            "to": 1182
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 148,
+            "distance_km": {
+              "from": 67,
+              "to": 72
+            }
+          },
+          "from_home": {
+            "distance_km": 326.2,
+            "distance_nmi": 176.1,
+            "bearing_deg": 131.8,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-42",
+          "gpx_name": "TS42",
+          "landing_centre": "Puthur",
+          "lat": 7.356389,
+          "lon": 77.705278,
+          "lat_dms": "7 21 23 N",
+          "lon_dms": "77 42 19 E",
+          "depth_m": {
+            "from": 169,
+            "to": 174
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 167,
+            "distance_km": {
+              "from": 78,
+              "to": 83
+            }
+          },
+          "from_home": {
+            "distance_km": 326.7,
+            "distance_nmi": 176.4,
+            "bearing_deg": 150.8,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-04",
+          "gpx_name": "TS04",
+          "landing_centre": "Mandapam (South)",
+          "lat": 9.049167,
+          "lon": 79.109167,
+          "lat_dms": "9 2 57 N",
+          "lon_dms": "79 6 33 E",
+          "depth_m": {
+            "from": 15,
+            "to": 20
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 190,
+            "distance_km": {
+              "from": 23,
+              "to": 28
+            }
+          },
+          "from_home": {
+            "distance_km": 327.8,
+            "distance_nmi": 177.0,
+            "bearing_deg": 107.2,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-30",
+          "gpx_name": "TS30",
+          "landing_centre": "Uvari",
+          "lat": 7.9225,
+          "lon": 78.484167,
+          "lat_dms": "7 55 21 N",
+          "lon_dms": "78 29 3 E",
+          "depth_m": {
+            "from": 1121,
+            "to": 1126
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 121,
+            "distance_km": {
+              "from": 73,
+              "to": 78
+            }
+          },
+          "from_home": {
+            "distance_km": 330.8,
+            "distance_nmi": 178.6,
+            "bearing_deg": 132.2,
+            "compass": "SE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-43",
+          "gpx_name": "TS43",
+          "landing_centre": "Kanniyakumari",
+          "lat": 7.330833,
+          "lon": 77.743333,
+          "lat_dms": "7 19 51 N",
+          "lon_dms": "77 44 36 E",
+          "depth_m": {
+            "from": 159,
+            "to": 164
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 166,
+            "distance_km": {
+              "from": 82,
+              "to": 87
+            }
+          },
+          "from_home": {
+            "distance_km": 331.2,
+            "distance_nmi": 178.8,
+            "bearing_deg": 150.4,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-06",
+          "gpx_name": "TS06",
+          "landing_centre": "Pamban Kunthukal",
+          "lat": 9.035833,
+          "lon": 79.147222,
+          "lat_dms": "9 2 9 N",
+          "lon_dms": "79 8 50 E",
+          "depth_m": {
+            "from": 17,
+            "to": 22
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 199,
+            "distance_km": {
+              "from": 24,
+              "to": 29
+            }
+          },
+          "from_home": {
+            "distance_km": 332.2,
+            "distance_nmi": 179.4,
+            "bearing_deg": 107.2,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-44",
+          "gpx_name": "TS44",
+          "landing_centre": "Kovalam Kanniyakumarai",
+          "lat": 7.315556,
+          "lon": 77.786111,
+          "lat_dms": "7 18 56 N",
+          "lon_dms": "77 47 10 E",
+          "depth_m": {
+            "from": 203,
+            "to": 208
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 161,
+            "distance_km": {
+              "from": 85,
+              "to": 90
+            }
+          },
+          "from_home": {
+            "distance_km": 335.0,
+            "distance_nmi": 180.9,
+            "bearing_deg": 149.8,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-10",
+          "gpx_name": "TS10",
+          "landing_centre": "Chinnapalam",
+          "lat": 9.033333,
+          "lon": 79.1875,
+          "lat_dms": "9 2 0 N",
+          "lon_dms": "79 11 15 E",
+          "depth_m": {
+            "from": 18,
+            "to": 23
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 186,
+            "distance_km": {
+              "from": 24,
+              "to": 29
+            }
+          },
+          "from_home": {
+            "distance_km": 336.5,
+            "distance_nmi": 181.7,
+            "bearing_deg": 107.0,
+            "compass": "ESE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-45",
+          "gpx_name": "TS45",
+          "landing_centre": "Chinnamuttom",
+          "lat": 7.311667,
+          "lon": 77.831667,
+          "lat_dms": "7 18 42 N",
+          "lon_dms": "77 49 54 E",
+          "depth_m": {
+            "from": 277,
+            "to": 282
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 161,
+            "distance_km": {
+              "from": 88,
+              "to": 93
+            }
+          },
+          "from_home": {
+            "distance_km": 337.9,
+            "distance_nmi": 182.5,
+            "bearing_deg": 149.1,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-46",
+          "gpx_name": "TS46",
+          "landing_centre": "Mela Manakudi",
+          "lat": 7.304722,
+          "lon": 77.876667,
+          "lat_dms": "7 18 17 N",
+          "lon_dms": "77 52 36 E",
+          "depth_m": {
+            "from": 661,
+            "to": 666
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 155,
+            "distance_km": {
+              "from": 92,
+              "to": 97
+            }
+          },
+          "from_home": {
+            "distance_km": 341.1,
+            "distance_nmi": 184.2,
+            "bearing_deg": 148.5,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-47",
+          "gpx_name": "TS47",
+          "landing_centre": "Lipuram",
+          "lat": 7.290833,
+          "lon": 77.92,
+          "lat_dms": "7 17 27 N",
+          "lon_dms": "77 55 12 E",
+          "depth_m": {
+            "from": 1428,
+            "to": 1433
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 156,
+            "distance_km": {
+              "from": 95,
+              "to": 100
+            }
+          },
+          "from_home": {
+            "distance_km": 345.0,
+            "distance_nmi": 186.3,
+            "bearing_deg": 147.9,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-48",
+          "gpx_name": "TS48",
+          "landing_centre": "Kudangulam",
+          "lat": 7.271111,
+          "lon": 77.961389,
+          "lat_dms": "7 16 16 N",
+          "lon_dms": "77 57 41 E",
+          "depth_m": {
+            "from": 1694,
+            "to": 1699
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 164,
+            "distance_km": {
+              "from": 98,
+              "to": 103
+            }
+          },
+          "from_home": {
+            "distance_km": 349.2,
+            "distance_nmi": 188.6,
+            "bearing_deg": 147.5,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-49",
+          "gpx_name": "TS49",
+          "landing_centre": "Idinthakarai",
+          "lat": 7.243889,
+          "lon": 77.997778,
+          "lat_dms": "7 14 38 N",
+          "lon_dms": "77 59 52 E",
+          "depth_m": {
+            "from": 1837,
+            "to": 1842
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 164,
+            "distance_km": {
+              "from": 102,
+              "to": 107
+            }
+          },
+          "from_home": {
+            "distance_km": 353.9,
+            "distance_nmi": 191.1,
+            "bearing_deg": 147.2,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC006-50",
+          "gpx_name": "TS50",
+          "landing_centre": "Perumanal",
+          "lat": 7.210833,
+          "lon": 78.029444,
+          "lat_dms": "7 12 39 N",
+          "lon_dms": "78 1 46 E",
+          "depth_m": {
+            "from": 1846,
+            "to": 1851
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 164,
+            "distance_km": {
+              "from": 107,
+              "to": 112
+            }
+          },
+          "from_home": {
+            "distance_km": 358.9,
+            "distance_nmi": 193.8,
+            "bearing_deg": 147.0,
+            "compass": "SSE",
+            "reachable": false
+          }
+        }
+      ]
+    },
+    {
+      "sector_id": "SEC005",
+      "sector_name": "KERALA",
+      "status": "HAS_ADVISORY",
+      "reason": null,
+      "incois_updated_at": "2026-12-16T14:47:49+05:30",
+      "valid_until": "2026-12-17",
+      "zone_count": 90,
+      "zones": [
+        {
+          "id": "SEC005-51",
+          "gpx_name": "KL51",
+          "landing_centre": "Pollethai",
+          "lat": 9.474444,
+          "lon": 75.76,
+          "lat_dms": "9 28 28 N",
+          "lon_dms": "75 45 36 E",
+          "depth_m": {
+            "from": 253,
+            "to": 258
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 58,
+              "to": 63
+            }
+          },
+          "from_home": {
+            "distance_km": 75.1,
+            "distance_nmi": 40.6,
+            "bearing_deg": 227.1,
+            "compass": "SW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-52",
+          "gpx_name": "KL52",
+          "landing_centre": "Thumpolly",
+          "lat": 9.431667,
+          "lon": 75.764167,
+          "lat_dms": "9 25 54 N",
+          "lon_dms": "75 45 51 E",
+          "depth_m": {
+            "from": 324,
+            "to": 329
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 58,
+              "to": 63
+            }
+          },
+          "from_home": {
+            "distance_km": 78.1,
+            "distance_nmi": 42.2,
+            "bearing_deg": 224.3,
+            "compass": "SW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-53",
+          "gpx_name": "KL53",
+          "landing_centre": "Thazhampally",
+          "lat": 9.3925,
+          "lon": 75.782222,
+          "lat_dms": "9 23 33 N",
+          "lon_dms": "75 46 56 E",
+          "depth_m": {
+            "from": 316,
+            "to": 321
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 258,
+            "distance_km": {
+              "from": 57,
+              "to": 62
+            }
+          },
+          "from_home": {
+            "distance_km": 79.9,
+            "distance_nmi": 43.2,
+            "bearing_deg": 221.1,
+            "compass": "SW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-57",
+          "gpx_name": "KL57",
+          "landing_centre": "AlleppeyBeach",
+          "lat": 9.261389,
+          "lon": 75.993611,
+          "lat_dms": "9 15 41 N",
+          "lon_dms": "75 59 37 E",
+          "depth_m": {
+            "from": 63,
+            "to": 68
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 235,
+            "distance_km": {
+              "from": 41,
+              "to": 46
+            }
+          },
+          "from_home": {
+            "distance_km": 80.3,
+            "distance_nmi": 43.3,
+            "bearing_deg": 201.5,
+            "compass": "SSW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-54",
+          "gpx_name": "KL54",
+          "landing_centre": "Kalarkod",
+          "lat": 9.354167,
+          "lon": 75.801944,
+          "lat_dms": "9 21 15 N",
+          "lon_dms": "75 48 7 E",
+          "depth_m": {
+            "from": 270,
+            "to": 275
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 259,
+            "distance_km": {
+              "from": 56,
+              "to": 61
+            }
+          },
+          "from_home": {
+            "distance_km": 81.8,
+            "distance_nmi": 44.2,
+            "bearing_deg": 218.0,
+            "compass": "SW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-59",
+          "gpx_name": "KL59",
+          "landing_centre": "Thottappally",
+          "lat": 9.247222,
+          "lon": 75.952778,
+          "lat_dms": "9 14 50 N",
+          "lon_dms": "75 57 10 E",
+          "depth_m": {
+            "from": 72,
+            "to": 77
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 45,
+              "to": 50
+            }
+          },
+          "from_home": {
+            "distance_km": 83.5,
+            "distance_nmi": 45.1,
+            "bearing_deg": 203.9,
+            "compass": "SSW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-55",
+          "gpx_name": "KL55",
+          "landing_centre": "Punnappra",
+          "lat": 9.311667,
+          "lon": 75.808889,
+          "lat_dms": "9 18 42 N",
+          "lon_dms": "75 48 32 E",
+          "depth_m": {
+            "from": 305,
+            "to": 310
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 56,
+              "to": 61
+            }
+          },
+          "from_home": {
+            "distance_km": 85.1,
+            "distance_nmi": 46.0,
+            "bearing_deg": 215.7,
+            "compass": "SW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-60",
+          "gpx_name": "KL60",
+          "landing_centre": "Purakkad",
+          "lat": 9.245278,
+          "lon": 75.91,
+          "lat_dms": "9 14 43 N",
+          "lon_dms": "75 54 36 E",
+          "depth_m": {
+            "from": 106,
+            "to": 111
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 48,
+              "to": 53
+            }
+          },
+          "from_home": {
+            "distance_km": 85.7,
+            "distance_nmi": 46.3,
+            "bearing_deg": 206.8,
+            "compass": "SSW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-58",
+          "gpx_name": "KL58",
+          "landing_centre": "Ambalapuzha",
+          "lat": 9.254722,
+          "lon": 75.868056,
+          "lat_dms": "9 15 17 N",
+          "lon_dms": "75 52 5 E",
+          "depth_m": {
+            "from": 191,
+            "to": 196
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 52,
+              "to": 57
+            }
+          },
+          "from_home": {
+            "distance_km": 86.9,
+            "distance_nmi": 46.9,
+            "bearing_deg": 209.8,
+            "compass": "SSW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-56",
+          "gpx_name": "KL56",
+          "landing_centre": "Valanjavazhy",
+          "lat": 9.276389,
+          "lon": 75.830833,
+          "lat_dms": "9 16 35 N",
+          "lon_dms": "75 49 51 E",
+          "depth_m": {
+            "from": 303,
+            "to": 308
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 257,
+            "distance_km": {
+              "from": 55,
+              "to": 60
+            }
+          },
+          "from_home": {
+            "distance_km": 87.0,
+            "distance_nmi": 47.0,
+            "bearing_deg": 212.9,
+            "compass": "SSW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-50",
+          "gpx_name": "KL50",
+          "landing_centre": "Ernakulam",
+          "lat": 9.752222,
+          "lon": 75.295833,
+          "lat_dms": "9 45 8 N",
+          "lon_dms": "75 17 45 E",
+          "depth_m": {
+            "from": 2152,
+            "to": 2157
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 101,
+              "to": 106
+            }
+          },
+          "from_home": {
+            "distance_km": 107.8,
+            "distance_nmi": 58.2,
+            "bearing_deg": 259.2,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-49",
+          "gpx_name": "KL49",
+          "landing_centre": "Vadakkal",
+          "lat": 9.801667,
+          "lon": 75.276944,
+          "lat_dms": "9 48 6 N",
+          "lon_dms": "75 16 37 E",
+          "depth_m": {
+            "from": 2055,
+            "to": 2060
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 253,
+            "distance_km": {
+              "from": 102,
+              "to": 107
+            }
+          },
+          "from_home": {
+            "distance_km": 109.0,
+            "distance_nmi": 58.8,
+            "bearing_deg": 262.2,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-48",
+          "gpx_name": "KL48",
+          "landing_centre": "Edavanakad",
+          "lat": 9.840833,
+          "lon": 75.241111,
+          "lat_dms": "9 50 27 N",
+          "lon_dms": "75 14 28 E",
+          "depth_m": {
+            "from": 2078,
+            "to": 2083
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 104,
+              "to": 109
+            }
+          },
+          "from_home": {
+            "distance_km": 112.4,
+            "distance_nmi": 60.7,
+            "bearing_deg": 264.7,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-47",
+          "gpx_name": "KL47",
+          "landing_centre": "MunambamFH",
+          "lat": 9.865833,
+          "lon": 75.194167,
+          "lat_dms": "9 51 57 N",
+          "lon_dms": "75 11 39 E",
+          "depth_m": {
+            "from": 2165,
+            "to": 2170
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 109,
+              "to": 114
+            }
+          },
+          "from_home": {
+            "distance_km": 117.3,
+            "distance_nmi": 63.3,
+            "bearing_deg": 266.2,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-46",
+          "gpx_name": "KL46",
+          "landing_centre": "Kodungallur",
+          "lat": 9.881667,
+          "lon": 75.143611,
+          "lat_dms": "9 52 54 N",
+          "lon_dms": "75 8 37 E",
+          "depth_m": {
+            "from": 2248,
+            "to": 2253
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 113,
+              "to": 118
+            }
+          },
+          "from_home": {
+            "distance_km": 122.7,
+            "distance_nmi": 66.3,
+            "bearing_deg": 267.2,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-45",
+          "gpx_name": "KL45",
+          "landing_centre": "Eriyad(Chelarappa)",
+          "lat": 9.8875,
+          "lon": 75.090556,
+          "lat_dms": "9 53 15 N",
+          "lon_dms": "75 5 26 E",
+          "depth_m": {
+            "from": 2265,
+            "to": 2270
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 118,
+              "to": 123
+            }
+          },
+          "from_home": {
+            "distance_km": 128.5,
+            "distance_nmi": 69.4,
+            "bearing_deg": 267.7,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-44",
+          "gpx_name": "KL44",
+          "landing_centre": "Kara",
+          "lat": 9.9,
+          "lon": 75.038889,
+          "lat_dms": "9 54 0 N",
+          "lon_dms": "75 2 20 E",
+          "depth_m": {
+            "from": 2249,
+            "to": 2254
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 253,
+            "distance_km": {
+              "from": 123,
+              "to": 128
+            }
+          },
+          "from_home": {
+            "distance_km": 134.1,
+            "distance_nmi": 72.4,
+            "bearing_deg": 268.4,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-43",
+          "gpx_name": "KL43",
+          "landing_centre": "Pullut",
+          "lat": 9.928333,
+          "lon": 74.993889,
+          "lat_dms": "9 55 42 N",
+          "lon_dms": "74 59 38 E",
+          "depth_m": {
+            "from": 2262,
+            "to": 2267
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 127,
+              "to": 132
+            }
+          },
+          "from_home": {
+            "distance_km": 139.0,
+            "distance_nmi": 75.0,
+            "bearing_deg": 269.7,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-42",
+          "gpx_name": "KL42",
+          "landing_centre": "Vadanappally",
+          "lat": 9.9675,
+          "lon": 74.958333,
+          "lat_dms": "9 58 3 N",
+          "lon_dms": "74 57 30 E",
+          "depth_m": {
+            "from": 2222,
+            "to": 2227
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 245,
+            "distance_km": {
+              "from": 129,
+              "to": 134
+            }
+          },
+          "from_home": {
+            "distance_km": 142.9,
+            "distance_nmi": 77.2,
+            "bearing_deg": 271.5,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-41",
+          "gpx_name": "KL41",
+          "landing_centre": "Chavakkad",
+          "lat": 10.017222,
+          "lon": 74.940278,
+          "lat_dms": "10 1 2 N",
+          "lon_dms": "74 56 25 E",
+          "depth_m": {
+            "from": 2216,
+            "to": 2221
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 243,
+            "distance_km": {
+              "from": 128,
+              "to": 133
+            }
+          },
+          "from_home": {
+            "distance_km": 145.1,
+            "distance_nmi": 78.3,
+            "bearing_deg": 273.6,
+            "compass": "W",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-61",
+          "gpx_name": "KL61",
+          "landing_centre": "Thankassery F.H.",
+          "lat": 8.528611,
+          "lon": 75.990278,
+          "lat_dms": "8 31 43 N",
+          "lon_dms": "75 59 25 E",
+          "depth_m": {
+            "from": 1027,
+            "to": 1032
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 237,
+            "distance_km": {
+              "from": 71,
+              "to": 76
+            }
+          },
+          "from_home": {
+            "distance_km": 158.6,
+            "distance_nmi": 85.6,
+            "bearing_deg": 190.8,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-62",
+          "gpx_name": "KL62",
+          "landing_centre": "QuilonPort",
+          "lat": 8.521389,
+          "lon": 76.030556,
+          "lat_dms": "8 31 17 N",
+          "lon_dms": "76 1 50 E",
+          "depth_m": {
+            "from": 979,
+            "to": 984
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 236,
+            "distance_km": {
+              "from": 68,
+              "to": 73
+            }
+          },
+          "from_home": {
+            "distance_km": 158.6,
+            "distance_nmi": 85.6,
+            "bearing_deg": 189.2,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-63",
+          "gpx_name": "KL63",
+          "landing_centre": "Quilon",
+          "lat": 8.504444,
+          "lon": 76.066944,
+          "lat_dms": "8 30 16 N",
+          "lon_dms": "76 4 1 E",
+          "depth_m": {
+            "from": 930,
+            "to": 935
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 233,
+            "distance_km": {
+              "from": 66,
+              "to": 71
+            }
+          },
+          "from_home": {
+            "distance_km": 159.9,
+            "distance_nmi": 86.3,
+            "bearing_deg": 187.7,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-64",
+          "gpx_name": "KL64",
+          "landing_centre": "Wadi",
+          "lat": 8.474167,
+          "lon": 76.095,
+          "lat_dms": "8 28 27 N",
+          "lon_dms": "76 5 42 E",
+          "depth_m": {
+            "from": 938,
+            "to": 943
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 229,
+            "distance_km": {
+              "from": 66,
+              "to": 71
+            }
+          },
+          "from_home": {
+            "distance_km": 162.8,
+            "distance_nmi": 87.9,
+            "bearing_deg": 186.4,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-65",
+          "gpx_name": "KL65",
+          "landing_centre": "Moothakara",
+          "lat": 8.462778,
+          "lon": 76.133889,
+          "lat_dms": "8 27 46 N",
+          "lon_dms": "76 8 2 E",
+          "depth_m": {
+            "from": 905,
+            "to": 910
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 226,
+            "distance_km": {
+              "from": 64,
+              "to": 69
+            }
+          },
+          "from_home": {
+            "distance_km": 163.7,
+            "distance_nmi": 88.4,
+            "bearing_deg": 184.9,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-66",
+          "gpx_name": "KL66",
+          "landing_centre": "Pallithottam",
+          "lat": 8.435833,
+          "lon": 76.165,
+          "lat_dms": "8 26 9 N",
+          "lon_dms": "76 9 54 E",
+          "depth_m": {
+            "from": 888,
+            "to": 893
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 224,
+            "distance_km": {
+              "from": 64,
+              "to": 69
+            }
+          },
+          "from_home": {
+            "distance_km": 166.4,
+            "distance_nmi": 89.8,
+            "bearing_deg": 183.6,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-68",
+          "gpx_name": "KL68",
+          "landing_centre": "Edaval",
+          "lat": 8.401389,
+          "lon": 76.186667,
+          "lat_dms": "8 24 5 N",
+          "lon_dms": "76 11 12 E",
+          "depth_m": {
+            "from": 895,
+            "to": 900
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 236,
+            "distance_km": {
+              "from": 65,
+              "to": 70
+            }
+          },
+          "from_home": {
+            "distance_km": 170.0,
+            "distance_nmi": 91.8,
+            "bearing_deg": 182.8,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-70",
+          "gpx_name": "KL70",
+          "landing_centre": "Vettoor",
+          "lat": 8.366944,
+          "lon": 76.208333,
+          "lat_dms": "8 22 1 N",
+          "lon_dms": "76 12 30 E",
+          "depth_m": {
+            "from": 932,
+            "to": 937
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 235,
+            "distance_km": {
+              "from": 65,
+              "to": 70
+            }
+          },
+          "from_home": {
+            "distance_km": 173.7,
+            "distance_nmi": 93.8,
+            "bearing_deg": 181.9,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-72",
+          "gpx_name": "KL72",
+          "landing_centre": "Chilakkoor",
+          "lat": 8.340278,
+          "lon": 76.239722,
+          "lat_dms": "8 20 25 N",
+          "lon_dms": "76 14 23 E",
+          "depth_m": {
+            "from": 958,
+            "to": 963
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 231,
+            "distance_km": {
+              "from": 64,
+              "to": 69
+            }
+          },
+          "from_home": {
+            "distance_km": 176.6,
+            "distance_nmi": 95.4,
+            "bearing_deg": 180.8,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-67",
+          "gpx_name": "KL67",
+          "landing_centre": "Vell",
+          "lat": 8.422222,
+          "lon": 76.8,
+          "lat_dms": "8 25 20 N",
+          "lon_dms": "76 48 0 E",
+          "depth_m": {
+            "from": 39,
+            "to": 44
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 230,
+            "distance_km": {
+              "from": 11,
+              "to": 16
+            }
+          },
+          "from_home": {
+            "distance_km": 177.7,
+            "distance_nmi": 96.0,
+            "bearing_deg": 160.5,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-74",
+          "gpx_name": "KL74",
+          "landing_centre": "Mampally",
+          "lat": 8.322778,
+          "lon": 76.276944,
+          "lat_dms": "8 19 22 N",
+          "lon_dms": "76 16 37 E",
+          "depth_m": {
+            "from": 934,
+            "to": 939
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 233,
+            "distance_km": {
+              "from": 62,
+              "to": 67
+            }
+          },
+          "from_home": {
+            "distance_km": 178.5,
+            "distance_nmi": 96.4,
+            "bearing_deg": 179.4,
+            "compass": "S",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-69",
+          "gpx_name": "KL69",
+          "landing_centre": "Kannanthura",
+          "lat": 8.390556,
+          "lon": 76.797778,
+          "lat_dms": "8 23 26 N",
+          "lon_dms": "76 47 52 E",
+          "depth_m": {
+            "from": 52,
+            "to": 57
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 228,
+            "distance_km": {
+              "from": 14,
+              "to": 19
+            }
+          },
+          "from_home": {
+            "distance_km": 180.9,
+            "distance_nmi": 97.7,
+            "bearing_deg": 160.9,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-71",
+          "gpx_name": "KL71",
+          "landing_centre": "Valiathura/ValiathuraPier",
+          "lat": 8.359167,
+          "lon": 76.800833,
+          "lat_dms": "8 21 33 N",
+          "lon_dms": "76 48 3 E",
+          "depth_m": {
+            "from": 54,
+            "to": 59
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 230,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 184.3,
+            "distance_nmi": 99.5,
+            "bearing_deg": 161.2,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-73",
+          "gpx_name": "KL73",
+          "landing_centre": "Poonthura",
+          "lat": 8.328889,
+          "lon": 76.809444,
+          "lat_dms": "8 19 44 N",
+          "lon_dms": "76 48 34 E",
+          "depth_m": {
+            "from": 57,
+            "to": 62
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 230,
+            "distance_km": {
+              "from": 17,
+              "to": 22
+            }
+          },
+          "from_home": {
+            "distance_km": 187.8,
+            "distance_nmi": 101.4,
+            "bearing_deg": 161.2,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-75",
+          "gpx_name": "KL75",
+          "landing_centre": "Kovalad",
+          "lat": 8.300833,
+          "lon": 76.823889,
+          "lat_dms": "8 18 3 N",
+          "lon_dms": "76 49 26 E",
+          "depth_m": {
+            "from": 55,
+            "to": 60
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 235,
+            "distance_km": {
+              "from": 18,
+              "to": 23
+            }
+          },
+          "from_home": {
+            "distance_km": 191.2,
+            "distance_nmi": 103.3,
+            "bearing_deg": 161.1,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-76",
+          "gpx_name": "KL76",
+          "landing_centre": "PanathuraSouth",
+          "lat": 8.276111,
+          "lon": 76.843611,
+          "lat_dms": "8 16 34 N",
+          "lon_dms": "76 50 37 E",
+          "depth_m": {
+            "from": 52,
+            "to": 57
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 220,
+            "distance_km": {
+              "from": 18,
+              "to": 23
+            }
+          },
+          "from_home": {
+            "distance_km": 194.5,
+            "distance_nmi": 105.0,
+            "bearing_deg": 160.7,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-77",
+          "gpx_name": "KL77",
+          "landing_centre": "Tiruvallam",
+          "lat": 8.256111,
+          "lon": 76.868056,
+          "lat_dms": "8 15 22 N",
+          "lon_dms": "76 52 5 E",
+          "depth_m": {
+            "from": 52,
+            "to": 57
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 205,
+            "distance_km": {
+              "from": 19,
+              "to": 24
+            }
+          },
+          "from_home": {
+            "distance_km": 197.5,
+            "distance_nmi": 106.7,
+            "bearing_deg": 160.2,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-78",
+          "gpx_name": "KL78",
+          "landing_centre": "Bheemapally",
+          "lat": 8.229444,
+          "lon": 76.883889,
+          "lat_dms": "8 13 46 N",
+          "lon_dms": "76 53 2 E",
+          "depth_m": {
+            "from": 53,
+            "to": 58
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 194,
+            "distance_km": {
+              "from": 23,
+              "to": 28
+            }
+          },
+          "from_home": {
+            "distance_km": 200.9,
+            "distance_nmi": 108.5,
+            "bearing_deg": 160.0,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-40",
+          "gpx_name": "KL40",
+          "landing_centre": "Calicut",
+          "lat": 10.802778,
+          "lon": 74.629167,
+          "lat_dms": "10 48 10 N",
+          "lon_dms": "74 37 45 E",
+          "depth_m": {
+            "from": 1882,
+            "to": 1887
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 248,
+            "distance_km": {
+              "from": 131,
+              "to": 136
+            }
+          },
+          "from_home": {
+            "distance_km": 202.7,
+            "distance_nmi": 109.5,
+            "bearing_deg": 298.3,
+            "compass": "WNW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-79",
+          "gpx_name": "KL79",
+          "landing_centre": "Cheriathura",
+          "lat": 8.199167,
+          "lon": 76.893333,
+          "lat_dms": "8 11 57 N",
+          "lon_dms": "76 53 36 E",
+          "depth_m": {
+            "from": 57,
+            "to": 62
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 188,
+            "distance_km": {
+              "from": 26,
+              "to": 31
+            }
+          },
+          "from_home": {
+            "distance_km": 204.4,
+            "distance_nmi": 110.4,
+            "bearing_deg": 160.1,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-39",
+          "gpx_name": "KL39",
+          "landing_centre": "Quilandy/Koloth(Defunct)",
+          "lat": 10.841389,
+          "lon": 74.619167,
+          "lat_dms": "10 50 29 N",
+          "lon_dms": "74 37 9 E",
+          "depth_m": {
+            "from": 1873,
+            "to": 1878
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 239,
+            "distance_km": {
+              "from": 129,
+              "to": 134
+            }
+          },
+          "from_home": {
+            "distance_km": 205.7,
+            "distance_nmi": 111.1,
+            "bearing_deg": 299.2,
+            "compass": "WNW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-80",
+          "gpx_name": "KL80",
+          "landing_centre": "Trivandrum",
+          "lat": 8.173333,
+          "lon": 76.911111,
+          "lat_dms": "8 10 24 N",
+          "lon_dms": "76 54 40 E",
+          "depth_m": {
+            "from": 57,
+            "to": 62
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 181,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 207.7,
+            "distance_nmi": 112.2,
+            "bearing_deg": 159.8,
+            "compass": "SSE",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-38",
+          "gpx_name": "KL38",
+          "landing_centre": "Badagara",
+          "lat": 10.874167,
+          "lon": 74.596667,
+          "lat_dms": "10 52 27 N",
+          "lon_dms": "74 35 48 E",
+          "depth_m": {
+            "from": 1851,
+            "to": 1856
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 234,
+            "distance_km": {
+              "from": 130,
+              "to": 135
+            }
+          },
+          "from_home": {
+            "distance_km": 209.7,
+            "distance_nmi": 113.2,
+            "bearing_deg": 299.8,
+            "compass": "WNW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-37",
+          "gpx_name": "KL37",
+          "landing_centre": "Kadalur Pt",
+          "lat": 10.899444,
+          "lon": 74.565833,
+          "lat_dms": "10 53 58 N",
+          "lon_dms": "74 33 57 E",
+          "depth_m": {
+            "from": 1805,
+            "to": 1810
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 242,
+            "distance_km": {
+              "from": 129,
+              "to": 134
+            }
+          },
+          "from_home": {
+            "distance_km": 214.0,
+            "distance_nmi": 115.5,
+            "bearing_deg": 300.0,
+            "compass": "WNW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-36",
+          "gpx_name": "KL36",
+          "landing_centre": "Kizhur",
+          "lat": 10.927222,
+          "lon": 74.537222,
+          "lat_dms": "10 55 38 N",
+          "lon_dms": "74 32 14 E",
+          "depth_m": {
+            "from": 1735,
+            "to": 1740
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 241,
+            "distance_km": {
+              "from": 130,
+              "to": 135
+            }
+          },
+          "from_home": {
+            "distance_km": 218.2,
+            "distance_nmi": 117.8,
+            "bearing_deg": 300.3,
+            "compass": "WNW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-35",
+          "gpx_name": "KL35",
+          "landing_centre": "Tikkoti",
+          "lat": 10.960556,
+          "lon": 74.514722,
+          "lat_dms": "10 57 38 N",
+          "lon_dms": "74 30 53 E",
+          "depth_m": {
+            "from": 1715,
+            "to": 1720
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 244,
+            "distance_km": {
+              "from": 130,
+              "to": 135
+            }
+          },
+          "from_home": {
+            "distance_km": 222.2,
+            "distance_nmi": 120.0,
+            "bearing_deg": 300.8,
+            "compass": "WNW",
+            "reachable": true
+          }
+        },
+        {
+          "id": "SEC005-34",
+          "gpx_name": "KL34",
+          "landing_centre": "Thikkodi(Kodikkal)",
+          "lat": 10.995833,
+          "lon": 74.496111,
+          "lat_dms": "10 59 45 N",
+          "lon_dms": "74 29 46 E",
+          "depth_m": {
+            "from": 1706,
+            "to": 1711
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 247,
+            "distance_km": {
+              "from": 130,
+              "to": 135
+            }
+          },
+          "from_home": {
+            "distance_km": 225.9,
+            "distance_nmi": 122.0,
+            "bearing_deg": 301.4,
+            "compass": "WNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-33",
+          "gpx_name": "KL33",
+          "landing_centre": "Moodady",
+          "lat": 11.033333,
+          "lon": 74.481944,
+          "lat_dms": "11 2 0 N",
+          "lon_dms": "74 28 55 E",
+          "depth_m": {
+            "from": 1590,
+            "to": 1595
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 248,
+            "distance_km": {
+              "from": 130,
+              "to": 135
+            }
+          },
+          "from_home": {
+            "distance_km": 229.4,
+            "distance_nmi": 123.9,
+            "bearing_deg": 302.1,
+            "compass": "WNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-23",
+          "gpx_name": "KL23",
+          "landing_centre": "Kannur",
+          "lat": 11.360278,
+          "lon": 74.719444,
+          "lat_dms": "11 21 37 N",
+          "lon_dms": "74 43 10 E",
+          "depth_m": {
+            "from": 918,
+            "to": 923
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 231,
+            "distance_km": {
+              "from": 86,
+              "to": 91
+            }
+          },
+          "from_home": {
+            "distance_km": 230.7,
+            "distance_nmi": 124.6,
+            "bearing_deg": 313.2,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-24",
+          "gpx_name": "KL24",
+          "landing_centre": "Ettikulam",
+          "lat": 11.331667,
+          "lon": 74.693333,
+          "lat_dms": "11 19 54 N",
+          "lon_dms": "74 41 36 E",
+          "depth_m": {
+            "from": 1119,
+            "to": 1124
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 217,
+            "distance_km": {
+              "from": 90,
+              "to": 95
+            }
+          },
+          "from_home": {
+            "distance_km": 230.7,
+            "distance_nmi": 124.6,
+            "bearing_deg": 312.1,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-22",
+          "gpx_name": "KL22",
+          "landing_centre": "AzheecodeSouth",
+          "lat": 11.393056,
+          "lon": 74.740556,
+          "lat_dms": "11 23 35 N",
+          "lon_dms": "74 44 26 E",
+          "depth_m": {
+            "from": 761,
+            "to": 766
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 228,
+            "distance_km": {
+              "from": 82,
+              "to": 87
+            }
+          },
+          "from_home": {
+            "distance_km": 231.5,
+            "distance_nmi": 125.0,
+            "bearing_deg": 314.2,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-25",
+          "gpx_name": "KL25",
+          "landing_centre": "Azheecode",
+          "lat": 11.312222,
+          "lon": 74.660278,
+          "lat_dms": "11 18 44 N",
+          "lon_dms": "74 39 37 E",
+          "depth_m": {
+            "from": 1317,
+            "to": 1322
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 226,
+            "distance_km": {
+              "from": 95,
+              "to": 100
+            }
+          },
+          "from_home": {
+            "distance_km": 232.0,
+            "distance_nmi": 125.3,
+            "bearing_deg": 311.1,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-32",
+          "gpx_name": "KL32",
+          "landing_centre": "Muzhuppilangad",
+          "lat": 11.072222,
+          "lon": 74.472222,
+          "lat_dms": "11 4 20 N",
+          "lon_dms": "74 28 20 E",
+          "depth_m": {
+            "from": 1441,
+            "to": 1446
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 233,
+            "distance_km": {
+              "from": 129,
+              "to": 134
+            }
+          },
+          "from_home": {
+            "distance_km": 232.6,
+            "distance_nmi": 125.6,
+            "bearing_deg": 302.8,
+            "compass": "WNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-21",
+          "gpx_name": "KL21",
+          "landing_centre": "Kotte Kunnu",
+          "lat": 11.428333,
+          "lon": 74.756111,
+          "lat_dms": "11 25 42 N",
+          "lon_dms": "74 45 22 E",
+          "depth_m": {
+            "from": 433,
+            "to": 438
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 217,
+            "distance_km": {
+              "from": 77,
+              "to": 82
+            }
+          },
+          "from_home": {
+            "distance_km": 233.1,
+            "distance_nmi": 125.8,
+            "bearing_deg": 315.2,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-26",
+          "gpx_name": "KL26",
+          "landing_centre": "Kunnariyam",
+          "lat": 11.303889,
+          "lon": 74.622222,
+          "lat_dms": "11 18 14 N",
+          "lon_dms": "74 37 20 E",
+          "depth_m": {
+            "from": 1456,
+            "to": 1461
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 217,
+            "distance_km": {
+              "from": 98,
+              "to": 103
+            }
+          },
+          "from_home": {
+            "distance_km": 234.6,
+            "distance_nmi": 126.6,
+            "bearing_deg": 310.3,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-31",
+          "gpx_name": "KL31",
+          "landing_centre": "Edakkad",
+          "lat": 11.111944,
+          "lon": 74.467222,
+          "lat_dms": "11 6 43 N",
+          "lon_dms": "74 28 2 E",
+          "depth_m": {
+            "from": 1232,
+            "to": 1237
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 234,
+            "distance_km": {
+              "from": 127,
+              "to": 132
+            }
+          },
+          "from_home": {
+            "distance_km": 235.5,
+            "distance_nmi": 127.1,
+            "bearing_deg": 303.7,
+            "compass": "WNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-27",
+          "gpx_name": "KL27",
+          "landing_centre": "Azhikal",
+          "lat": 11.2975,
+          "lon": 74.584167,
+          "lat_dms": "11 17 51 N",
+          "lon_dms": "74 35 3 E",
+          "depth_m": {
+            "from": 1523,
+            "to": 1528
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 227,
+            "distance_km": {
+              "from": 102,
+              "to": 107
+            }
+          },
+          "from_home": {
+            "distance_km": 237.3,
+            "distance_nmi": 128.1,
+            "bearing_deg": 309.5,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-28",
+          "gpx_name": "KL28",
+          "landing_centre": "AyikkaraFH",
+          "lat": 11.285278,
+          "lon": 74.5475,
+          "lat_dms": "11 17 7 N",
+          "lon_dms": "74 32 51 E",
+          "depth_m": {
+            "from": 1538,
+            "to": 1543
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 235,
+            "distance_km": {
+              "from": 107,
+              "to": 112
+            }
+          },
+          "from_home": {
+            "distance_km": 239.6,
+            "distance_nmi": 129.4,
+            "bearing_deg": 308.7,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-29",
+          "gpx_name": "KL29",
+          "landing_centre": "Kavvayi",
+          "lat": 11.265278,
+          "lon": 74.514167,
+          "lat_dms": "11 15 55 N",
+          "lon_dms": "74 30 51 E",
+          "depth_m": {
+            "from": 1187,
+            "to": 1192
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 218,
+            "distance_km": {
+              "from": 111,
+              "to": 116
+            }
+          },
+          "from_home": {
+            "distance_km": 241.1,
+            "distance_nmi": 130.2,
+            "bearing_deg": 307.7,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-30",
+          "gpx_name": "KL30",
+          "landing_centre": "Koloth",
+          "lat": 11.238333,
+          "lon": 74.486389,
+          "lat_dms": "11 14 18 N",
+          "lon_dms": "74 29 11 E",
+          "depth_m": {
+            "from": 592,
+            "to": 597
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 228,
+            "distance_km": {
+              "from": 116,
+              "to": 121
+            }
+          },
+          "from_home": {
+            "distance_km": 241.7,
+            "distance_nmi": 130.5,
+            "bearing_deg": 306.7,
+            "compass": "NW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-81",
+          "gpx_name": "KL81",
+          "landing_centre": "Poovar",
+          "lat": 7.7125,
+          "lon": 77.043056,
+          "lat_dms": "7 42 45 N",
+          "lon_dms": "77 2 35 E",
+          "depth_m": {
+            "from": 90,
+            "to": 95
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 182,
+            "distance_km": {
+              "from": 64,
+              "to": 69
+            }
+          },
+          "from_home": {
+            "distance_km": 260.6,
+            "distance_nmi": 140.7,
+            "bearing_deg": 160.7,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-20",
+          "gpx_name": "KL20",
+          "landing_centre": "Pallikere",
+          "lat": 11.994444,
+          "lon": 75.087778,
+          "lat_dms": "11 59 40 N",
+          "lon_dms": "75 5 16 E",
+          "depth_m": {
+            "from": 25,
+            "to": 30
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 173,
+            "distance_km": {
+              "from": 41,
+              "to": 46
+            }
+          },
+          "from_home": {
+            "distance_km": 261.2,
+            "distance_nmi": 141.0,
+            "bearing_deg": 330.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-82",
+          "gpx_name": "KL82",
+          "landing_centre": "Kochuthura",
+          "lat": 7.687778,
+          "lon": 77.023611,
+          "lat_dms": "7 41 16 N",
+          "lon_dms": "77 1 25 E",
+          "depth_m": {
+            "from": 95,
+            "to": 100
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 182,
+            "distance_km": {
+              "from": 68,
+              "to": 73
+            }
+          },
+          "from_home": {
+            "distance_km": 262.5,
+            "distance_nmi": 141.8,
+            "bearing_deg": 161.3,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-83",
+          "gpx_name": "KL83",
+          "landing_centre": "Puthiathura(Chinnamarthandanthura)",
+          "lat": 7.6675,
+          "lon": 76.999722,
+          "lat_dms": "7 40 3 N",
+          "lon_dms": "76 59 59 E",
+          "depth_m": {
+            "from": 79,
+            "to": 84
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 184,
+            "distance_km": {
+              "from": 70,
+              "to": 75
+            }
+          },
+          "from_home": {
+            "distance_km": 263.8,
+            "distance_nmi": 142.5,
+            "bearing_deg": 162.0,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-19",
+          "gpx_name": "KL19",
+          "landing_centre": "Valapattanam",
+          "lat": 12.027778,
+          "lon": 75.085278,
+          "lat_dms": "12 1 40 N",
+          "lon_dms": "75 5 7 E",
+          "depth_m": {
+            "from": 22,
+            "to": 27
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 290,
+            "distance_km": {
+              "from": 29,
+              "to": 34
+            }
+          },
+          "from_home": {
+            "distance_km": 264.6,
+            "distance_nmi": 142.9,
+            "bearing_deg": 331.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-84",
+          "gpx_name": "KL84",
+          "landing_centre": "Karichal",
+          "lat": 7.647778,
+          "lon": 76.975278,
+          "lat_dms": "7 38 52 N",
+          "lon_dms": "76 58 31 E",
+          "depth_m": {
+            "from": 87,
+            "to": 92
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 185,
+            "distance_km": {
+              "from": 74,
+              "to": 79
+            }
+          },
+          "from_home": {
+            "distance_km": 265.1,
+            "distance_nmi": 143.1,
+            "bearing_deg": 162.7,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-85",
+          "gpx_name": "KL85",
+          "landing_centre": "Puthiathura(Kochupally)",
+          "lat": 7.621944,
+          "lon": 76.957222,
+          "lat_dms": "7 37 19 N",
+          "lon_dms": "76 57 26 E",
+          "depth_m": {
+            "from": 85,
+            "to": 90
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 186,
+            "distance_km": {
+              "from": 77,
+              "to": 82
+            }
+          },
+          "from_home": {
+            "distance_km": 267.3,
+            "distance_nmi": 144.3,
+            "bearing_deg": 163.3,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-18",
+          "gpx_name": "KL18",
+          "landing_centre": "Chittari",
+          "lat": 12.060556,
+          "lon": 75.077222,
+          "lat_dms": "12 3 38 N",
+          "lon_dms": "75 4 38 E",
+          "depth_m": {
+            "from": 19,
+            "to": 24
+          },
+          "incois": {
+            "direction": "SE",
+            "bearing_deg": 176,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 268.2,
+            "distance_nmi": 144.8,
+            "bearing_deg": 331.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-86",
+          "gpx_name": "KL86",
+          "landing_centre": "Adimalathura",
+          "lat": 7.592778,
+          "lon": 76.945833,
+          "lat_dms": "7 35 34 N",
+          "lon_dms": "76 56 45 E",
+          "depth_m": {
+            "from": 88,
+            "to": 93
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 186,
+            "distance_km": {
+              "from": 80,
+              "to": 85
+            }
+          },
+          "from_home": {
+            "distance_km": 270.0,
+            "distance_nmi": 145.8,
+            "bearing_deg": 163.7,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-17",
+          "gpx_name": "KL17",
+          "landing_centre": "Ajanoor-N-Bella",
+          "lat": 12.090833,
+          "lon": 75.063333,
+          "lat_dms": "12 5 27 N",
+          "lon_dms": "75 3 48 E",
+          "depth_m": {
+            "from": 21,
+            "to": 26
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 181,
+            "distance_km": {
+              "from": 24,
+              "to": 29
+            }
+          },
+          "from_home": {
+            "distance_km": 271.8,
+            "distance_nmi": 146.8,
+            "bearing_deg": 331.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-87",
+          "gpx_name": "KL87",
+          "landing_centre": "Mariyanadu",
+          "lat": 7.562222,
+          "lon": 76.938056,
+          "lat_dms": "7 33 44 N",
+          "lon_dms": "76 56 17 E",
+          "depth_m": {
+            "from": 101,
+            "to": 106
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 185,
+            "distance_km": {
+              "from": 85,
+              "to": 90
+            }
+          },
+          "from_home": {
+            "distance_km": 273.0,
+            "distance_nmi": 147.4,
+            "bearing_deg": 164.1,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-16",
+          "gpx_name": "KL16",
+          "landing_centre": "CheruvathurFH",
+          "lat": 12.118611,
+          "lon": 75.044167,
+          "lat_dms": "12 7 7 N",
+          "lon_dms": "75 2 39 E",
+          "depth_m": {
+            "from": 21,
+            "to": 26
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 222,
+            "distance_km": {
+              "from": 12,
+              "to": 17
+            }
+          },
+          "from_home": {
+            "distance_km": 275.5,
+            "distance_nmi": 148.8,
+            "bearing_deg": 331.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-88",
+          "gpx_name": "KL88",
+          "landing_centre": "VizhinjamNorth",
+          "lat": 7.530833,
+          "lon": 76.935556,
+          "lat_dms": "7 31 51 N",
+          "lon_dms": "76 56 8 E",
+          "depth_m": {
+            "from": 106,
+            "to": 111
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 183,
+            "distance_km": {
+              "from": 90,
+              "to": 95
+            }
+          },
+          "from_home": {
+            "distance_km": 276.3,
+            "distance_nmi": 149.2,
+            "bearing_deg": 164.4,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-15",
+          "gpx_name": "KL15",
+          "landing_centre": "Maniyat",
+          "lat": 12.145278,
+          "lon": 75.023611,
+          "lat_dms": "12 8 43 N",
+          "lon_dms": "75 1 25 E",
+          "depth_m": {
+            "from": 24,
+            "to": 29
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 10,
+              "to": 15
+            }
+          },
+          "from_home": {
+            "distance_km": 279.2,
+            "distance_nmi": 150.8,
+            "bearing_deg": 331.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-89",
+          "gpx_name": "KL89",
+          "landing_centre": "Vilinjam",
+          "lat": 7.5,
+          "lon": 76.931389,
+          "lat_dms": "7 30 0 N",
+          "lon_dms": "76 55 53 E",
+          "depth_m": {
+            "from": 111,
+            "to": 116
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 183,
+            "distance_km": {
+              "from": 94,
+              "to": 99
+            }
+          },
+          "from_home": {
+            "distance_km": 279.4,
+            "distance_nmi": 150.9,
+            "bearing_deg": 164.6,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-90",
+          "gpx_name": "KL90",
+          "landing_centre": "Vizhinjam&Kottapuram",
+          "lat": 7.470833,
+          "lon": 76.919444,
+          "lat_dms": "7 28 15 N",
+          "lon_dms": "76 55 10 E",
+          "depth_m": {
+            "from": 114,
+            "to": 119
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 183,
+            "distance_km": {
+              "from": 97,
+              "to": 102
+            }
+          },
+          "from_home": {
+            "distance_km": 282.2,
+            "distance_nmi": 152.4,
+            "bearing_deg": 165.1,
+            "compass": "SSE",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-14",
+          "gpx_name": "KL14",
+          "landing_centre": "BadagaraAzhithala",
+          "lat": 12.168889,
+          "lon": 74.999722,
+          "lat_dms": "12 10 8 N",
+          "lon_dms": "74 59 59 E",
+          "depth_m": {
+            "from": 25,
+            "to": 30
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 253,
+            "distance_km": {
+              "from": 11,
+              "to": 16
+            }
+          },
+          "from_home": {
+            "distance_km": 282.7,
+            "distance_nmi": 152.7,
+            "bearing_deg": 330.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-13",
+          "gpx_name": "KL13",
+          "landing_centre": "Thaikadappuram",
+          "lat": 12.192222,
+          "lon": 74.975556,
+          "lat_dms": "12 11 32 N",
+          "lon_dms": "74 58 32 E",
+          "depth_m": {
+            "from": 27,
+            "to": 32
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 13,
+              "to": 18
+            }
+          },
+          "from_home": {
+            "distance_km": 286.3,
+            "distance_nmi": 154.6,
+            "bearing_deg": 330.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-12",
+          "gpx_name": "KL12",
+          "landing_centre": "Nileswaram",
+          "lat": 12.220556,
+          "lon": 74.957778,
+          "lat_dms": "12 13 14 N",
+          "lon_dms": "74 57 28 E",
+          "depth_m": {
+            "from": 30,
+            "to": 35
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 14,
+              "to": 19
+            }
+          },
+          "from_home": {
+            "distance_km": 290.0,
+            "distance_nmi": 156.6,
+            "bearing_deg": 330.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-11",
+          "gpx_name": "KL11",
+          "landing_centre": "Hosdrug",
+          "lat": 12.252222,
+          "lon": 74.947222,
+          "lat_dms": "12 15 8 N",
+          "lon_dms": "74 56 50 E",
+          "depth_m": {
+            "from": 30,
+            "to": 35
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 245,
+            "distance_km": {
+              "from": 13,
+              "to": 18
+            }
+          },
+          "from_home": {
+            "distance_km": 293.6,
+            "distance_nmi": 158.5,
+            "bearing_deg": 330.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-10",
+          "gpx_name": "KL10",
+          "landing_centre": "ThalangarJetty",
+          "lat": 12.422222,
+          "lon": 74.875556,
+          "lat_dms": "12 25 20 N",
+          "lon_dms": "74 52 32 E",
+          "depth_m": {
+            "from": 24,
+            "to": 29
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 241,
+            "distance_km": {
+              "from": 12,
+              "to": 17
+            }
+          },
+          "from_home": {
+            "distance_km": 313.8,
+            "distance_nmi": 169.4,
+            "bearing_deg": 331.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-09",
+          "gpx_name": "KL09",
+          "landing_centre": "Kasaragod",
+          "lat": 12.453889,
+          "lon": 74.841944,
+          "lat_dms": "12 27 14 N",
+          "lon_dms": "74 50 31 E",
+          "depth_m": {
+            "from": 24,
+            "to": 29
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 249,
+            "distance_km": {
+              "from": 13,
+              "to": 18
+            }
+          },
+          "from_home": {
+            "distance_km": 318.6,
+            "distance_nmi": 172.0,
+            "bearing_deg": 331.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-08",
+          "gpx_name": "KL08",
+          "landing_centre": "Adakathbail",
+          "lat": 12.475833,
+          "lon": 74.801667,
+          "lat_dms": "12 28 33 N",
+          "lon_dms": "74 48 6 E",
+          "depth_m": {
+            "from": 38,
+            "to": 43
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 17,
+              "to": 22
+            }
+          },
+          "from_home": {
+            "distance_km": 322.9,
+            "distance_nmi": 174.4,
+            "bearing_deg": 330.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-07",
+          "gpx_name": "KL07",
+          "landing_centre": "Mogral",
+          "lat": 12.493056,
+          "lon": 74.758889,
+          "lat_dms": "12 29 35 N",
+          "lon_dms": "74 45 32 E",
+          "depth_m": {
+            "from": 37,
+            "to": 42
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 248,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 326.9,
+            "distance_nmi": 176.5,
+            "bearing_deg": 330.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-06",
+          "gpx_name": "KL06",
+          "landing_centre": "Kumbla",
+          "lat": 12.515556,
+          "lon": 74.718889,
+          "lat_dms": "12 30 56 N",
+          "lon_dms": "74 43 8 E",
+          "depth_m": {
+            "from": 39,
+            "to": 44
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 247,
+            "distance_km": {
+              "from": 23,
+              "to": 28
+            }
+          },
+          "from_home": {
+            "distance_km": 331.2,
+            "distance_nmi": 178.8,
+            "bearing_deg": 329.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-05",
+          "gpx_name": "KL05",
+          "landing_centre": "Koipadi",
+          "lat": 12.540833,
+          "lon": 74.680278,
+          "lat_dms": "12 32 27 N",
+          "lon_dms": "74 40 49 E",
+          "depth_m": {
+            "from": 48,
+            "to": 53
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 258,
+            "distance_km": {
+              "from": 26,
+              "to": 31
+            }
+          },
+          "from_home": {
+            "distance_km": 335.8,
+            "distance_nmi": 181.3,
+            "bearing_deg": 329.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-04",
+          "gpx_name": "KL04",
+          "landing_centre": "Arikkadi",
+          "lat": 12.570833,
+          "lon": 74.645278,
+          "lat_dms": "12 34 15 N",
+          "lon_dms": "74 38 43 E",
+          "depth_m": {
+            "from": 47,
+            "to": 52
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 261,
+            "distance_km": {
+              "from": 29,
+              "to": 34
+            }
+          },
+          "from_home": {
+            "distance_km": 340.6,
+            "distance_nmi": 183.9,
+            "bearing_deg": 329.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-03",
+          "gpx_name": "KL03",
+          "landing_centre": "Uppala",
+          "lat": 12.607778,
+          "lon": 74.617778,
+          "lat_dms": "12 36 28 N",
+          "lon_dms": "74 37 4 E",
+          "depth_m": {
+            "from": 41,
+            "to": 46
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 29,
+              "to": 34
+            }
+          },
+          "from_home": {
+            "distance_km": 345.6,
+            "distance_nmi": 186.6,
+            "bearing_deg": 328.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-02",
+          "gpx_name": "KL02",
+          "landing_centre": "Manjeshwara",
+          "lat": 12.649167,
+          "lon": 74.5975,
+          "lat_dms": "12 38 57 N",
+          "lon_dms": "74 35 51 E",
+          "depth_m": {
+            "from": 55,
+            "to": 60
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 258,
+            "distance_km": {
+              "from": 31,
+              "to": 36
+            }
+          },
+          "from_home": {
+            "distance_km": 350.7,
+            "distance_nmi": 189.4,
+            "bearing_deg": 329.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC005-01",
+          "gpx_name": "KL01",
+          "landing_centre": "Kunzhathur",
+          "lat": 12.693056,
+          "lon": 74.584167,
+          "lat_dms": "12 41 35 N",
+          "lon_dms": "74 35 3 E",
+          "depth_m": {
+            "from": 53,
+            "to": 58
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 355.6,
+            "distance_nmi": 192.0,
+            "bearing_deg": 329.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        }
+      ]
+    },
+    {
+      "sector_id": "SEC004",
+      "sector_name": "KARNATAKA",
+      "status": "HAS_ADVISORY",
+      "reason": null,
+      "incois_updated_at": "2026-12-16T14:47:49+05:30",
+      "valid_until": "2026-12-17",
+      "zone_count": 16,
+      "zones": [
+        {
+          "id": "SEC004-16",
+          "gpx_name": "KA16",
+          "landing_centre": "Hosabettu-Udaivar",
+          "lat": 13.017778,
+          "lon": 74.620556,
+          "lat_dms": "13 1 4 N",
+          "lon_dms": "74 37 14 E",
+          "depth_m": {
+            "from": 28,
+            "to": 33
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 263,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 384.9,
+            "distance_nmi": 207.8,
+            "bearing_deg": 332.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-15",
+          "gpx_name": "KA15",
+          "landing_centre": "Mulki",
+          "lat": 13.099722,
+          "lon": 74.619167,
+          "lat_dms": "13 5 59 N",
+          "lon_dms": "74 37 9 E",
+          "depth_m": {
+            "from": 26,
+            "to": 31
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 276,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 393.0,
+            "distance_nmi": 212.2,
+            "bearing_deg": 333.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-14",
+          "gpx_name": "KA14",
+          "landing_centre": "Kapu",
+          "lat": 13.175278,
+          "lon": 74.585833,
+          "lat_dms": "13 10 31 N",
+          "lon_dms": "74 35 9 E",
+          "depth_m": {
+            "from": 26,
+            "to": 31
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 253,
+            "distance_km": {
+              "from": 15,
+              "to": 20
+            }
+          },
+          "from_home": {
+            "distance_km": 402.1,
+            "distance_nmi": 217.1,
+            "bearing_deg": 333.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-13",
+          "gpx_name": "KA13",
+          "landing_centre": "Malpe",
+          "lat": 13.256667,
+          "lon": 74.573056,
+          "lat_dms": "13 15 24 N",
+          "lon_dms": "74 34 23 E",
+          "depth_m": {
+            "from": 23,
+            "to": 28
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 231,
+            "distance_km": {
+              "from": 13,
+              "to": 18
+            }
+          },
+          "from_home": {
+            "distance_km": 410.8,
+            "distance_nmi": 221.8,
+            "bearing_deg": 333.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-12",
+          "gpx_name": "KA12",
+          "landing_centre": "Coondapoor (gangoli)",
+          "lat": 13.644722,
+          "lon": 74.510278,
+          "lat_dms": "13 38 41 N",
+          "lon_dms": "74 30 37 E",
+          "depth_m": {
+            "from": 21,
+            "to": 26
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 280,
+            "distance_km": {
+              "from": 16,
+              "to": 21
+            }
+          },
+          "from_home": {
+            "distance_km": 452.3,
+            "distance_nmi": 244.2,
+            "bearing_deg": 335.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-11",
+          "gpx_name": "KA11",
+          "landing_centre": "Gangoli",
+          "lat": 13.708611,
+          "lon": 74.473889,
+          "lat_dms": "13 42 31 N",
+          "lon_dms": "74 28 26 E",
+          "depth_m": {
+            "from": 24,
+            "to": 29
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 286,
+            "distance_km": {
+              "from": 19,
+              "to": 24
+            }
+          },
+          "from_home": {
+            "distance_km": 460.4,
+            "distance_nmi": 248.6,
+            "bearing_deg": 335.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-10",
+          "gpx_name": "KA10",
+          "landing_centre": "Navunda",
+          "lat": 13.759444,
+          "lon": 74.418889,
+          "lat_dms": "13 45 34 N",
+          "lon_dms": "74 25 8 E",
+          "depth_m": {
+            "from": 29,
+            "to": 34
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 21,
+              "to": 26
+            }
+          },
+          "from_home": {
+            "distance_km": 468.0,
+            "distance_nmi": 252.7,
+            "bearing_deg": 334.8,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-09",
+          "gpx_name": "KA09",
+          "landing_centre": "Bhatkal",
+          "lat": 13.828056,
+          "lon": 74.390556,
+          "lat_dms": "13 49 41 N",
+          "lon_dms": "74 23 26 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 223,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 476.2,
+            "distance_nmi": 257.1,
+            "bearing_deg": 334.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-08",
+          "gpx_name": "KA08",
+          "landing_centre": "Karki",
+          "lat": 14.235278,
+          "lon": 74.243333,
+          "lat_dms": "14 14 7 N",
+          "lon_dms": "74 14 36 E",
+          "depth_m": {
+            "from": 33,
+            "to": 38
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 245,
+            "distance_km": {
+              "from": 18,
+              "to": 23
+            }
+          },
+          "from_home": {
+            "distance_km": 523.8,
+            "distance_nmi": 282.8,
+            "bearing_deg": 335.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-07",
+          "gpx_name": "KA07",
+          "landing_centre": "Kumta Pt",
+          "lat": 14.310278,
+          "lon": 74.207222,
+          "lat_dms": "14 18 37 N",
+          "lon_dms": "74 12 26 E",
+          "depth_m": {
+            "from": 33,
+            "to": 38
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 236,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 532.9,
+            "distance_nmi": 287.8,
+            "bearing_deg": 335.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-06",
+          "gpx_name": "KA06",
+          "landing_centre": "Tadri",
+          "lat": 14.39,
+          "lon": 74.182222,
+          "lat_dms": "14 23 24 N",
+          "lon_dms": "74 10 56 E",
+          "depth_m": {
+            "from": 31,
+            "to": 36
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 230,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 542.1,
+            "distance_nmi": 292.7,
+            "bearing_deg": 335.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-05",
+          "gpx_name": "KA05",
+          "landing_centre": "Gangavali",
+          "lat": 14.458889,
+          "lon": 74.135833,
+          "lat_dms": "14 27 32 N",
+          "lon_dms": "74 8 9 E",
+          "depth_m": {
+            "from": 34,
+            "to": 39
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 230,
+            "distance_km": {
+              "from": 21,
+              "to": 26
+            }
+          },
+          "from_home": {
+            "distance_km": 551.1,
+            "distance_nmi": 297.6,
+            "bearing_deg": 335.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-04",
+          "gpx_name": "KA04",
+          "landing_centre": "Belekeri",
+          "lat": 14.626667,
+          "lon": 73.898333,
+          "lat_dms": "14 37 36 N",
+          "lon_dms": "73 53 54 E",
+          "depth_m": {
+            "from": 48,
+            "to": 53
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 257,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 578.9,
+            "distance_nmi": 312.6,
+            "bearing_deg": 333.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-03",
+          "gpx_name": "KA03",
+          "landing_centre": "Sadasguvgarg",
+          "lat": 14.696667,
+          "lon": 73.903056,
+          "lat_dms": "14 41 48 N",
+          "lon_dms": "73 54 11 E",
+          "depth_m": {
+            "from": 42,
+            "to": 47
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 235,
+            "distance_km": {
+              "from": 27,
+              "to": 32
+            }
+          },
+          "from_home": {
+            "distance_km": 585.6,
+            "distance_nmi": 316.2,
+            "bearing_deg": 334.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-02",
+          "gpx_name": "KA02",
+          "landing_centre": "Majali",
+          "lat": 14.765556,
+          "lon": 73.888333,
+          "lat_dms": "14 45 56 N",
+          "lon_dms": "73 53 18 E",
+          "depth_m": {
+            "from": 37,
+            "to": 42
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 238,
+            "distance_km": {
+              "from": 25,
+              "to": 30
+            }
+          },
+          "from_home": {
+            "distance_km": 593.2,
+            "distance_nmi": 320.3,
+            "bearing_deg": 334.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC004-01",
+          "gpx_name": "KA01",
+          "landing_centre": "Karwar",
+          "lat": 14.821944,
+          "lon": 73.846111,
+          "lat_dms": "14 49 19 N",
+          "lon_dms": "73 50 46 E",
+          "depth_m": {
+            "from": 39,
+            "to": 44
+          },
+          "incois": {
+            "direction": "W",
+            "bearing_deg": 270,
+            "distance_km": {
+              "from": 21,
+              "to": 26
+            }
+          },
+          "from_home": {
+            "distance_km": 600.8,
+            "distance_nmi": 324.4,
+            "bearing_deg": 334.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        }
+      ]
+    },
+    {
+      "sector_id": "SEC003",
+      "sector_name": "GOA",
+      "status": "HAS_ADVISORY",
+      "reason": null,
+      "incois_updated_at": "2026-12-16T14:47:49+05:30",
+      "valid_until": "2026-12-17",
+      "zone_count": 7,
+      "zones": [
+        {
+          "id": "SEC003-07",
+          "gpx_name": "GA07",
+          "landing_centre": "Betul",
+          "lat": 15.074722,
+          "lon": 73.746111,
+          "lat_dms": "15 4 29 N",
+          "lon_dms": "73 44 46 E",
+          "depth_m": {
+            "from": 29,
+            "to": 34
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 630.6,
+            "distance_nmi": 340.5,
+            "bearing_deg": 334.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC003-06",
+          "gpx_name": "GA06",
+          "landing_centre": "Cutbona",
+          "lat": 15.126111,
+          "lon": 73.674167,
+          "lat_dms": "15 7 34 N",
+          "lon_dms": "73 40 27 E",
+          "depth_m": {
+            "from": 42,
+            "to": 47
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 280,
+            "distance_km": {
+              "from": 25,
+              "to": 30
+            }
+          },
+          "from_home": {
+            "distance_km": 639.2,
+            "distance_nmi": 345.1,
+            "bearing_deg": 334.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC003-05",
+          "gpx_name": "GA05",
+          "landing_centre": "Majorde",
+          "lat": 15.200278,
+          "lon": 73.623611,
+          "lat_dms": "15 12 1 N",
+          "lon_dms": "73 37 25 E",
+          "depth_m": {
+            "from": 45,
+            "to": 50
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 248,
+            "distance_km": {
+              "from": 31,
+              "to": 36
+            }
+          },
+          "from_home": {
+            "distance_km": 648.9,
+            "distance_nmi": 350.4,
+            "bearing_deg": 334.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC003-04",
+          "gpx_name": "GA04",
+          "landing_centre": "Panaji (Malim)",
+          "lat": 15.401111,
+          "lon": 73.638889,
+          "lat_dms": "15 24 4 N",
+          "lon_dms": "73 38 20 E",
+          "depth_m": {
+            "from": 34,
+            "to": 39
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 242,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 668.2,
+            "distance_nmi": 360.8,
+            "bearing_deg": 335.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC003-03",
+          "gpx_name": "GA03",
+          "landing_centre": "Santerem Pt (Vasco)",
+          "lat": 15.450556,
+          "lon": 73.584167,
+          "lat_dms": "15 27 2 N",
+          "lon_dms": "73 35 3 E",
+          "depth_m": {
+            "from": 34,
+            "to": 39
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 300,
+            "distance_km": {
+              "from": 20,
+              "to": 25
+            }
+          },
+          "from_home": {
+            "distance_km": 675.7,
+            "distance_nmi": 364.8,
+            "bearing_deg": 334.8,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC003-02",
+          "gpx_name": "GA02",
+          "landing_centre": "Aguada",
+          "lat": 15.521111,
+          "lon": 73.586389,
+          "lat_dms": "15 31 16 N",
+          "lon_dms": "73 35 11 E",
+          "depth_m": {
+            "from": 31,
+            "to": 36
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 280,
+            "distance_km": {
+              "from": 19,
+              "to": 24
+            }
+          },
+          "from_home": {
+            "distance_km": 682.6,
+            "distance_nmi": 368.6,
+            "bearing_deg": 335.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC003-01",
+          "gpx_name": "GA01",
+          "landing_centre": "Chapora",
+          "lat": 15.590278,
+          "lon": 73.609167,
+          "lat_dms": "15 35 25 N",
+          "lon_dms": "73 36 33 E",
+          "depth_m": {
+            "from": 23,
+            "to": 28
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 11,
+              "to": 16
+            }
+          },
+          "from_home": {
+            "distance_km": 688.5,
+            "distance_nmi": 371.7,
+            "bearing_deg": 335.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        }
+      ]
+    },
+    {
+      "sector_id": "SEC002",
+      "sector_name": "MAHARASHTRA",
+      "status": "HAS_ADVISORY",
+      "reason": null,
+      "incois_updated_at": "2026-12-16T14:47:49+05:30",
+      "valid_until": "2026-12-17",
+      "zone_count": 100,
+      "zones": [
+        {
+          "id": "SEC002-100",
+          "gpx_name": "MH100",
+          "landing_centre": "Kelus",
+          "lat": 15.791944,
+          "lon": 73.226667,
+          "lat_dms": "15 47 31 N",
+          "lon_dms": "73 13 36 E",
+          "depth_m": {
+            "from": 58,
+            "to": 63
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 251,
+            "distance_km": {
+              "from": 39,
+              "to": 44
+            }
+          },
+          "from_home": {
+            "distance_km": 726.6,
+            "distance_nmi": 392.3,
+            "bearing_deg": 333.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-99",
+          "gpx_name": "MH99",
+          "landing_centre": "Khavana",
+          "lat": 15.819722,
+          "lon": 73.203333,
+          "lat_dms": "15 49 11 N",
+          "lon_dms": "73 12 12 E",
+          "depth_m": {
+            "from": 58,
+            "to": 63
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 250,
+            "distance_km": {
+              "from": 36,
+              "to": 41
+            }
+          },
+          "from_home": {
+            "distance_km": 730.5,
+            "distance_nmi": 394.4,
+            "bearing_deg": 333.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-98",
+          "gpx_name": "MH98",
+          "landing_centre": "Kochara-Nivati",
+          "lat": 15.843889,
+          "lon": 73.176667,
+          "lat_dms": "15 50 38 N",
+          "lon_dms": "73 10 36 E",
+          "depth_m": {
+            "from": 60,
+            "to": 65
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 255,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 734.2,
+            "distance_nmi": 396.4,
+            "bearing_deg": 333.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-97",
+          "gpx_name": "MH97",
+          "landing_centre": "Talashil",
+          "lat": 15.861944,
+          "lon": 73.145,
+          "lat_dms": "15 51 43 N",
+          "lon_dms": "73 8 42 E",
+          "depth_m": {
+            "from": 62,
+            "to": 67
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 232,
+            "distance_km": {
+              "from": 41,
+              "to": 46
+            }
+          },
+          "from_home": {
+            "distance_km": 737.5,
+            "distance_nmi": 398.2,
+            "bearing_deg": 333.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-96",
+          "gpx_name": "MH96",
+          "landing_centre": "Deobag",
+          "lat": 15.878889,
+          "lon": 73.113056,
+          "lat_dms": "15 52 44 N",
+          "lon_dms": "73 6 47 E",
+          "depth_m": {
+            "from": 67,
+            "to": 72
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 250,
+            "distance_km": {
+              "from": 41,
+              "to": 46
+            }
+          },
+          "from_home": {
+            "distance_km": 740.7,
+            "distance_nmi": 400.0,
+            "bearing_deg": 332.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-95",
+          "gpx_name": "MH95",
+          "landing_centre": "Tarkarli/Kalethar",
+          "lat": 15.9,
+          "lon": 73.083611,
+          "lat_dms": "15 54 0 N",
+          "lon_dms": "73 5 1 E",
+          "depth_m": {
+            "from": 70,
+            "to": 75
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 251,
+            "distance_km": {
+              "from": 44,
+              "to": 49
+            }
+          },
+          "from_home": {
+            "distance_km": 744.3,
+            "distance_nmi": 401.9,
+            "bearing_deg": 332.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-94",
+          "gpx_name": "MH94",
+          "landing_centre": "Wayri",
+          "lat": 15.927778,
+          "lon": 73.060556,
+          "lat_dms": "15 55 40 N",
+          "lon_dms": "73 3 38 E",
+          "depth_m": {
+            "from": 65,
+            "to": 70
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 254,
+            "distance_km": {
+              "from": 45,
+              "to": 50
+            }
+          },
+          "from_home": {
+            "distance_km": 748.2,
+            "distance_nmi": 404.0,
+            "bearing_deg": 332.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-93",
+          "gpx_name": "MH93",
+          "landing_centre": "Sarjekot",
+          "lat": 15.963333,
+          "lon": 73.058889,
+          "lat_dms": "15 57 48 N",
+          "lon_dms": "73 3 32 E",
+          "depth_m": {
+            "from": 66,
+            "to": 71
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 253,
+            "distance_km": {
+              "from": 43,
+              "to": 48
+            }
+          },
+          "from_home": {
+            "distance_km": 751.7,
+            "distance_nmi": 405.9,
+            "bearing_deg": 332.8,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-92",
+          "gpx_name": "MH92",
+          "landing_centre": "Dhurivada",
+          "lat": 15.9975,
+          "lon": 73.070833,
+          "lat_dms": "15 59 51 N",
+          "lon_dms": "73 4 15 E",
+          "depth_m": {
+            "from": 66,
+            "to": 71
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 40,
+              "to": 45
+            }
+          },
+          "from_home": {
+            "distance_km": 754.5,
+            "distance_nmi": 407.4,
+            "bearing_deg": 333.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-91",
+          "gpx_name": "MH91",
+          "landing_centre": "Sindhudurg (Malvan)",
+          "lat": 16.025556,
+          "lon": 73.093333,
+          "lat_dms": "16 1 32 N",
+          "lon_dms": "73 5 36 E",
+          "depth_m": {
+            "from": 56,
+            "to": 61
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 268,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 756.1,
+            "distance_nmi": 408.3,
+            "bearing_deg": 333.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-90",
+          "gpx_name": "MH90",
+          "landing_centre": "Achara",
+          "lat": 16.184722,
+          "lon": 73.173611,
+          "lat_dms": "16 11 5 N",
+          "lon_dms": "73 10 25 E",
+          "depth_m": {
+            "from": 43,
+            "to": 48
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 27,
+              "to": 32
+            }
+          },
+          "from_home": {
+            "distance_km": 768.0,
+            "distance_nmi": 414.7,
+            "bearing_deg": 334.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-89",
+          "gpx_name": "MH89",
+          "landing_centre": "Achra Pt",
+          "lat": 16.212222,
+          "lon": 73.152778,
+          "lat_dms": "16 12 44 N",
+          "lon_dms": "73 9 10 E",
+          "depth_m": {
+            "from": 47,
+            "to": 52
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 29,
+              "to": 34
+            }
+          },
+          "from_home": {
+            "distance_km": 771.7,
+            "distance_nmi": 416.7,
+            "bearing_deg": 334.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-88",
+          "gpx_name": "MH88",
+          "landing_centre": "Munge",
+          "lat": 16.233333,
+          "lon": 73.125,
+          "lat_dms": "16 14 0 N",
+          "lon_dms": "73 7 30 E",
+          "depth_m": {
+            "from": 51,
+            "to": 56
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 775.1,
+            "distance_nmi": 418.5,
+            "bearing_deg": 334.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-87",
+          "gpx_name": "MH87",
+          "landing_centre": "Mithbao",
+          "lat": 16.247222,
+          "lon": 73.092778,
+          "lat_dms": "16 14 50 N",
+          "lon_dms": "73 5 34 E",
+          "depth_m": {
+            "from": 52,
+            "to": 57
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 263,
+            "distance_km": {
+              "from": 34,
+              "to": 39
+            }
+          },
+          "from_home": {
+            "distance_km": 778.0,
+            "distance_nmi": 420.1,
+            "bearing_deg": 334.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-85",
+          "gpx_name": "MH85",
+          "landing_centre": "Anandwadi(Devgad)",
+          "lat": 16.248333,
+          "lon": 73.058056,
+          "lat_dms": "16 14 54 N",
+          "lon_dms": "73 3 29 E",
+          "depth_m": {
+            "from": 60,
+            "to": 65
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 246,
+            "distance_km": {
+              "from": 36,
+              "to": 41
+            }
+          },
+          "from_home": {
+            "distance_km": 779.8,
+            "distance_nmi": 421.0,
+            "bearing_deg": 333.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-86",
+          "gpx_name": "MH86",
+          "landing_centre": "Kunkeshwar/Katvan",
+          "lat": 16.248056,
+          "lon": 73.023056,
+          "lat_dms": "16 14 53 N",
+          "lon_dms": "73 1 23 E",
+          "depth_m": {
+            "from": 69,
+            "to": 74
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 257,
+            "distance_km": {
+              "from": 39,
+              "to": 44
+            }
+          },
+          "from_home": {
+            "distance_km": 781.4,
+            "distance_nmi": 421.9,
+            "bearing_deg": 333.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-84",
+          "gpx_name": "MH84",
+          "landing_centre": "Kunkeshwar",
+          "lat": 16.259167,
+          "lon": 72.990278,
+          "lat_dms": "16 15 33 N",
+          "lon_dms": "72 59 25 E",
+          "depth_m": {
+            "from": 60,
+            "to": 65
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 259,
+            "distance_km": {
+              "from": 42,
+              "to": 47
+            }
+          },
+          "from_home": {
+            "distance_km": 784.1,
+            "distance_nmi": 423.4,
+            "bearing_deg": 333.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-83",
+          "gpx_name": "MH83",
+          "landing_centre": "Mithmumbri/Taramumbari",
+          "lat": 16.277222,
+          "lon": 72.960278,
+          "lat_dms": "16 16 38 N",
+          "lon_dms": "72 57 37 E",
+          "depth_m": {
+            "from": 61,
+            "to": 66
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 258,
+            "distance_km": {
+              "from": 44,
+              "to": 49
+            }
+          },
+          "from_home": {
+            "distance_km": 787.4,
+            "distance_nmi": 425.2,
+            "bearing_deg": 333.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-82",
+          "gpx_name": "MH82",
+          "landing_centre": "Devgarh",
+          "lat": 16.289444,
+          "lon": 72.9275,
+          "lat_dms": "16 17 22 N",
+          "lon_dms": "72 55 39 E",
+          "depth_m": {
+            "from": 71,
+            "to": 76
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 257,
+            "distance_km": {
+              "from": 47,
+              "to": 52
+            }
+          },
+          "from_home": {
+            "distance_km": 790.2,
+            "distance_nmi": 426.7,
+            "bearing_deg": 333.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-81",
+          "gpx_name": "MH81",
+          "landing_centre": "Kalamaiwadi",
+          "lat": 16.295833,
+          "lon": 72.893056,
+          "lat_dms": "16 17 45 N",
+          "lon_dms": "72 53 35 E",
+          "depth_m": {
+            "from": 74,
+            "to": 79
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 51,
+              "to": 56
+            }
+          },
+          "from_home": {
+            "distance_km": 792.5,
+            "distance_nmi": 427.9,
+            "bearing_deg": 332.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-80",
+          "gpx_name": "MH80",
+          "landing_centre": "Wada Vetye",
+          "lat": 16.386389,
+          "lon": 72.740833,
+          "lat_dms": "16 23 11 N",
+          "lon_dms": "72 44 27 E",
+          "depth_m": {
+            "from": 132,
+            "to": 137
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 242,
+            "distance_km": {
+              "from": 69,
+              "to": 74
+            }
+          },
+          "from_home": {
+            "distance_km": 809.1,
+            "distance_nmi": 436.9,
+            "bearing_deg": 332.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-79",
+          "gpx_name": "MH79",
+          "landing_centre": "PhansePadawane",
+          "lat": 16.411667,
+          "lon": 72.708333,
+          "lat_dms": "16 24 42 N",
+          "lon_dms": "72 42 30 E",
+          "depth_m": {
+            "from": 95,
+            "to": 100
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 249,
+            "distance_km": {
+              "from": 70,
+              "to": 75
+            }
+          },
+          "from_home": {
+            "distance_km": 813.2,
+            "distance_nmi": 439.1,
+            "bearing_deg": 332.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-78",
+          "gpx_name": "MH78",
+          "landing_centre": "Jambhari",
+          "lat": 16.446389,
+          "lon": 72.685556,
+          "lat_dms": "16 26 47 N",
+          "lon_dms": "72 41 8 E",
+          "depth_m": {
+            "from": 64,
+            "to": 69
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 262,
+            "distance_km": {
+              "from": 71,
+              "to": 76
+            }
+          },
+          "from_home": {
+            "distance_km": 817.7,
+            "distance_nmi": 441.5,
+            "bearing_deg": 332.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-77",
+          "gpx_name": "MH77",
+          "landing_centre": "Sakharinate",
+          "lat": 16.485833,
+          "lon": 72.673889,
+          "lat_dms": "16 29 9 N",
+          "lon_dms": "72 40 26 E",
+          "depth_m": {
+            "from": 60,
+            "to": 65
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 71,
+              "to": 76
+            }
+          },
+          "from_home": {
+            "distance_km": 822.1,
+            "distance_nmi": 443.9,
+            "bearing_deg": 332.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-76",
+          "gpx_name": "MH76",
+          "landing_centre": "Vijayadurg Hr",
+          "lat": 16.527222,
+          "lon": 72.670278,
+          "lat_dms": "16 31 38 N",
+          "lon_dms": "72 40 13 E",
+          "depth_m": {
+            "from": 67,
+            "to": 72
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 267,
+            "distance_km": {
+              "from": 70,
+              "to": 75
+            }
+          },
+          "from_home": {
+            "distance_km": 826.3,
+            "distance_nmi": 446.2,
+            "bearing_deg": 332.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-75",
+          "gpx_name": "MH75",
+          "landing_centre": "Vijaydurg",
+          "lat": 16.568333,
+          "lon": 72.665278,
+          "lat_dms": "16 34 6 N",
+          "lon_dms": "72 39 55 E",
+          "depth_m": {
+            "from": 69,
+            "to": 74
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 271,
+            "distance_km": {
+              "from": 69,
+              "to": 74
+            }
+          },
+          "from_home": {
+            "distance_km": 830.6,
+            "distance_nmi": 448.5,
+            "bearing_deg": 332.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-74",
+          "gpx_name": "MH74",
+          "landing_centre": "Ambolgad",
+          "lat": 16.605556,
+          "lon": 72.6475,
+          "lat_dms": "16 36 20 N",
+          "lon_dms": "72 38 51 E",
+          "depth_m": {
+            "from": 57,
+            "to": 62
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 267,
+            "distance_km": {
+              "from": 71,
+              "to": 76
+            }
+          },
+          "from_home": {
+            "distance_km": 835.1,
+            "distance_nmi": 450.9,
+            "bearing_deg": 332.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-73",
+          "gpx_name": "MH73",
+          "landing_centre": "Wagapur Pt",
+          "lat": 16.635,
+          "lon": 72.618611,
+          "lat_dms": "16 38 6 N",
+          "lon_dms": "72 37 7 E",
+          "depth_m": {
+            "from": 61,
+            "to": 66
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 273,
+            "distance_km": {
+              "from": 74,
+              "to": 79
+            }
+          },
+          "from_home": {
+            "distance_km": 839.5,
+            "distance_nmi": 453.3,
+            "bearing_deg": 332.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-72",
+          "gpx_name": "MH72",
+          "landing_centre": "Purnagad",
+          "lat": 16.658333,
+          "lon": 72.584444,
+          "lat_dms": "16 39 30 N",
+          "lon_dms": "72 35 4 E",
+          "depth_m": {
+            "from": 74,
+            "to": 79
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 254,
+            "distance_km": {
+              "from": 77,
+              "to": 82
+            }
+          },
+          "from_home": {
+            "distance_km": 843.5,
+            "distance_nmi": 455.4,
+            "bearing_deg": 332.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-71",
+          "gpx_name": "MH71",
+          "landing_centre": "Bokarwadi",
+          "lat": 16.673333,
+          "lon": 72.545833,
+          "lat_dms": "16 40 24 N",
+          "lon_dms": "72 32 45 E",
+          "depth_m": {
+            "from": 78,
+            "to": 83
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 265,
+            "distance_km": {
+              "from": 80,
+              "to": 85
+            }
+          },
+          "from_home": {
+            "distance_km": 846.9,
+            "distance_nmi": 457.3,
+            "bearing_deg": 332.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-70",
+          "gpx_name": "MH70",
+          "landing_centre": "JakiMirya",
+          "lat": 17.107778,
+          "lon": 73.004722,
+          "lat_dms": "17 6 28 N",
+          "lon_dms": "73 0 17 E",
+          "depth_m": {
+            "from": 44,
+            "to": 49
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 288,
+            "distance_km": {
+              "from": 27,
+              "to": 32
+            }
+          },
+          "from_home": {
+            "distance_km": 868.0,
+            "distance_nmi": 468.7,
+            "bearing_deg": 336.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-69",
+          "gpx_name": "MH69",
+          "landing_centre": "MTDC",
+          "lat": 17.144444,
+          "lon": 72.990833,
+          "lat_dms": "17 8 40 N",
+          "lon_dms": "72 59 27 E",
+          "depth_m": {
+            "from": 45,
+            "to": 50
+          },
+          "incois": {
+            "direction": "W",
+            "bearing_deg": 270,
+            "distance_km": {
+              "from": 28,
+              "to": 33
+            }
+          },
+          "from_home": {
+            "distance_km": 872.3,
+            "distance_nmi": 471.0,
+            "bearing_deg": 336.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-68",
+          "gpx_name": "MH68",
+          "landing_centre": "Varawade",
+          "lat": 17.183056,
+          "lon": 72.984444,
+          "lat_dms": "17 10 59 N",
+          "lon_dms": "72 59 4 E",
+          "depth_m": {
+            "from": 44,
+            "to": 49
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 267,
+            "distance_km": {
+              "from": 26,
+              "to": 31
+            }
+          },
+          "from_home": {
+            "distance_km": 876.5,
+            "distance_nmi": 473.3,
+            "bearing_deg": 336.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-67",
+          "gpx_name": "MH67",
+          "landing_centre": "Kharviwada",
+          "lat": 17.222222,
+          "lon": 72.981944,
+          "lat_dms": "17 13 20 N",
+          "lon_dms": "72 58 55 E",
+          "depth_m": {
+            "from": 43,
+            "to": 48
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 277,
+            "distance_km": {
+              "from": 26,
+              "to": 31
+            }
+          },
+          "from_home": {
+            "distance_km": 880.6,
+            "distance_nmi": 475.5,
+            "bearing_deg": 336.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-66",
+          "gpx_name": "MH66",
+          "landing_centre": "Jaigad",
+          "lat": 17.261111,
+          "lon": 72.976667,
+          "lat_dms": "17 15 40 N",
+          "lon_dms": "72 58 36 E",
+          "depth_m": {
+            "from": 40,
+            "to": 45
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 262,
+            "distance_km": {
+              "from": 25,
+              "to": 30
+            }
+          },
+          "from_home": {
+            "distance_km": 884.7,
+            "distance_nmi": 477.7,
+            "bearing_deg": 336.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-65",
+          "gpx_name": "MH65",
+          "landing_centre": "SakharJaigad",
+          "lat": 17.296667,
+          "lon": 72.960556,
+          "lat_dms": "17 17 48 N",
+          "lon_dms": "72 57 38 E",
+          "depth_m": {
+            "from": 40,
+            "to": 45
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 26,
+              "to": 31
+            }
+          },
+          "from_home": {
+            "distance_km": 889.0,
+            "distance_nmi": 480.0,
+            "bearing_deg": 336.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-64",
+          "gpx_name": "MH64",
+          "landing_centre": "Welneshwar",
+          "lat": 17.325278,
+          "lon": 72.934167,
+          "lat_dms": "17 19 31 N",
+          "lon_dms": "72 56 3 E",
+          "depth_m": {
+            "from": 41,
+            "to": 46
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 28,
+              "to": 33
+            }
+          },
+          "from_home": {
+            "distance_km": 893.1,
+            "distance_nmi": 482.2,
+            "bearing_deg": 336.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-63",
+          "gpx_name": "MH63",
+          "landing_centre": "Jaigarh Head",
+          "lat": 17.350556,
+          "lon": 72.904167,
+          "lat_dms": "17 21 2 N",
+          "lon_dms": "72 54 15 E",
+          "depth_m": {
+            "from": 43,
+            "to": 48
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 281,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 896.9,
+            "distance_nmi": 484.3,
+            "bearing_deg": 336.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-62",
+          "gpx_name": "MH62",
+          "landing_centre": "Budhal",
+          "lat": 17.376667,
+          "lon": 72.874722,
+          "lat_dms": "17 22 36 N",
+          "lon_dms": "72 52 29 E",
+          "depth_m": {
+            "from": 42,
+            "to": 47
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 264,
+            "distance_km": {
+              "from": 31,
+              "to": 36
+            }
+          },
+          "from_home": {
+            "distance_km": 900.8,
+            "distance_nmi": 486.4,
+            "bearing_deg": 336.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-61",
+          "gpx_name": "MH61",
+          "landing_centre": "Kondkarul",
+          "lat": 17.4075,
+          "lon": 72.850833,
+          "lat_dms": "17 24 27 N",
+          "lon_dms": "72 51 3 E",
+          "depth_m": {
+            "from": 45,
+            "to": 50
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 33,
+              "to": 38
+            }
+          },
+          "from_home": {
+            "distance_km": 905.0,
+            "distance_nmi": 488.7,
+            "bearing_deg": 336.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-60",
+          "gpx_name": "MH60",
+          "landing_centre": "Anjanvel",
+          "lat": 17.54,
+          "lon": 72.732222,
+          "lat_dms": "17 32 24 N",
+          "lon_dms": "72 43 56 E",
+          "depth_m": {
+            "from": 38,
+            "to": 43
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 268,
+            "distance_km": {
+              "from": 42,
+              "to": 47
+            }
+          },
+          "from_home": {
+            "distance_km": 923.6,
+            "distance_nmi": 498.7,
+            "bearing_deg": 336.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-59",
+          "gpx_name": "MH59",
+          "landing_centre": "Tolkeshwar Pt",
+          "lat": 17.5725,
+          "lon": 72.703056,
+          "lat_dms": "17 34 21 N",
+          "lon_dms": "72 42 11 E",
+          "depth_m": {
+            "from": 36,
+            "to": 41
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 45,
+              "to": 50
+            }
+          },
+          "from_home": {
+            "distance_km": 928.1,
+            "distance_nmi": 501.2,
+            "bearing_deg": 335.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-58",
+          "gpx_name": "MH58",
+          "landing_centre": "Kolthare",
+          "lat": 17.600278,
+          "lon": 72.669444,
+          "lat_dms": "17 36 1 N",
+          "lon_dms": "72 40 10 E",
+          "depth_m": {
+            "from": 37,
+            "to": 42
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 264,
+            "distance_km": {
+              "from": 49,
+              "to": 54
+            }
+          },
+          "from_home": {
+            "distance_km": 932.4,
+            "distance_nmi": 503.5,
+            "bearing_deg": 335.8,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-57",
+          "gpx_name": "MH57",
+          "landing_centre": "Burondi",
+          "lat": 17.620833,
+          "lon": 72.630833,
+          "lat_dms": "17 37 15 N",
+          "lon_dms": "72 37 51 E",
+          "depth_m": {
+            "from": 36,
+            "to": 41
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 260,
+            "distance_km": {
+              "from": 53,
+              "to": 58
+            }
+          },
+          "from_home": {
+            "distance_km": 936.2,
+            "distance_nmi": 505.5,
+            "bearing_deg": 335.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-56",
+          "gpx_name": "MH56",
+          "landing_centre": "Anjarle",
+          "lat": 17.629722,
+          "lon": 72.588333,
+          "lat_dms": "17 37 47 N",
+          "lon_dms": "72 35 18 E",
+          "depth_m": {
+            "from": 39,
+            "to": 44
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 245,
+            "distance_km": {
+              "from": 57,
+              "to": 62
+            }
+          },
+          "from_home": {
+            "distance_km": 939.1,
+            "distance_nmi": 507.1,
+            "bearing_deg": 335.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-55",
+          "gpx_name": "MH55",
+          "landing_centre": "Harne",
+          "lat": 17.634167,
+          "lon": 72.544722,
+          "lat_dms": "17 38 3 N",
+          "lon_dms": "72 32 41 E",
+          "depth_m": {
+            "from": 44,
+            "to": 49
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 61,
+              "to": 66
+            }
+          },
+          "from_home": {
+            "distance_km": 941.5,
+            "distance_nmi": 508.4,
+            "bearing_deg": 335.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-54",
+          "gpx_name": "MH54",
+          "landing_centre": "Paj",
+          "lat": 17.641389,
+          "lon": 72.501667,
+          "lat_dms": "17 38 29 N",
+          "lon_dms": "72 30 6 E",
+          "depth_m": {
+            "from": 41,
+            "to": 46
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 251,
+            "distance_km": {
+              "from": 65,
+              "to": 70
+            }
+          },
+          "from_home": {
+            "distance_km": 944.2,
+            "distance_nmi": 509.8,
+            "bearing_deg": 334.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-53",
+          "gpx_name": "MH53",
+          "landing_centre": "HarnePort",
+          "lat": 17.658333,
+          "lon": 72.461667,
+          "lat_dms": "17 39 30 N",
+          "lon_dms": "72 27 42 E",
+          "depth_m": {
+            "from": 45,
+            "to": 50
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 256,
+            "distance_km": {
+              "from": 68,
+              "to": 73
+            }
+          },
+          "from_home": {
+            "distance_km": 947.8,
+            "distance_nmi": 511.8,
+            "bearing_deg": 334.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-52",
+          "gpx_name": "MH52",
+          "landing_centre": "AadeUttambar",
+          "lat": 17.683333,
+          "lon": 72.425556,
+          "lat_dms": "17 41 0 N",
+          "lon_dms": "72 25 32 E",
+          "depth_m": {
+            "from": 51,
+            "to": 56
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 251,
+            "distance_km": {
+              "from": 71,
+              "to": 76
+            }
+          },
+          "from_home": {
+            "distance_km": 951.9,
+            "distance_nmi": 514.0,
+            "bearing_deg": 334.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-51",
+          "gpx_name": "MH51",
+          "landing_centre": "Velas",
+          "lat": 17.696667,
+          "lon": 72.384167,
+          "lat_dms": "17 41 48 N",
+          "lon_dms": "72 23 3 E",
+          "depth_m": {
+            "from": 57,
+            "to": 62
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 247,
+            "distance_km": {
+              "from": 74,
+              "to": 79
+            }
+          },
+          "from_home": {
+            "distance_km": 955.2,
+            "distance_nmi": 515.8,
+            "bearing_deg": 334.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-50",
+          "gpx_name": "MH50",
+          "landing_centre": "Kelshi",
+          "lat": 17.908611,
+          "lon": 72.291944,
+          "lat_dms": "17 54 31 N",
+          "lon_dms": "72 17 31 E",
+          "depth_m": {
+            "from": 46,
+            "to": 51
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 80,
+              "to": 85
+            }
+          },
+          "from_home": {
+            "distance_km": 980.6,
+            "distance_nmi": 529.5,
+            "bearing_deg": 334.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-49",
+          "gpx_name": "MH49",
+          "landing_centre": "Bagmandla",
+          "lat": 17.943889,
+          "lon": 72.273056,
+          "lat_dms": "17 56 38 N",
+          "lon_dms": "72 16 23 E",
+          "depth_m": {
+            "from": 50,
+            "to": 55
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 267,
+            "distance_km": {
+              "from": 82,
+              "to": 87
+            }
+          },
+          "from_home": {
+            "distance_km": 985.0,
+            "distance_nmi": 531.8,
+            "bearing_deg": 334.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-40",
+          "gpx_name": "MH40",
+          "landing_centre": "Bhardkhol-Diveagar",
+          "lat": 18.198333,
+          "lon": 72.801389,
+          "lat_dms": "18 11 54 N",
+          "lon_dms": "72 48 5 E",
+          "depth_m": {
+            "from": 19,
+            "to": 24
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 18,
+              "to": 23
+            }
+          },
+          "from_home": {
+            "distance_km": 987.3,
+            "distance_nmi": 533.1,
+            "bearing_deg": 338.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-48",
+          "gpx_name": "MH48",
+          "landing_centre": "Veshawi-Bankot",
+          "lat": 17.975556,
+          "lon": 72.248333,
+          "lat_dms": "17 58 32 N",
+          "lon_dms": "72 14 54 E",
+          "depth_m": {
+            "from": 62,
+            "to": 67
+          },
+          "incois": {
+            "direction": "W",
+            "bearing_deg": 270,
+            "distance_km": {
+              "from": 84,
+              "to": 89
+            }
+          },
+          "from_home": {
+            "distance_km": 989.3,
+            "distance_nmi": 534.2,
+            "bearing_deg": 334.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-39",
+          "gpx_name": "MH39",
+          "landing_centre": "Dighi(Savari)",
+          "lat": 18.243889,
+          "lon": 72.794722,
+          "lat_dms": "18 14 38 N",
+          "lon_dms": "72 47 41 E",
+          "depth_m": {
+            "from": 18,
+            "to": 23
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 261,
+            "distance_km": {
+              "from": 17,
+              "to": 22
+            }
+          },
+          "from_home": {
+            "distance_km": 992.2,
+            "distance_nmi": 535.8,
+            "bearing_deg": 338.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-47",
+          "gpx_name": "MH47",
+          "landing_centre": "Bankot",
+          "lat": 18.000278,
+          "lon": 72.217222,
+          "lat_dms": "18 0 1 N",
+          "lon_dms": "72 13 2 E",
+          "depth_m": {
+            "from": 64,
+            "to": 69
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 86,
+              "to": 91
+            }
+          },
+          "from_home": {
+            "distance_km": 993.2,
+            "distance_nmi": 536.3,
+            "bearing_deg": 334.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-46",
+          "gpx_name": "MH46",
+          "landing_centre": "Agardanda",
+          "lat": 18.020278,
+          "lon": 72.1825,
+          "lat_dms": "18 1 13 N",
+          "lon_dms": "72 10 57 E",
+          "depth_m": {
+            "from": 61,
+            "to": 66
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 251,
+            "distance_km": {
+              "from": 90,
+              "to": 95
+            }
+          },
+          "from_home": {
+            "distance_km": 996.8,
+            "distance_nmi": 538.2,
+            "bearing_deg": 334.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-38",
+          "gpx_name": "MH38",
+          "landing_centre": "Murud",
+          "lat": 18.287778,
+          "lon": 72.781389,
+          "lat_dms": "18 17 16 N",
+          "lon_dms": "72 46 53 E",
+          "depth_m": {
+            "from": 18,
+            "to": 23
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 261,
+            "distance_km": {
+              "from": 18,
+              "to": 23
+            }
+          },
+          "from_home": {
+            "distance_km": 997.3,
+            "distance_nmi": 538.5,
+            "bearing_deg": 338.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-45",
+          "gpx_name": "MH45",
+          "landing_centre": "Srivardhan",
+          "lat": 18.048056,
+          "lon": 72.153889,
+          "lat_dms": "18 2 53 N",
+          "lon_dms": "72 9 14 E",
+          "depth_m": {
+            "from": 60,
+            "to": 65
+          },
+          "incois": {
+            "direction": "W",
+            "bearing_deg": 270,
+            "distance_km": {
+              "from": 89,
+              "to": 94
+            }
+          },
+          "from_home": {
+            "distance_km": 1000.9,
+            "distance_nmi": 540.5,
+            "bearing_deg": 334.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-37",
+          "gpx_name": "MH37",
+          "landing_centre": "Ekdara",
+          "lat": 18.328889,
+          "lon": 72.760833,
+          "lat_dms": "18 19 44 N",
+          "lon_dms": "72 45 39 E",
+          "depth_m": {
+            "from": 19,
+            "to": 24
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 274,
+            "distance_km": {
+              "from": 19,
+              "to": 24
+            }
+          },
+          "from_home": {
+            "distance_km": 1002.3,
+            "distance_nmi": 541.2,
+            "bearing_deg": 338.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-44",
+          "gpx_name": "MH44",
+          "landing_centre": "Diveagar",
+          "lat": 18.080833,
+          "lon": 72.130833,
+          "lat_dms": "18 4 51 N",
+          "lon_dms": "72 7 51 E",
+          "depth_m": {
+            "from": 61,
+            "to": 66
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 264,
+            "distance_km": {
+              "from": 91,
+              "to": 96
+            }
+          },
+          "from_home": {
+            "distance_km": 1005.3,
+            "distance_nmi": 542.8,
+            "bearing_deg": 334.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-36",
+          "gpx_name": "MH36",
+          "landing_centre": "Nanwell Pt",
+          "lat": 18.363333,
+          "lon": 72.730278,
+          "lat_dms": "18 21 48 N",
+          "lon_dms": "72 43 49 E",
+          "depth_m": {
+            "from": 19,
+            "to": 24
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 294,
+            "distance_km": {
+              "from": 22,
+              "to": 27
+            }
+          },
+          "from_home": {
+            "distance_km": 1007.1,
+            "distance_nmi": 543.8,
+            "bearing_deg": 338.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-43",
+          "gpx_name": "MH43",
+          "landing_centre": "Kudgaon",
+          "lat": 18.117778,
+          "lon": 72.115278,
+          "lat_dms": "18 7 4 N",
+          "lon_dms": "72 6 55 E",
+          "depth_m": {
+            "from": 69,
+            "to": 74
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 262,
+            "distance_km": {
+              "from": 93,
+              "to": 98
+            }
+          },
+          "from_home": {
+            "distance_km": 1009.7,
+            "distance_nmi": 545.2,
+            "bearing_deg": 334.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-35",
+          "gpx_name": "MH35",
+          "landing_centre": "Revadanda",
+          "lat": 18.386389,
+          "lon": 72.690556,
+          "lat_dms": "18 23 11 N",
+          "lon_dms": "72 41 26 E",
+          "depth_m": {
+            "from": 23,
+            "to": 28
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 234,
+            "distance_km": {
+              "from": 27,
+              "to": 32
+            }
+          },
+          "from_home": {
+            "distance_km": 1011.1,
+            "distance_nmi": 545.9,
+            "bearing_deg": 338.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-42",
+          "gpx_name": "MH42",
+          "landing_centre": "Shekhadi(Khalchi)",
+          "lat": 18.153611,
+          "lon": 72.0975,
+          "lat_dms": "18 9 13 N",
+          "lon_dms": "72 5 51 E",
+          "depth_m": {
+            "from": 78,
+            "to": 83
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 273,
+            "distance_km": {
+              "from": 93,
+              "to": 98
+            }
+          },
+          "from_home": {
+            "distance_km": 1014.0,
+            "distance_nmi": 547.5,
+            "bearing_deg": 334.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-34",
+          "gpx_name": "MH34",
+          "landing_centre": "Mazgaon",
+          "lat": 18.405556,
+          "lon": 72.648611,
+          "lat_dms": "18 24 20 N",
+          "lon_dms": "72 38 55 E",
+          "depth_m": {
+            "from": 27,
+            "to": 32
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 277,
+            "distance_km": {
+              "from": 28,
+              "to": 33
+            }
+          },
+          "from_home": {
+            "distance_km": 1014.7,
+            "distance_nmi": 547.9,
+            "bearing_deg": 337.8,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-41",
+          "gpx_name": "MH41",
+          "landing_centre": "Rajpuri",
+          "lat": 18.184167,
+          "lon": 72.071667,
+          "lat_dms": "18 11 3 N",
+          "lon_dms": "72 4 18 E",
+          "depth_m": {
+            "from": 78,
+            "to": 83
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 262,
+            "distance_km": {
+              "from": 96,
+              "to": 101
+            }
+          },
+          "from_home": {
+            "distance_km": 1018.3,
+            "distance_nmi": 549.8,
+            "bearing_deg": 334.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-33",
+          "gpx_name": "MH33",
+          "landing_centre": "Korlai",
+          "lat": 18.431944,
+          "lon": 72.611111,
+          "lat_dms": "18 25 55 N",
+          "lon_dms": "72 36 40 E",
+          "depth_m": {
+            "from": 28,
+            "to": 33
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 252,
+            "distance_km": {
+              "from": 32,
+              "to": 37
+            }
+          },
+          "from_home": {
+            "distance_km": 1019.0,
+            "distance_nmi": 550.2,
+            "bearing_deg": 337.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-32",
+          "gpx_name": "MH32",
+          "landing_centre": "Borli-Mandla",
+          "lat": 18.463889,
+          "lon": 72.577778,
+          "lat_dms": "18 27 50 N",
+          "lon_dms": "72 34 40 E",
+          "depth_m": {
+            "from": 31,
+            "to": 36
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 261,
+            "distance_km": {
+              "from": 34,
+              "to": 39
+            }
+          },
+          "from_home": {
+            "distance_km": 1023.6,
+            "distance_nmi": 552.7,
+            "bearing_deg": 337.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-31",
+          "gpx_name": "MH31",
+          "landing_centre": "VarsoliChalmala",
+          "lat": 18.502778,
+          "lon": 72.553333,
+          "lat_dms": "18 30 10 N",
+          "lon_dms": "72 33 12 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 242,
+            "distance_km": {
+              "from": 35,
+              "to": 40
+            }
+          },
+          "from_home": {
+            "distance_km": 1028.6,
+            "distance_nmi": 555.4,
+            "bearing_deg": 337.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-30",
+          "gpx_name": "MH30",
+          "landing_centre": "Alibag",
+          "lat": 18.656667,
+          "lon": 72.507222,
+          "lat_dms": "18 39 24 N",
+          "lon_dms": "72 30 26 E",
+          "depth_m": {
+            "from": 35,
+            "to": 40
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 273,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 1046.2,
+            "distance_nmi": 564.9,
+            "bearing_deg": 337.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-29",
+          "gpx_name": "MH29",
+          "landing_centre": "Thal",
+          "lat": 18.687222,
+          "lon": 72.4975,
+          "lat_dms": "18 41 14 N",
+          "lon_dms": "72 29 51 E",
+          "depth_m": {
+            "from": 34,
+            "to": 39
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 271,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 1049.7,
+            "distance_nmi": 566.8,
+            "bearing_deg": 337.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-28",
+          "gpx_name": "MH28",
+          "landing_centre": "Navgaon",
+          "lat": 18.719167,
+          "lon": 72.493611,
+          "lat_dms": "18 43 9 N",
+          "lon_dms": "72 29 37 E",
+          "depth_m": {
+            "from": 33,
+            "to": 38
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 1053.1,
+            "distance_nmi": 568.6,
+            "bearing_deg": 337.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-27",
+          "gpx_name": "MH27",
+          "landing_centre": "Avas",
+          "lat": 18.751389,
+          "lon": 72.495556,
+          "lat_dms": "18 45 5 N",
+          "lon_dms": "72 29 44 E",
+          "depth_m": {
+            "from": 34,
+            "to": 39
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 268,
+            "distance_km": {
+              "from": 38,
+              "to": 43
+            }
+          },
+          "from_home": {
+            "distance_km": 1056.3,
+            "distance_nmi": 570.3,
+            "bearing_deg": 337.8,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-26",
+          "gpx_name": "MH26",
+          "landing_centre": "Sasawane",
+          "lat": 18.781667,
+          "lon": 72.506111,
+          "lat_dms": "18 46 54 N",
+          "lon_dms": "72 30 22 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 37,
+              "to": 42
+            }
+          },
+          "from_home": {
+            "distance_km": 1058.9,
+            "distance_nmi": 571.8,
+            "bearing_deg": 338.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-25",
+          "gpx_name": "MH25",
+          "landing_centre": "Worli-Lotus",
+          "lat": 18.811389,
+          "lon": 72.518056,
+          "lat_dms": "18 48 41 N",
+          "lon_dms": "72 31 5 E",
+          "depth_m": {
+            "from": 31,
+            "to": 36
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 238,
+            "distance_km": {
+              "from": 35,
+              "to": 40
+            }
+          },
+          "from_home": {
+            "distance_km": 1061.5,
+            "distance_nmi": 573.1,
+            "bearing_deg": 338.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-24",
+          "gpx_name": "MH24",
+          "landing_centre": "SasoonDock",
+          "lat": 18.843056,
+          "lon": 72.523889,
+          "lat_dms": "18 50 35 N",
+          "lon_dms": "72 31 26 E",
+          "depth_m": {
+            "from": 30,
+            "to": 35
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 257,
+            "distance_km": {
+              "from": 31,
+              "to": 36
+            }
+          },
+          "from_home": {
+            "distance_km": 1064.5,
+            "distance_nmi": 574.8,
+            "bearing_deg": 338.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-23",
+          "gpx_name": "MH23",
+          "landing_centre": "CuffPared",
+          "lat": 18.875278,
+          "lon": 72.525833,
+          "lat_dms": "18 52 31 N",
+          "lon_dms": "72 31 33 E",
+          "depth_m": {
+            "from": 28,
+            "to": 33
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 262,
+            "distance_km": {
+              "from": 30,
+              "to": 35
+            }
+          },
+          "from_home": {
+            "distance_km": 1067.7,
+            "distance_nmi": 576.5,
+            "bearing_deg": 338.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-22",
+          "gpx_name": "MH22",
+          "landing_centre": "Colaba Pt.(Mumbai)",
+          "lat": 18.907222,
+          "lon": 72.523889,
+          "lat_dms": "18 54 26 N",
+          "lon_dms": "72 31 26 E",
+          "depth_m": {
+            "from": 29,
+            "to": 34
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 274,
+            "distance_km": {
+              "from": 29,
+              "to": 34
+            }
+          },
+          "from_home": {
+            "distance_km": 1071.0,
+            "distance_nmi": 578.3,
+            "bearing_deg": 338.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-21",
+          "gpx_name": "MH21",
+          "landing_centre": "Malabar Port (Mumbai)",
+          "lat": 18.939167,
+          "lon": 72.518611,
+          "lat_dms": "18 56 21 N",
+          "lon_dms": "72 31 7 E",
+          "depth_m": {
+            "from": 28,
+            "to": 33
+          },
+          "incois": {
+            "direction": "W",
+            "bearing_deg": 270,
+            "distance_km": {
+              "from": 28,
+              "to": 33
+            }
+          },
+          "from_home": {
+            "distance_km": 1074.5,
+            "distance_nmi": 580.2,
+            "bearing_deg": 338.4,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-20",
+          "gpx_name": "MH20",
+          "landing_centre": "YerangalBhati",
+          "lat": 19.127778,
+          "lon": 72.341944,
+          "lat_dms": "19 7 40 N",
+          "lon_dms": "72 20 31 E",
+          "depth_m": {
+            "from": 28,
+            "to": 33
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 265,
+            "distance_km": {
+              "from": 46,
+              "to": 51
+            }
+          },
+          "from_home": {
+            "distance_km": 1101.0,
+            "distance_nmi": 594.5,
+            "bearing_deg": 337.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-19",
+          "gpx_name": "MH19",
+          "landing_centre": "Madh",
+          "lat": 19.171667,
+          "lon": 72.314167,
+          "lat_dms": "19 10 18 N",
+          "lon_dms": "72 18 51 E",
+          "depth_m": {
+            "from": 31,
+            "to": 36
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 272,
+            "distance_km": {
+              "from": 49,
+              "to": 54
+            }
+          },
+          "from_home": {
+            "distance_km": 1106.6,
+            "distance_nmi": 597.5,
+            "bearing_deg": 337.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-18",
+          "gpx_name": "MH18",
+          "landing_centre": "Gorai",
+          "lat": 19.204167,
+          "lon": 72.272778,
+          "lat_dms": "19 12 15 N",
+          "lon_dms": "72 16 22 E",
+          "depth_m": {
+            "from": 30,
+            "to": 35
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 266,
+            "distance_km": {
+              "from": 53,
+              "to": 58
+            }
+          },
+          "from_home": {
+            "distance_km": 1111.6,
+            "distance_nmi": 600.2,
+            "bearing_deg": 337.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-17",
+          "gpx_name": "MH17",
+          "landing_centre": "Manori",
+          "lat": 19.2325,
+          "lon": 72.228889,
+          "lat_dms": "19 13 57 N",
+          "lon_dms": "72 13 44 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 273,
+            "distance_km": {
+              "from": 57,
+              "to": 62
+            }
+          },
+          "from_home": {
+            "distance_km": 1116.3,
+            "distance_nmi": 602.8,
+            "bearing_deg": 337.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-16",
+          "gpx_name": "MH16",
+          "landing_centre": "Uttan",
+          "lat": 19.268889,
+          "lon": 72.191389,
+          "lat_dms": "19 16 8 N",
+          "lon_dms": "72 11 29 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 269,
+            "distance_km": {
+              "from": 62,
+              "to": 67
+            }
+          },
+          "from_home": {
+            "distance_km": 1121.6,
+            "distance_nmi": 605.6,
+            "bearing_deg": 337.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-15",
+          "gpx_name": "MH15",
+          "landing_centre": "Rangaon",
+          "lat": 19.317778,
+          "lon": 72.173611,
+          "lat_dms": "19 19 4 N",
+          "lon_dms": "72 10 25 E",
+          "depth_m": {
+            "from": 29,
+            "to": 34
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 265,
+            "distance_km": {
+              "from": 62,
+              "to": 67
+            }
+          },
+          "from_home": {
+            "distance_km": 1127.3,
+            "distance_nmi": 608.7,
+            "bearing_deg": 337.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-14",
+          "gpx_name": "MH14",
+          "landing_centre": "Arnalapada",
+          "lat": 19.362222,
+          "lon": 72.146944,
+          "lat_dms": "19 21 44 N",
+          "lon_dms": "72 8 49 E",
+          "depth_m": {
+            "from": 27,
+            "to": 32
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 261,
+            "distance_km": {
+              "from": 64,
+              "to": 69
+            }
+          },
+          "from_home": {
+            "distance_km": 1132.9,
+            "distance_nmi": 611.7,
+            "bearing_deg": 337.5,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-13",
+          "gpx_name": "MH13",
+          "landing_centre": "Tembhi",
+          "lat": 19.381667,
+          "lon": 72.099444,
+          "lat_dms": "19 22 54 N",
+          "lon_dms": "72 5 58 E",
+          "depth_m": {
+            "from": 31,
+            "to": 36
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 263,
+            "distance_km": {
+              "from": 68,
+              "to": 73
+            }
+          },
+          "from_home": {
+            "distance_km": 1136.9,
+            "distance_nmi": 613.9,
+            "bearing_deg": 337.3,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-12",
+          "gpx_name": "MH12",
+          "landing_centre": "Edavan/Kore",
+          "lat": 19.401111,
+          "lon": 72.050833,
+          "lat_dms": "19 24 4 N",
+          "lon_dms": "72 3 3 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 258,
+            "distance_km": {
+              "from": 73,
+              "to": 78
+            }
+          },
+          "from_home": {
+            "distance_km": 1140.9,
+            "distance_nmi": 616.0,
+            "bearing_deg": 337.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-11",
+          "gpx_name": "MH11",
+          "landing_centre": "Arnala",
+          "lat": 19.4325,
+          "lon": 72.009167,
+          "lat_dms": "19 25 57 N",
+          "lon_dms": "72 0 33 E",
+          "depth_m": {
+            "from": 32,
+            "to": 37
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 267,
+            "distance_km": {
+              "from": 76,
+              "to": 81
+            }
+          },
+          "from_home": {
+            "distance_km": 1145.9,
+            "distance_nmi": 618.7,
+            "bearing_deg": 337.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-10",
+          "gpx_name": "MH10",
+          "landing_centre": "PokharanDandi/Uchheli",
+          "lat": 19.838889,
+          "lon": 72.591944,
+          "lat_dms": "19 50 20 N",
+          "lon_dms": "72 35 31 E",
+          "depth_m": {
+            "from": 13,
+            "to": 18
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 290,
+            "distance_km": {
+              "from": 8,
+              "to": 13
+            }
+          },
+          "from_home": {
+            "distance_km": 1164.4,
+            "distance_nmi": 628.7,
+            "bearing_deg": 340.6,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-09",
+          "gpx_name": "MH09",
+          "landing_centre": "Ghivali",
+          "lat": 19.869722,
+          "lon": 72.586111,
+          "lat_dms": "19 52 11 N",
+          "lon_dms": "72 35 10 E",
+          "depth_m": {
+            "from": 14,
+            "to": 19
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 287,
+            "distance_km": {
+              "from": 7,
+              "to": 12
+            }
+          },
+          "from_home": {
+            "distance_km": 1167.8,
+            "distance_nmi": 630.6,
+            "bearing_deg": 340.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-08",
+          "gpx_name": "MH08",
+          "landing_centre": "Tarapur Pt",
+          "lat": 19.900833,
+          "lon": 72.590278,
+          "lat_dms": "19 54 3 N",
+          "lon_dms": "72 35 25 E",
+          "depth_m": {
+            "from": 13,
+            "to": 18
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 312,
+            "distance_km": {
+              "from": 8,
+              "to": 13
+            }
+          },
+          "from_home": {
+            "distance_km": 1170.9,
+            "distance_nmi": 632.2,
+            "bearing_deg": 340.7,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-07",
+          "gpx_name": "MH07",
+          "landing_centre": "Kambode",
+          "lat": 19.929722,
+          "lon": 72.603611,
+          "lat_dms": "19 55 47 N",
+          "lon_dms": "72 36 13 E",
+          "depth_m": {
+            "from": 9,
+            "to": 14
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 318,
+            "distance_km": {
+              "from": 9,
+              "to": 14
+            }
+          },
+          "from_home": {
+            "distance_km": 1173.4,
+            "distance_nmi": 633.6,
+            "bearing_deg": 340.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-06",
+          "gpx_name": "MH06",
+          "landing_centre": "Khondha Cr",
+          "lat": 19.960833,
+          "lon": 72.608333,
+          "lat_dms": "19 57 39 N",
+          "lon_dms": "72 36 30 E",
+          "depth_m": {
+            "from": 8,
+            "to": 13
+          },
+          "incois": {
+            "direction": "SW",
+            "bearing_deg": 263,
+            "distance_km": {
+              "from": 10,
+              "to": 15
+            }
+          },
+          "from_home": {
+            "distance_km": 1176.5,
+            "distance_nmi": 635.3,
+            "bearing_deg": 340.9,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-05",
+          "gpx_name": "MH05",
+          "landing_centre": "Varor",
+          "lat": 19.992222,
+          "lon": 72.604722,
+          "lat_dms": "19 59 32 N",
+          "lon_dms": "72 36 17 E",
+          "depth_m": {
+            "from": 11,
+            "to": 16
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 321,
+            "distance_km": {
+              "from": 10,
+              "to": 15
+            }
+          },
+          "from_home": {
+            "distance_km": 1179.9,
+            "distance_nmi": 637.1,
+            "bearing_deg": 341.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-04",
+          "gpx_name": "MH04",
+          "landing_centre": "Dahanu",
+          "lat": 20.023611,
+          "lon": 72.599722,
+          "lat_dms": "20 1 25 N",
+          "lon_dms": "72 35 59 E",
+          "depth_m": {
+            "from": 12,
+            "to": 17
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 292,
+            "distance_km": {
+              "from": 12,
+              "to": 17
+            }
+          },
+          "from_home": {
+            "distance_km": 1183.3,
+            "distance_nmi": 638.9,
+            "bearing_deg": 341.0,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-03",
+          "gpx_name": "MH03",
+          "landing_centre": "DhaktiDahanu/Gungawada",
+          "lat": 20.055278,
+          "lon": 72.598611,
+          "lat_dms": "20 3 19 N",
+          "lon_dms": "72 35 55 E",
+          "depth_m": {
+            "from": 12,
+            "to": 17
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 310,
+            "distance_km": {
+              "from": 13,
+              "to": 18
+            }
+          },
+          "from_home": {
+            "distance_km": 1186.7,
+            "distance_nmi": 640.7,
+            "bearing_deg": 341.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-02",
+          "gpx_name": "MH02",
+          "landing_centre": "Narpad/DahanuAgar",
+          "lat": 20.086667,
+          "lon": 72.601389,
+          "lat_dms": "20 5 12 N",
+          "lon_dms": "72 36 5 E",
+          "depth_m": {
+            "from": 10,
+            "to": 15
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 304,
+            "distance_km": {
+              "from": 13,
+              "to": 18
+            }
+          },
+          "from_home": {
+            "distance_km": 1189.8,
+            "distance_nmi": 642.5,
+            "bearing_deg": 341.1,
+            "compass": "NNW",
+            "reachable": false
+          }
+        },
+        {
+          "id": "SEC002-01",
+          "gpx_name": "MH01",
+          "landing_centre": "Gholvad",
+          "lat": 20.118056,
+          "lon": 72.606111,
+          "lat_dms": "20 7 5 N",
+          "lon_dms": "72 36 22 E",
+          "depth_m": {
+            "from": 11,
+            "to": 16
+          },
+          "incois": {
+            "direction": "NW",
+            "bearing_deg": 287,
+            "distance_km": {
+              "from": 12,
+              "to": 17
+            }
+          },
+          "from_home": {
+            "distance_km": 1192.9,
+            "distance_nmi": 644.1,
+            "bearing_deg": 341.2,
+            "compass": "NNW",
+            "reachable": false
+          }
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "sectors": 5,
+    "with_advisory": 5,
+    "zones": 263,
+    "reachable": 46
+  }
+}
