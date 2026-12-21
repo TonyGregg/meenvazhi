@@ -1,9 +1,9 @@
 {
-  "last_attempt_at": "2026-12-20T10:17:38Z",
+  "last_attempt_at": "2026-12-21T12:08:00Z",
   "published": true,
   "reason": null,
   "exit_code": 0,
-  "advisory_date": "2026-12-20",
+  "advisory_date": "2026-12-21",
   "consecutive_failures": 0,
   "sectors": [
     {
@@ -18,7 +18,7 @@
       "sector_name": "KERALA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 140
+      "zone_count": 160
     },
     {
       "sector_id": "SEC004",
@@ -39,8 +39,8 @@
       "sector_name": "MAHARASHTRA",
       "status": "HAS_ADVISORY",
       "reason": null,
-      "zone_count": 110
+      "zone_count": 109
     }
   ],
-  "last_success_at": "2026-12-20T10:17:38Z"
+  "last_success_at": "2026-12-21T12:08:00Z"
 }
